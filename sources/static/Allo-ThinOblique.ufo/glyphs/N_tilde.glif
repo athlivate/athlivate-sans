@@ -2,10 +2,10 @@
 <glyph name="Ntilde" format="2">
   <advance width="1551"/>
   <unicode hex="00D1"/>
-  <anchor x="776" y="0" name="bottom"/>
-  <anchor x="221" y="0" name="lfthook"/>
-  <anchor x="1328" y="0" name="lfthook2"/>
-  <anchor x="774" y="1870" name="top"/>
+  <anchor x="687.4630978585842" y="0" name="bottom"/>
+  <anchor x="132.4630978585842" y="0" name="lfthook"/>
+  <anchor x="1239.4630978585842" y="0" name="lfthook2"/>
+  <anchor x="981.6420012654671" y="1870" name="top"/>
   <outline>
     <contour>
       <point x="146.96658881571227" y="-10.079999923706055" type="curve" smooth="yes"/>

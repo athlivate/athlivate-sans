@@ -2,11 +2,11 @@
 <glyph name="ocircumflexgrave" format="2">
   <advance width="1214"/>
   <unicode hex="1ED3"/>
-  <anchor x="606" y="0" name="bottom"/>
-  <anchor x="606" y="559" name="center"/>
-  <anchor x="1119" y="552" name="ogonek"/>
-  <anchor x="599" y="1890" name="top"/>
-  <anchor x="613" y="1132" name="tophorn"/>
+  <anchor x="517.4630978585842" y="0" name="bottom"/>
+  <anchor x="606.0" y="559" name="center"/>
+  <anchor x="1117.8913089177283" y="552" name="ogonek"/>
+  <anchor x="809.8096900719578" y="1890" name="top"/>
+  <anchor x="703.7542843059593" y="1132" name="tophorn"/>
   <outline>
     <contour>
       <point x="1117.891308917728" y="552.0" type="curve" smooth="yes"/>

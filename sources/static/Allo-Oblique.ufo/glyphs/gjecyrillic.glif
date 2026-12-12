@@ -2,9 +2,9 @@
 <glyph name="gjecyrillic" format="2">
   <advance width="868"/>
   <unicode hex="0453"/>
-  <anchor x="320" y="558" name="cross"/>
-  <anchor x="326" y="0" name="cyrtic"/>
-  <anchor x="487" y="1558" name="top"/>
+  <anchor x="319.84161555967546" y="558" name="cross"/>
+  <anchor x="237.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="645.2260558842117" y="1558" name="top"/>
   <outline>
     <contour>
       <point x="865.4369265554783" y="1118.0" type="curve" smooth="yes"/>

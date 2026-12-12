@@ -2,12 +2,12 @@
 <glyph name="i.sc" format="2">
   <advance width="729.12"/>
   <unicode hex="026A"/>
-  <anchor x="364.92" y="0.0" name="bottom"/>
-  <anchor x="363.56" y="586.48" name="cross"/>
-  <anchor x="687.44" y="0.0" name="ogonek"/>
-  <anchor x="703.96" y="0.0" name="right"/>
-  <anchor x="43.92" y="1118.0" name="tonos"/>
-  <anchor x="364.92" y="1118.0" name="top"/>
+  <anchor x="276.3830978585842" y="0.0" name="bottom"/>
+  <anchor x="367.91240442011826" y="586.48" name="cross"/>
+  <anchor x="598.9030978585843" y="0.0" name="ogonek"/>
+  <anchor x="615.4230978585842" y="0.0" name="right"/>
+  <anchor x="132.45690214141578" y="1118.0" name="tonos"/>
+  <anchor x="453.4569021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="27.553094196474845" y="0.0" type="curve" smooth="yes"/>

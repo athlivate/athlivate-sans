@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Acircumflexdotbelow.ss05" format="2">
   <advance width="1537"/>
-  <anchor x="794" y="0" name="bottom"/>
-  <anchor x="1558" y="0" name="ogonek"/>
-  <anchor x="463" y="1490" name="tonos"/>
-  <anchor x="794" y="1954" name="top"/>
+  <anchor x="705.4630978585842" y="0" name="bottom"/>
+  <anchor x="1469.4630978585842" y="0" name="ogonek"/>
+  <anchor x="610.4559139421433" y="1490" name="tonos"/>
+  <anchor x="1014.9462942527281" y="1954" name="top"/>
   <outline>
     <contour>
       <point x="117.06392591422461" y="-8.388835906982422" type="curve" smooth="yes"/>

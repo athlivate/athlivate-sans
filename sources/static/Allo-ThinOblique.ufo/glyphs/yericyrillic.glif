@@ -2,10 +2,10 @@
 <glyph name="yericyrillic" format="2">
   <advance width="1249"/>
   <unicode hex="044B"/>
-  <anchor x="1038" y="0" name="bottom"/>
-  <anchor x="1038" y="582" name="cross"/>
-  <anchor x="1061" y="0" name="ogonek"/>
-  <anchor x="624" y="1118" name="top"/>
+  <anchor x="949.4630978585842" y="0" name="bottom"/>
+  <anchor x="1041.6428421274643" y="582" name="cross"/>
+  <anchor x="972.4630978585842" y="0" name="ogonek"/>
+  <anchor x="712.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="320.10668600511605" y="1108.969970703125" type="line" smooth="yes"/>

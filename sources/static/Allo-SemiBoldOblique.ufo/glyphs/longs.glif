@@ -2,9 +2,9 @@
 <glyph name="longs" format="2">
   <advance width="661.68"/>
   <unicode hex="017F"/>
-  <anchor x="262.08" y="0.0" name="bottom"/>
-  <anchor x="257.08" y="768.0" name="cross"/>
-  <anchor x="331.88" y="1552.0" name="top"/>
+  <anchor x="173.5430978585842" y="0.0" name="bottom"/>
+  <anchor x="290.1823480278281" y="768.0" name="cross"/>
+  <anchor x="489.1557492422645" y="1552.0" name="top"/>
   <outline>
     <contour>
       <point x="128.15435974121561" y="-9.475199699401855" type="curve" smooth="yes"/>

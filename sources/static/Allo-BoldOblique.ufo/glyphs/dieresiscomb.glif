@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dieresiscomb" format="2">
   <unicode hex="0308"/>
-  <anchor x="622.86" y="1118.0" name="_top"/>
-  <anchor x="622.86" y="1563.38" name="top"/>
+  <anchor x="711.3969021414158" y="1118.0" name="_top"/>
+  <anchor x="781.9381641731578" y="1563.38" name="top"/>
   <outline>
     <contour>
       <point x="687.8669141702628" y="1417.8399658203125" type="curve" smooth="yes"/>

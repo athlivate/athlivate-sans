@@ -2,8 +2,8 @@
 <glyph name="Jcircumflex" format="2">
   <advance width="1202"/>
   <unicode hex="0134"/>
-  <anchor x="903" y="884" name="cross"/>
-  <anchor x="907" y="1954" name="top"/>
+  <anchor x="954.4749431054743" y="884" name="cross"/>
+  <anchor x="1127.9462942527282" y="1954" name="top"/>
   <outline>
     <contour>
       <point x="1100.5870159304673" y="468.0" type="curve" smooth="yes"/>

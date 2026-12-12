@@ -2,11 +2,11 @@
 <glyph name="ccircumflex" format="2">
   <advance width="1172.75"/>
   <unicode hex="0109"/>
-  <anchor x="618.78125" y="0.0" name="bottom"/>
-  <anchor x="618.78125" y="0.0" name="cedilla"/>
+  <anchor x="530.2443478585842" y="0.0" name="bottom"/>
+  <anchor x="530.2443478585842" y="0.0" name="cedilla"/>
   <anchor x="618.78125" y="559.0" name="center"/>
-  <anchor x="613.78125" y="1571.21875" name="top"/>
-  <anchor x="1116.40625" y="760.1875" name="topr"/>
+  <anchor x="774.1009502047517" y="1571.21875" name="top"/>
+  <anchor x="1148.2712195877925" y="760.1875" name="topr"/>
   <outline>
     <contour>
       <point x="1016.7013338585534" y="220.2919921875" type="curve" smooth="yes"/>

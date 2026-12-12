@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Gdotaccent.ss05" format="2">
   <advance width="1535.1800000000003"/>
-  <anchor x="776.8600000000001" y="0.0" name="bottom"/>
-  <anchor x="1158.0" y="414.68000000000006" name="cross"/>
-  <anchor x="765.3200000000002" y="1943.94" name="top"/>
-  <anchor x="1430.02" y="1009.5" name="topr"/>
+  <anchor x="688.3230978585843" y="0.0" name="bottom"/>
+  <anchor x="1135.141957572363" y="414.68000000000006" name="cross"/>
+  <anchor x="984.6729467830635" y="1943.94" name="top"/>
+  <anchor x="1501.3721903662035" y="1009.5" name="topr"/>
   <outline>
     <contour>
       <point x="1451.9574896985898" y="607.5999755859375" type="curve" smooth="yes"/>

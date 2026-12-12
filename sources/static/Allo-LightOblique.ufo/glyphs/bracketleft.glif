@@ -2,7 +2,7 @@
 <glyph name="bracketleft" format="2">
   <advance width="715.6666666666667"/>
   <unicode hex="005B"/>
-  <anchor x="290.0" y="651.0" name="cross"/>
+  <anchor x="304.57136850985734" y="651.0" name="cross"/>
   <outline>
     <contour>
       <point x="140.65448016524817" y="-277.3333435058594" type="curve" smooth="yes"/>

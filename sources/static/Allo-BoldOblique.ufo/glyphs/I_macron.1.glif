@@ -2,12 +2,12 @@
 <glyph name="Imacron.1" format="2">
   <advance width="753.8800000000001"/>
   <unicode hex="E015"/>
-  <anchor x="475.18000000000006" y="0.0" name="bottom"/>
-  <anchor x="474.1" y="779.2600000000002" name="cross"/>
-  <anchor x="885.1800000000001" y="0.0" name="ogonek"/>
-  <anchor x="907.0400000000002" y="0.0" name="right"/>
-  <anchor x="72.00000000000001" y="1490.0" name="tonos"/>
-  <anchor x="376.94000000000005" y="1885.1400000000003" name="top"/>
+  <anchor x="386.64309785858427" y="0.0" name="bottom"/>
+  <anchor x="508.9857568258824" y="779.2600000000002" name="cross"/>
+  <anchor x="796.6430978585843" y="0.0" name="ogonek"/>
+  <anchor x="818.5030978585844" y="0.0" name="right"/>
+  <anchor x="219.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="586.9799416919807" y="1885.1400000000003" name="top"/>
   <outline>
     <contour>
       <point x="42.587090778506095" y="0.0" type="curve" smooth="yes"/>

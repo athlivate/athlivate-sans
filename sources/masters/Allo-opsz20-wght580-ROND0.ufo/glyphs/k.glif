@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="k" format="2">
-  <advance width="1129.72"/>
+  <advance width="1154.72"/>
   <unicode hex="006B"/>
   <anchor x="570.08" y="0.0" name="bottom"/>
   <anchor x="242.96" y="1490.0" name="top"/>
@@ -38,7 +38,7 @@
       <point x="785.16" y="1090.0"/>
       <point x="785.16" y="1090.0"/>
       <point x="785.16" y="1090.0" type="curve"/>
-      <point x="382.48" y="649.64" type="line"/>
+      <point x="370.92" y="636.83484" type="line"/>
       <point x="370.92" y="1540.0" type="line"/>
       <point x="370.92" y="1540.0"/>
       <point x="370.92" y="1540.0"/>

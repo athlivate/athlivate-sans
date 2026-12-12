@@ -2,9 +2,9 @@
 <glyph name="abrevetilde" format="2">
   <advance width="1104.6666666666667"/>
   <unicode hex="1EB5"/>
-  <anchor x="538.0" y="0.0" name="bottom"/>
-  <anchor x="943.3333333333335" y="0.0" name="ogonek"/>
-  <anchor x="533.3333333333334" y="1838.3333333333335" name="top"/>
+  <anchor x="449.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="854.7964311919177" y="0.0" name="ogonek"/>
+  <anchor x="735.9598273218568" y="1838.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="766.0530042233559" y="237.3333282470703" type="curve"/>

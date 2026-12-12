@@ -2,10 +2,10 @@
 <glyph name="scedilla" format="2">
   <advance width="1075.96"/>
   <unicode hex="015F"/>
-  <anchor x="547.64" y="0.0" name="bottom"/>
-  <anchor x="546.44" y="0.0" name="cedilla"/>
-  <anchor x="88.92" y="282.52" name="rthook"/>
-  <anchor x="546.9200000000001" y="1118.0" name="top"/>
+  <anchor x="459.1030978585842" y="0.0" name="bottom"/>
+  <anchor x="457.90309785858426" y="0.0" name="cedilla"/>
+  <anchor x="45.12986993907221" y="282.52" name="rthook"/>
+  <anchor x="635.4569021414159" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="953.4380493164062" y="325.0" type="qcurve" smooth="yes"/>

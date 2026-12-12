@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="checyrillic.BGR" format="2">
   <advance width="1155"/>
-  <anchor x="579" y="436" name="cross"/>
-  <anchor x="1007" y="0" name="cyrtic"/>
-  <anchor x="579" y="1118" name="top"/>
+  <anchor x="559.518713840082" y="436" name="cross"/>
+  <anchor x="918.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="667.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="490.6802698076284" y="336.0" type="curve"/>

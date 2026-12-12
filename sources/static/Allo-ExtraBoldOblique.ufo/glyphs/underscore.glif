@@ -2,7 +2,7 @@
 <glyph name="underscore" format="2">
   <advance width="947.0"/>
   <unicode hex="005F"/>
-  <anchor x="473.88" y="155.72" name="_bottom"/>
+  <anchor x="410.00672290592104" y="155.72" name="_bottom"/>
   <outline>
     <contour>
       <point x="796.7564863535952" y="-64.0" type="curve" smooth="yes"/>

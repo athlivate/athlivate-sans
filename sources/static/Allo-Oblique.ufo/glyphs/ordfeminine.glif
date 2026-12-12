@@ -2,9 +2,9 @@
 <glyph name="ordfeminine" format="2">
   <advance width="699"/>
   <unicode hex="00AA"/>
-  <anchor x="438" y="665" name="bottom"/>
-  <anchor x="793" y="665" name="ogonek"/>
-  <anchor x="440" y="1504" name="top"/>
+  <anchor x="454.78875067440083" y="665" name="bottom"/>
+  <anchor x="809.7887506744008" y="665" name="ogonek"/>
+  <anchor x="589.6732961066868" y="1504" name="top"/>
   <outline>
     <contour>
       <point x="574.980970836669" y="1165.0" type="curve"/>

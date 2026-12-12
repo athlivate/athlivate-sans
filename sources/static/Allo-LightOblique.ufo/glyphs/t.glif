@@ -2,7 +2,8 @@
 <glyph name="t" format="2">
   <advance width="645.0"/>
   <unicode hex="0074"/>
-  <anchor x="383.33333333333337" y="1550.0" name="raccent"/>
+  <anchor x="540.2923136949488" y="1550.0" name="raccent"/>
+  <anchor x="412.5863852839692" y="1434.0" name="top"/>
   <outline>
     <contour>
       <point x="649.236914348447" y="1118.0" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Yacute" format="2">
   <advance width="1295.3333333333335"/>
   <unicode hex="00DD"/>
-  <anchor x="664.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="667.0" y="404.6666666666667" name="cross"/>
-  <anchor x="732.6666666666667" y="0.0" name="ogonek"/>
-  <anchor x="45.66666666666667" y="1490.0" name="tonos"/>
-  <anchor x="668.6666666666667" y="1929.6666666666667" name="top"/>
+  <anchor x="575.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="642.55600137658" y="404.6666666666667" name="cross"/>
+  <anchor x="644.129764525251" y="0.0" name="ogonek"/>
+  <anchor x="193.12258060880993" y="1490.0" name="tonos"/>
+  <anchor x="885.7589395381644" y="1929.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="536.3165949192279" y="-10.079999923706055" type="curve" smooth="yes"/>

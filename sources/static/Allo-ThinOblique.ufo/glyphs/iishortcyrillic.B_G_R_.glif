@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iishortcyrillic.BGR" format="2">
   <advance width="1174"/>
-  <anchor x="587" y="0" name="bottom"/>
-  <anchor x="986" y="0" name="ogonek"/>
-  <anchor x="938" y="1118" name="rtophorn"/>
-  <anchor x="587" y="1532" name="top"/>
+  <anchor x="498.4630978585842" y="0" name="bottom"/>
+  <anchor x="897.4630978585842" y="0" name="ogonek"/>
+  <anchor x="1026.5369021414158" y="1118" name="rtophorn"/>
+  <anchor x="741.1080604357738" y="1532" name="top"/>
   <outline>
     <contour>
       <point x="884.9968463256683" y="205.41000366210938" type="curve"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="commaaccent" format="2">
   <unicode hex="F6C3"/>
-  <anchor x="272.2" y="0.0" name="_bottom"/>
+  <anchor x="183.6630978585842" y="0.0" name="_bottom"/>
   <outline>
     <contour>
       <point x="30.538070871427735" y="-281.1199951171875" type="curve" smooth="yes"/>

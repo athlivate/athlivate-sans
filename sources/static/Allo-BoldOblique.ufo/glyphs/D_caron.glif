@@ -2,10 +2,10 @@
 <glyph name="Dcaron" format="2">
   <advance width="1464.0800000000002"/>
   <unicode hex="010E"/>
-  <anchor x="645.84" y="0.0" name="bottom"/>
-  <anchor x="365.94" y="745.0" name="cross"/>
-  <anchor x="591.5" y="1942.96" name="top"/>
-  <anchor x="133.18" y="1490.0" name="topl"/>
+  <anchor x="557.3030978585842" y="0.0" name="bottom"/>
+  <anchor x="395.39950590036375" y="745.0" name="cross"/>
+  <anchor x="810.6977300315452" y="1942.96" name="top"/>
+  <anchor x="280.63591394214325" y="1490.0" name="topl"/>
   <outline>
     <contour>
       <point x="1408.7525872634121" y="745.8400268554688" type="curve" smooth="yes"/>

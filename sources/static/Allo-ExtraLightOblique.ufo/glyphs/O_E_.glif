@@ -2,11 +2,11 @@
 <glyph name="OE" format="2">
   <advance width="1909.0"/>
   <unicode hex="0152"/>
-  <anchor x="1400.6666666666667" y="0.0" name="bottom"/>
-  <anchor x="1400.6666666666667" y="0.0" name="cedilla"/>
-  <anchor x="1827.6666666666665" y="0.0" name="ogonek"/>
-  <anchor x="933.6666666666667" y="1490.0" name="tonos"/>
-  <anchor x="1400.6666666666667" y="1490.0" name="top"/>
+  <anchor x="1312.129764525251" y="0.0" name="bottom"/>
+  <anchor x="1312.129764525251" y="0.0" name="cedilla"/>
+  <anchor x="1739.1297645252507" y="0.0" name="ogonek"/>
+  <anchor x="1081.12258060881" y="1490.0" name="tonos"/>
+  <anchor x="1548.12258060881" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1708.7964718820217" y="0.0" type="line" smooth="yes"/>

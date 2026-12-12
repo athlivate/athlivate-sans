@@ -2,10 +2,10 @@
 <glyph name="Zcaron" format="2">
   <advance width="1249.3333333333335"/>
   <unicode hex="017D"/>
-  <anchor x="620.0" y="0.0" name="bottom"/>
-  <anchor x="1126.0" y="0.0" name="bottomr"/>
-  <anchor x="621.3333333333334" y="744.6666666666667" name="cross"/>
-  <anchor x="621.6666666666667" y="1929.6666666666667" name="top"/>
+  <anchor x="531.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="1037.4630978585842" y="0.0" name="bottomr"/>
+  <anchor x="650.7400444202556" y="744.6666666666667" name="cross"/>
+  <anchor x="838.7589395381644" y="1929.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="88.58393220917016" y="0.0" type="curve" smooth="yes"/>

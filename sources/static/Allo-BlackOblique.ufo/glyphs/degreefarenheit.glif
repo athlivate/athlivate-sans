@@ -2,10 +2,10 @@
 <glyph name="degreefarenheit" format="2">
   <advance width="2099"/>
   <unicode hex="2109"/>
-  <anchor x="1213" y="0" name="bottom"/>
-  <anchor x="1209" y="250" name="cross"/>
-  <anchor x="1009" y="0" name="lfthook"/>
-  <anchor x="1534" y="1490" name="top"/>
+  <anchor x="1124.4630978585842" y="0" name="bottom"/>
+  <anchor x="1160.0592079397184" y="250" name="cross"/>
+  <anchor x="920.4630978585842" y="0" name="lfthook"/>
+  <anchor x="1681.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="918.8039776640121" y="1126.0" type="curve" smooth="yes"/>

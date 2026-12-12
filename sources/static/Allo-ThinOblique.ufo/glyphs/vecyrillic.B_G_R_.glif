@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="vecyrillic.BGR" format="2">
   <advance width="1094"/>
-  <anchor x="556" y="1524" name="top"/>
+  <anchor x="708.8409849131775" y="1524" name="top"/>
   <outline>
     <contour>
       <point x="445.4630978585842" y="0.0" type="curve" smooth="yes"/>

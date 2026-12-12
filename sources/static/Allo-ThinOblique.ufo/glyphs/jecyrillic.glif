@@ -2,10 +2,10 @@
 <glyph name="jecyrillic" format="2">
   <advance width="427"/>
   <unicode hex="0458"/>
-  <anchor x="497" y="0" name="_right"/>
-  <anchor x="188" y="-442" name="bottom"/>
-  <anchor x="216" y="628" name="cross"/>
-  <anchor x="217" y="1507" name="top"/>
+  <anchor x="408.4630978585842" y="0" name="_right"/>
+  <anchor x="29.457175235139204" y="-442" name="bottom"/>
+  <anchor x="226.928526382393" y="628" name="cross"/>
+  <anchor x="367.14844942766035" y="1507" name="top"/>
   <outline>
     <contour>
       <point x="281.10668600511605" y="1108.969970703125" type="curve" smooth="yes"/>

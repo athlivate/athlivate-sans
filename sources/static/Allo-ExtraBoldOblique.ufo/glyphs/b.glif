@@ -2,10 +2,10 @@
 <glyph name="b" format="2">
   <advance width="1295.92"/>
   <unicode hex="0062"/>
-  <anchor x="662.36" y="0.0" name="bottom"/>
-  <anchor x="359.76" y="1304.0" name="cross"/>
-  <anchor x="791.64" y="1304.0" name="top"/>
-  <anchor x="116.19999999999999" y="1490.0" name="topbar"/>
+  <anchor x="573.8230978585842" y="0.0" name="bottom"/>
+  <anchor x="477.75640804177954" y="1304.0" name="cross"/>
+  <anchor x="909.6364080417795" y="1304.0" name="top"/>
+  <anchor x="263.65591394214323" y="1490.0" name="topbar"/>
   <outline>
     <contour>
       <point x="1232.6055599420783" y="557.52001953125" type="curve" smooth="yes"/>

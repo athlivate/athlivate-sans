@@ -2,7 +2,7 @@
 <glyph name="periodcentered" format="2">
   <advance width="556.0"/>
   <unicode hex="00B7"/>
-  <anchor x="44.333333333333336" y="704.3333333333334" name="_centerr"/>
+  <anchor x="67.35187199383262" y="704.3333333333334" name="_centerr"/>
   <outline>
     <contour>
       <point x="411.0185354381596" y="704.3333129882812" type="curve" smooth="yes"/>

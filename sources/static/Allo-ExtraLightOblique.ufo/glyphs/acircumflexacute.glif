@@ -2,9 +2,9 @@
 <glyph name="acircumflexacute" format="2">
   <advance width="1080.3333333333335"/>
   <unicode hex="1EA5"/>
-  <anchor x="529.0" y="0.0" name="bottom"/>
-  <anchor x="905.6666666666667" y="0.0" name="ogonek"/>
-  <anchor x="523.0" y="1890.3333333333335" name="top"/>
+  <anchor x="440.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="817.129764525251" y="0.0" name="ogonek"/>
+  <anchor x="733.8624848853993" y="1890.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="771.9567205738089" y="255.6666717529297" type="curve"/>

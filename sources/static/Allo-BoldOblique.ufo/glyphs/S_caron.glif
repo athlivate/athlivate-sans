@@ -2,9 +2,9 @@
 <glyph name="Scaron" format="2">
   <advance width="1293.09375"/>
   <unicode hex="0160"/>
-  <anchor x="642.71875" y="0.0" name="bottom"/>
-  <anchor x="640.15625" y="0.0" name="cedilla"/>
-  <anchor x="638.875" y="1943.21875" name="top"/>
+  <anchor x="554.1818478585842" y="0.0" name="bottom"/>
+  <anchor x="551.6193478585842" y="0.0" name="cedilla"/>
+  <anchor x="858.1137120054792" y="1943.21875" name="top"/>
   <outline>
     <contour>
       <point x="1193.3040476387484" y="424.1875" type="curve" smooth="yes"/>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="macroncomb" format="2">
   <unicode hex="0304"/>
-  <anchor x="404" y="1118" name="_top"/>
-  <anchor x="404" y="1532" name="top"/>
+  <anchor x="492.5369021414158" y="1118" name="_top"/>
+  <anchor x="558.1080604357738" y="1532" name="top"/>
   <outline>
     <contour>
       <point x="773.9080482287425" y="1532.0" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Ycircumflex" format="2">
   <advance width="1329.1599999999999"/>
   <unicode hex="0176"/>
-  <anchor x="695.54" y="0.0" name="bottom"/>
-  <anchor x="698.72" y="376.3" name="cross"/>
-  <anchor x="806.98" y="0.0" name="ogonek"/>
-  <anchor x="39.92" y="1490.0" name="tonos"/>
-  <anchor x="697.64" y="1934.3200000000002" name="top"/>
+  <anchor x="607.0030978585842" y="0.0" name="bottom"/>
+  <anchor x="669.7831627527072" y="376.3" name="cross"/>
+  <anchor x="718.4430978585842" y="0.0" name="ogonek"/>
+  <anchor x="187.37591394214326" y="1490.0" name="tonos"/>
+  <anchor x="915.4692884671413" y="1934.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="541.3844488123153" y="-9.777600288391113" type="curve" smooth="yes"/>

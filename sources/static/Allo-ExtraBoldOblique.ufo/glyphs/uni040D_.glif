@@ -2,11 +2,11 @@
 <glyph name="uni040D" format="2">
   <advance width="1536.08"/>
   <unicode hex="040D"/>
-  <anchor x="765.9200000000001" y="0.0" name="bottom"/>
-  <anchor x="1429.1599999999999" y="0.0" name="lfthook"/>
-  <anchor x="104.92" y="0.0" name="lfthook2"/>
-  <anchor x="766.16" y="1948.24" name="top"/>
-  <anchor x="1357.2" y="0.0" name="cyrtic"/>
+  <anchor x="677.3830978585843" y="0.0" name="bottom"/>
+  <anchor x="1340.623097858584" y="0.0" name="lfthook"/>
+  <anchor x="16.38309785858422" y="0.0" name="lfthook2"/>
+  <anchor x="986.1939998764587" y="1948.24" name="top"/>
+  <anchor x="1268.6630978585843" y="0.0" name="cyrtic"/>
   <outline>
     <contour>
       <point x="1359.1010214959272" y="116.66480255126953" type="curve" smooth="yes"/>

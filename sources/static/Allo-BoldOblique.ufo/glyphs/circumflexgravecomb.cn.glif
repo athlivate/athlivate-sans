@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="circumflexgravecomb.cn" format="2">
   <advance width="923.1000000000001"/>
-  <anchor x="455.30000000000007" y="1118.0" name="_top"/>
-  <anchor x="455.30000000000007" y="1891.62" name="top"/>
+  <anchor x="543.8369021414159" y="1118.0" name="_top"/>
+  <anchor x="666.3662728652836" y="1891.62" name="top"/>
   <outline>
     <contour>
       <point x="478.6630887645232" y="1294.7607421875" type="curve" smooth="yes"/>

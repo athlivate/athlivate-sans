@@ -2,9 +2,9 @@
 <glyph name="gheupturncyrillic" format="2">
   <advance width="827"/>
   <unicode hex="0491"/>
-  <anchor x="330" y="558" name="cross"/>
-  <anchor x="233" y="0" name="cyrtic"/>
-  <anchor x="481" y="1118" name="top"/>
+  <anchor x="329.84161555967546" y="558" name="cross"/>
+  <anchor x="144.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="569.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="292.84689970000954" y="1118.0" type="line" smooth="yes"/>

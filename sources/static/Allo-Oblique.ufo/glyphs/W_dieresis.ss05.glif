@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Wdieresis.ss05" format="2">
   <advance width="1975"/>
-  <anchor x="996" y="0" name="bottom"/>
-  <anchor x="991" y="1910" name="top"/>
+  <anchor x="907.4630978585842" y="0" name="bottom"/>
+  <anchor x="1204.9773788784485" y="1910" name="top"/>
   <outline>
     <contour>
       <point x="425.14026435282165" y="-10.079999923706055" type="curve" smooth="yes"/>

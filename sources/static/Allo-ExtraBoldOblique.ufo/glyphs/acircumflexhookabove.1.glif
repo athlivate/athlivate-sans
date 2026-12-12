@@ -2,11 +2,11 @@
 <glyph name="acircumflexhookabove.1" format="2">
   <advance width="1295.92"/>
   <unicode hex="E039"/>
-  <anchor x="631.16" y="0.0" name="bottom"/>
-  <anchor x="1170.48" y="0.0" name="bottomr"/>
-  <anchor x="1170.48" y="0.0" name="ogonek"/>
-  <anchor x="642.04" y="1118.0" name="top"/>
-  <anchor x="1170.48" y="1118.0" name="topr"/>
+  <anchor x="542.6230978585842" y="0.0" name="bottom"/>
+  <anchor x="1081.9430978585842" y="0.0" name="bottomr"/>
+  <anchor x="1081.9430978585842" y="0.0" name="ogonek"/>
+  <anchor x="730.5769021414158" y="1118.0" name="top"/>
+  <anchor x="1259.0169021414158" y="1118.0" name="topr"/>
   <outline>
     <contour>
       <point x="418.54558577346194" y="-16.399999618530273" type="curve" smooth="yes"/>

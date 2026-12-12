@@ -2,11 +2,11 @@
 <glyph name="oopen" format="2">
   <advance width="1128.3333333333335"/>
   <unicode hex="0254"/>
-  <anchor x="529.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="530.6666666666667" y="0.0" name="cedilla"/>
+  <anchor x="440.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="442.12976452525095" y="0.0" name="cedilla"/>
   <anchor x="530.6666666666667" y="559.0" name="center"/>
-  <anchor x="529.3333333333334" y="1118.0" name="top"/>
-  <anchor x="102.0" y="848.3333333333334" name="topr"/>
+  <anchor x="617.8702354747492" y="1118.0" name="top"/>
+  <anchor x="147.82589806723252" y="848.3333333333334" name="topr"/>
   <outline>
     <contour>
       <point x="1023.9274953660415" y="554.3333129882812" type="curve" smooth="yes"/>

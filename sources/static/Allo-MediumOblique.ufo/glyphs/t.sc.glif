@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="t.sc" format="2">
   <advance width="957.88"/>
-  <anchor x="588.56" y="0.0" name="cyrtic"/>
-  <anchor x="478.94" y="1118.0" name="top"/>
+  <anchor x="500.02309785858415" y="0.0" name="cyrtic"/>
+  <anchor x="567.4769021414157" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="357.0344732263778" y="-9.777600288391113" type="curve" smooth="yes"/>

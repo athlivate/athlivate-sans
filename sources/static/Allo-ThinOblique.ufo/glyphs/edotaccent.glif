@@ -2,10 +2,10 @@
 <glyph name="edotaccent" format="2">
   <advance width="1150"/>
   <unicode hex="0117"/>
-  <anchor x="579" y="0" name="bottom"/>
-  <anchor x="583" y="0" name="cedilla"/>
-  <anchor x="992" y="198" name="ogonek"/>
-  <anchor x="576" y="1467" name="top"/>
+  <anchor x="490.4630978585842" y="0" name="bottom"/>
+  <anchor x="494.4630978585842" y="0" name="cedilla"/>
+  <anchor x="934.8232170428424" y="198" name="ogonek"/>
+  <anchor x="719.813071814679" y="1467" name="top"/>
   <outline>
     <contour>
       <point x="924.3387593557026" y="176.0" type="qcurve"/>

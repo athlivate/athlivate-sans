@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Hdotbelow.ss05" format="2">
   <advance width="1477"/>
-  <anchor x="739" y="0" name="bottom"/>
-  <anchor x="247" y="0" name="cedilla"/>
-  <anchor x="1253" y="0" name="cyrtic"/>
-  <anchor x="1206" y="0" name="lfthook"/>
-  <anchor x="1253" y="0" name="right"/>
-  <anchor x="224" y="1490" name="tonos"/>
-  <anchor x="739" y="1490" name="top"/>
+  <anchor x="650.4630978585842" y="0" name="bottom"/>
+  <anchor x="158.4630978585842" y="0" name="cedilla"/>
+  <anchor x="1164.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="1117.4630978585842" y="0" name="lfthook"/>
+  <anchor x="1164.4630978585842" y="0" name="right"/>
+  <anchor x="371.4559139421433" y="1490" name="tonos"/>
+  <anchor x="886.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="146.96658881571227" y="-10.079999923706055" type="curve" smooth="yes"/>

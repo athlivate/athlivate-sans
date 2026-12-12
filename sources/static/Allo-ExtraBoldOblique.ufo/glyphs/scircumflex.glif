@@ -2,10 +2,10 @@
 <glyph name="scircumflex" format="2">
   <advance width="1146.75"/>
   <unicode hex="015D"/>
-  <anchor x="575.375" y="0.0" name="bottom"/>
-  <anchor x="580.125" y="0.0" name="cedilla"/>
-  <anchor x="56.5" y="319.625" name="rthook"/>
-  <anchor x="572.5" y="1576.375" name="top"/>
+  <anchor x="486.8380978585842" y="0.0" name="bottom"/>
+  <anchor x="491.5880978585842" y="0.0" name="cedilla"/>
+  <anchor x="18.58672459731413" y="319.625" name="rthook"/>
+  <anchor x="733.6363699751751" y="1576.375" name="top"/>
   <outline>
     <contour>
       <point x="1052.9865449994031" y="356.875" type="qcurve" smooth="yes"/>

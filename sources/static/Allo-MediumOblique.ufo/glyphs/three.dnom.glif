@@ -2,7 +2,7 @@
 <glyph name="three.dnom" format="2">
   <advance width="849.12"/>
   <unicode hex="E0B7"/>
-  <anchor x="389.46000000000004" y="817.4" name="top"/>
+  <anchor x="430.3865393798602" y="817.4" name="top"/>
   <outline>
     <contour>
       <point x="686.6163450033869" y="233.43994140625" type="curve" smooth="yes"/>

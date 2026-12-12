@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="f_f" format="2">
   <advance width="1496.1600000000003"/>
-  <anchor x="699.85182" y="0.0" name="caret_1"/>
+  <anchor x="611.3149178585842" y="0.0" name="caret_1"/>
   <outline>
     <contour>
       <point x="220.53327930813117" y="-9.172800064086914" type="curve" smooth="yes"/>

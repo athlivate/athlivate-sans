@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zero.dot.ss05" format="2">
   <advance width="1425"/>
-  <anchor x="713" y="745" name="center"/>
-  <anchor x="713" y="1490" name="top"/>
+  <anchor x="742.4595059003638" y="745" name="center"/>
+  <anchor x="860.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1393.3011214600392" y="744.0" type="curve" smooth="yes"/>

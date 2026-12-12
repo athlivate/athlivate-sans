@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="afii10023.ss05" format="2">
   <advance width="1244.3333333333335"/>
-  <anchor x="668.0" y="0.0" name="bottom"/>
-  <anchor x="668.0" y="0.0" name="cedilla"/>
-  <anchor x="1115.0" y="0.0" name="ogonek"/>
-  <anchor x="187.0" y="1490.0" name="tonos"/>
-  <anchor x="625.3333333333334" y="1886.3333333333335" name="top"/>
+  <anchor x="579.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="579.4630978585842" y="0.0" name="cedilla"/>
+  <anchor x="1026.4630978585842" y="0.0" name="ogonek"/>
+  <anchor x="334.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="835.5622804574346" y="1886.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="146.9130948068264" y="0.0" type="curve" smooth="yes"/>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="elcyrillic.BGR" format="2">
   <advance width="1117.1599999999999"/>
-  <anchor x="573.78" y="1118.0" name="top"/>
-  <anchor x="573.78" y="0.0" name="bottom"/>
+  <anchor x="662.3169021414158" y="1118.0" name="top"/>
+  <anchor x="485.2430978585842" y="0.0" name="bottom"/>
   <outline>
     <contour>
       <point x="683.8127468809168" y="1123.8800048828125" type="curve" smooth="yes"/>

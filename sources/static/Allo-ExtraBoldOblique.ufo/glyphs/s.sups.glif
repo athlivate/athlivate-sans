@@ -2,10 +2,10 @@
 <glyph name="s.sups" format="2">
   <advance width="704.3199999999999"/>
   <unicode hex="02E2"/>
-  <anchor x="423.92" y="888.88" name="bottom"/>
-  <anchor x="431.0" y="888.88" name="cedilla"/>
-  <anchor x="11.440000000000001" y="1033.08" name="rthook"/>
-  <anchor x="420.4" y="1534.48" name="top"/>
+  <anchor x="476.16785917425807" y="888.88" name="bottom"/>
+  <anchor x="483.247859174258" y="888.88" name="cedilla"/>
+  <anchor x="86.52689546905614" y="1033.08" name="rthook"/>
+  <anchor x="574.9008538477786" y="1534.48" name="top"/>
   <outline>
     <contour>
       <point x="749.296946463028" y="1242.760009765625" type="curve" smooth="yes"/>

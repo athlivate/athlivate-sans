@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Kacyr.BGR" format="2">
   <advance width="1381.26"/>
-  <anchor x="714.8399999999999" y="0.0" name="bottom"/>
-  <anchor x="714.8399999999999" y="1490.0" name="top"/>
+  <anchor x="626.3030978585841" y="0.0" name="bottom"/>
+  <anchor x="862.2959139421432" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="141.05827320461555" y="-9.172800064086914" type="curve" smooth="yes"/>

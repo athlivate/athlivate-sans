@@ -2,8 +2,8 @@
 <glyph name="Rcommaaccent" format="2">
   <advance width="1260.0"/>
   <unicode hex="0156"/>
-  <anchor x="646.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="624.3333333333333" y="1490.0" name="top"/>
+  <anchor x="557.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="771.7892472754766" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="146.5276616882034" y="-10.07349967956543" type="curve" smooth="yes"/>

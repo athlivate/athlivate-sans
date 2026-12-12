@@ -2,13 +2,13 @@
 <glyph name="H" format="2">
   <advance width="1497.52"/>
   <unicode hex="0048"/>
-  <anchor x="748.26" y="0.0" name="bottom"/>
-  <anchor x="271.41999999999996" y="0.8200000000000001" name="cedilla"/>
-  <anchor x="1340.46" y="0.0" name="cyrtic"/>
-  <anchor x="1111.3" y="0.0" name="lfthook"/>
-  <anchor x="1340.46" y="0.0" name="right"/>
-  <anchor x="157.06" y="1490.0" name="tonos"/>
-  <anchor x="748.26" y="1490.0" name="top"/>
+  <anchor x="659.7230978585842" y="0.0" name="bottom"/>
+  <anchor x="183.0129730996503" y="0.8200000000000001" name="cedilla"/>
+  <anchor x="1251.9230978585842" y="0.0" name="cyrtic"/>
+  <anchor x="1022.7630978585842" y="0.0" name="lfthook"/>
+  <anchor x="1251.9230978585842" y="0.0" name="right"/>
+  <anchor x="304.51591394214324" y="1490.0" name="tonos"/>
+  <anchor x="895.7159139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="144.13048152715913" y="-9.777600288391113" type="curve" smooth="yes"/>

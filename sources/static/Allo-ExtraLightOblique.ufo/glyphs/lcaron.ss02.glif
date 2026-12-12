@@ -2,11 +2,11 @@
 <glyph name="lcaron.ss02" format="2">
   <advance width="514.3333333333333"/>
   <unicode hex="E058"/>
-  <anchor x="288.6666666666667" y="0.0" name="bottom"/>
-  <anchor x="264.0" y="745.0" name="centerr"/>
-  <anchor x="220.66666666666666" y="768.3333333333334" name="cross"/>
-  <anchor x="402.6666666666667" y="1490.0" name="raccent"/>
-  <anchor x="219.66666666666669" y="1490.0" name="top"/>
+  <anchor x="200.1297645252509" y="0.0" name="bottom"/>
+  <anchor x="293.45950590036375" y="745.0" name="centerr"/>
+  <anchor x="253.82180950793625" y="768.3333333333334" name="cross"/>
+  <anchor x="550.1225806088099" y="1490.0" name="raccent"/>
+  <anchor x="367.1225806088099" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="358.8626788301285" y="-8.0" type="curve"/>

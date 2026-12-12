@@ -2,11 +2,11 @@
 <glyph name="iucyrillic" format="2">
   <advance width="1798"/>
   <unicode hex="044E"/>
-  <anchor x="1166" y="0" name="bottom"/>
-  <anchor x="1166" y="559" name="center"/>
-  <anchor x="1745" y="556" name="ogonek"/>
-  <anchor x="1166" y="1118" name="top"/>
-  <anchor x="1173" y="1132" name="tophorn"/>
+  <anchor x="1077.4630978585842" y="0" name="bottom"/>
+  <anchor x="1166.0" y="559" name="center"/>
+  <anchor x="1744.5248466790265" y="556" name="ogonek"/>
+  <anchor x="1254.5369021414158" y="1118" name="top"/>
+  <anchor x="1263.7542843059593" y="1132" name="tophorn"/>
   <outline>
     <contour>
       <point x="142.43267167203481" y="-8.399999618530273" type="curve" smooth="yes"/>

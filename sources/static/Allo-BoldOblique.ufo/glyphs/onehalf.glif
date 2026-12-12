@@ -2,8 +2,8 @@
 <glyph name="onehalf" format="2">
   <advance width="1815.96"/>
   <unicode hex="00BD"/>
-  <anchor x="1406.84" y="378.74" name="cross"/>
-  <anchor x="1345.78" y="828.2" name="top"/>
+  <anchor x="1378.289620787099" y="378.74" name="cross"/>
+  <anchor x="1388.417091335365" y="828.2" name="top"/>
   <outline>
     <contour>
       <point x="549.3972485012482" y="1513.0" type="curve" smooth="yes"/>

@@ -2,10 +2,10 @@
 <glyph name="Nacute" format="2">
   <advance width="1539.32"/>
   <unicode hex="0143"/>
-  <anchor x="770.16" y="0.0" name="bottom"/>
-  <anchor x="106.92" y="0.0" name="lfthook"/>
-  <anchor x="1431.1599999999999" y="0.0" name="lfthook2"/>
-  <anchor x="768.16" y="1948.24" name="top"/>
+  <anchor x="681.6230978585842" y="0.0" name="bottom"/>
+  <anchor x="18.38309785858422" y="0.0" name="lfthook"/>
+  <anchor x="1342.623097858584" y="0.0" name="lfthook2"/>
+  <anchor x="988.1939998764587" y="1948.24" name="top"/>
   <outline>
     <contour>
       <point x="142.4568084785352" y="-8.803199768066406" type="curve" smooth="yes"/>

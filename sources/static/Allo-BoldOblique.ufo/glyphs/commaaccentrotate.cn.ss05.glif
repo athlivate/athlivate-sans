@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="commaaccentrotate.cn.ss05" format="2">
   <advance width="582.5400000000001"/>
-  <anchor x="258.3" y="1118.0" name="_top"/>
+  <anchor x="346.8369021414158" y="1118.0" name="_top"/>
   <outline>
     <contour>
       <point x="291.4027064775619" y="1390.0787353515625" type="curve" smooth="yes"/>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ydieresis.ss05" format="2">
   <advance width="1097"/>
-  <anchor x="839" y="0" name="bottom"/>
-  <anchor x="651" y="0" name="ogonek"/>
-  <anchor x="562" y="1538" name="top"/>
+  <anchor x="750.4630978585842" y="0" name="bottom"/>
+  <anchor x="562.4630978585842" y="0" name="ogonek"/>
+  <anchor x="717.058367077721" y="1538" name="top"/>
   <outline>
     <contour>
       <point x="242.31637966278794" y="-400.0799865722656" type="curve" smooth="yes"/>

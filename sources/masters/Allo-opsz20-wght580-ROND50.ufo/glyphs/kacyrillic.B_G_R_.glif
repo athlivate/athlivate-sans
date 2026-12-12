@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="kacyrillic.BGR" format="2">
-  <advance width="1070.32"/>
+  <advance width="1095.32"/>
   <anchor x="570.08" y="0.0" name="bottom"/>
   <anchor x="242.96" y="1490.0" name="top"/>
   <outline>

@@ -2,10 +2,10 @@
 <glyph name="Abrevetilde" format="2">
   <advance width="1422.44"/>
   <unicode hex="1EB4"/>
-  <anchor x="728.08" y="0.0" name="bottom"/>
-  <anchor x="1417.84" y="0.0" name="ogonek"/>
-  <anchor x="473.88" y="1490.0" name="tonos"/>
-  <anchor x="728.08" y="2232.4" name="top"/>
+  <anchor x="639.5430978585842" y="0.0" name="bottom"/>
+  <anchor x="1329.3030978585841" y="0.0" name="ogonek"/>
+  <anchor x="621.3359139421433" y="1490.0" name="tonos"/>
+  <anchor x="993.1205224390791" y="2232.4" name="top"/>
   <outline>
     <contour>
       <point x="63.04134706482132" y="-9.464255332946777" type="curve" smooth="yes"/>

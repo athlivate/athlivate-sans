@@ -2,11 +2,11 @@
 <glyph name="ncaron" format="2">
   <advance width="1252.26"/>
   <unicode hex="0148"/>
-  <anchor x="625.32" y="0.0" name="bottom"/>
-  <anchor x="1134.42" y="0.0" name="bottomr"/>
-  <anchor x="118.3" y="0.0" name="lfthook"/>
-  <anchor x="622.32" y="1570.96" name="top"/>
-  <anchor x="421.56000000000006" y="1118.0" name="topr"/>
+  <anchor x="536.7830978585843" y="0.0" name="bottom"/>
+  <anchor x="1045.8830978585843" y="0.0" name="bottomr"/>
+  <anchor x="29.763097858584217" y="0.0" name="lfthook"/>
+  <anchor x="782.5987182308178" y="1570.96" name="top"/>
+  <anchor x="510.09690214141585" y="1118.0" name="topr"/>
   <outline>
     <contour>
       <point x="684.369467117893" y="881.4400024414062" type="curve" smooth="yes"/>

@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="eturn" format="2">
   <advance width="1144"/>
-  <anchor x="576" y="1118" name="top"/>
-  <anchor x="570" y="0" name="cedilla"/>
-  <anchor x="637" y="-30" name="ogonek"/>
-  <anchor x="568" y="0" name="bottom"/>
+  <anchor x="664.5369021414158" y="1118" name="top"/>
+  <anchor x="481.4630978585842" y="0" name="cedilla"/>
+  <anchor x="543.7115646488481" y="-30" name="ogonek"/>
+  <anchor x="479.4630978585842" y="0" name="bottom"/>
   <outline>
     <contour>
       <point x="219.38926396035447" y="941.7818603515625" type="curve" smooth="yes"/>

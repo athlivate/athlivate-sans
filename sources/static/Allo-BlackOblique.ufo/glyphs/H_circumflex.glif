@@ -2,13 +2,13 @@
 <glyph name="Hcircumflex" format="2">
   <advance width="1509"/>
   <unicode hex="0124"/>
-  <anchor x="754" y="0" name="bottom"/>
-  <anchor x="287" y="0" name="cedilla"/>
-  <anchor x="1420" y="0" name="cyrtic"/>
-  <anchor x="1017" y="0" name="lfthook"/>
-  <anchor x="1420" y="0" name="right"/>
-  <anchor x="89" y="1490" name="tonos"/>
-  <anchor x="752" y="1954" name="top"/>
+  <anchor x="665.4630978585842" y="0" name="bottom"/>
+  <anchor x="198.4630978585842" y="0" name="cedilla"/>
+  <anchor x="1331.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="928.4630978585842" y="0" name="lfthook"/>
+  <anchor x="1331.4630978585842" y="0" name="right"/>
+  <anchor x="236.45591394214327" y="1490" name="tonos"/>
+  <anchor x="972.9462942527281" y="1954" name="top"/>
   <outline>
     <contour>
       <point x="137.132668620277" y="-8.399999618530273" type="curve" smooth="yes"/>

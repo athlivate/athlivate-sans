@@ -2,11 +2,11 @@
 <glyph name="Ytilde" format="2">
   <advance width="1309"/>
   <unicode hex="1EF8"/>
-  <anchor x="677" y="0" name="bottom"/>
-  <anchor x="680" y="388" name="cross"/>
-  <anchor x="769" y="0" name="ogonek"/>
-  <anchor x="41" y="1490" name="tonos"/>
-  <anchor x="680" y="1893" name="top"/>
+  <anchor x="588.4630978585842" y="0" name="bottom"/>
+  <anchor x="652.9162607045043" y="388" name="cross"/>
+  <anchor x="680.4630978585842" y="0" name="ogonek"/>
+  <anchor x="188.45591394214327" y="1490" name="tonos"/>
+  <anchor x="891.2848433929314" y="1893" name="top"/>
   <outline>
     <contour>
       <point x="535.6665705051654" y="-10.079999923706055" type="curve" smooth="yes"/>

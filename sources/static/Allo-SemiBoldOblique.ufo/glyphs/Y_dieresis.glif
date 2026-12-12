@@ -2,11 +2,11 @@
 <glyph name="Ydieresis" format="2">
   <advance width="1349.32"/>
   <unicode hex="0178"/>
-  <anchor x="714.08" y="0.0" name="bottom"/>
-  <anchor x="717.44" y="364.6" name="cross"/>
-  <anchor x="844.96" y="0.0" name="ogonek"/>
-  <anchor x="38.84" y="1490.0" name="tonos"/>
-  <anchor x="715.28" y="1926.92" name="top"/>
+  <anchor x="625.5430978585842" y="0.0" name="bottom"/>
+  <anchor x="686.6500648009102" y="364.6" name="cross"/>
+  <anchor x="756.4230978585842" y="0.0" name="ogonek"/>
+  <anchor x="186.29591394214327" y="1490.0" name="tonos"/>
+  <anchor x="931.9372436087397" y="1926.92" name="top"/>
   <outline>
     <contour>
       <point x="547.1023883056687" y="-9.475199699401855" type="curve" smooth="yes"/>

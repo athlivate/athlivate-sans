@@ -2,10 +2,10 @@
 <glyph name="Amacron" format="2">
   <advance width="1358"/>
   <unicode hex="0100"/>
-  <anchor x="691" y="0" name="bottom"/>
-  <anchor x="1339" y="0" name="ogonek"/>
-  <anchor x="480" y="1490" name="tonos"/>
-  <anchor x="691" y="1863" name="top"/>
+  <anchor x="602.4630978585842" y="0" name="bottom"/>
+  <anchor x="1250.4630978585842" y="0" name="ogonek"/>
+  <anchor x="627.4559139421433" y="1490" name="tonos"/>
+  <anchor x="897.5333101831953" y="1863" name="top"/>
   <outline>
     <contour>
       <point x="32.65364362933035" y="-10.069178581237793" type="curve" smooth="yes"/>

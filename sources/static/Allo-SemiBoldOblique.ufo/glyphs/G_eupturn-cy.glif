@@ -2,7 +2,7 @@
 <glyph name="Geupturn-cy" format="2">
   <advance width="1162.4"/>
   <unicode hex="0490"/>
-  <anchor x="614" y="1791" name="top"/>
+  <anchor x="809.1296304798286" y="1791" name="top"/>
   <outline>
     <contour>
       <point x="380.80592004565887" y="1490.0" type="line" smooth="yes"/>

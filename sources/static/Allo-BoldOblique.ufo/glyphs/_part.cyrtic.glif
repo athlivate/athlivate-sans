@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.cyrtic" format="2">
   <advance width="469.71875"/>
-  <anchor x="270.5" y="0.0" name="_cyrtic"/>
+  <anchor x="181.9630978585842" y="0.0" name="_cyrtic"/>
   <outline>
     <contour>
       <point x="4.509921179327719" y="-212.20156860351562" type="curve"/>

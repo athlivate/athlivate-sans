@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="kacyrillic" format="2">
-  <advance width="955.88"/>
+  <advance width="991.88"/>
   <unicode hex="043A"/>
   <anchor x="1007.44" y="0.0" name="cyrtic"/>
   <anchor x="526.92" y="1056.0" name="top"/>

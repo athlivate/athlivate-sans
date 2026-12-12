@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotbelow.ss05" format="2">
-  <anchor x="249.02" y="0.0" name="_bottom"/>
+  <anchor x="160.48309785858424" y="0.0" name="_bottom"/>
   <outline>
     <contour>
       <point x="253.00503880306377" y="-301.280029296875" type="curve" smooth="yes"/>

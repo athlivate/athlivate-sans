@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="circumflexcomb" format="2">
   <unicode hex="0302"/>
-  <anchor x="499" y="1118" name="_top"/>
-  <anchor x="499" y="1582" name="top"/>
+  <anchor x="587.5369021414158" y="1118" name="_top"/>
+  <anchor x="661.0272824520006" y="1582" name="top"/>
   <outline>
     <contour>
       <point x="540.5980773641168" y="1327.6466064453125" type="curve" smooth="yes"/>

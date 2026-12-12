@@ -2,9 +2,9 @@
 <glyph name="a.sups" format="2">
   <advance width="724.0799999999999"/>
   <unicode hex="1D43"/>
-  <anchor x="422.68" y="888.88" name="bottom"/>
-  <anchor x="757.64" y="888.88" name="ogonek"/>
-  <anchor x="435.28" y="1534.48" name="top"/>
+  <anchor x="474.92785917425806" y="888.88" name="bottom"/>
+  <anchor x="809.887859174258" y="888.88" name="ogonek"/>
+  <anchor x="589.7808538477786" y="1534.48" name="top"/>
   <outline>
     <contour>
       <point x="553.9417195001115" y="1166.52001953125" type="curve"/>

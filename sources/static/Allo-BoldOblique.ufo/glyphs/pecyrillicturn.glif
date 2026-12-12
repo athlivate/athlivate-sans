@@ -2,8 +2,8 @@
 <glyph name="pecyrillicturn" format="2">
   <advance width="1227.3000000000002"/>
   <unicode hex="EED3"/>
-  <anchor x="1107.46" y="0.0" name="cyrtic"/>
-  <anchor x="613.38" y="0.0" name="cyrtic_center"/>
+  <anchor x="1018.9230978585842" y="0.0" name="cyrtic"/>
+  <anchor x="524.8430978585842" y="0.0" name="cyrtic_center"/>
   <outline>
     <contour>
       <point x="137.34809236542014" y="0.0" type="curve" smooth="yes"/>

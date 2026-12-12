@@ -2,13 +2,13 @@
 <glyph name="Tcommaaccent" format="2">
   <advance width="1224"/>
   <unicode hex="0162"/>
-  <anchor x="612" y="0" name="bottom"/>
-  <anchor x="631" y="0" name="bottomr"/>
-  <anchor x="612" y="0" name="cedilla"/>
-  <anchor x="616" y="768" name="cross"/>
-  <anchor x="635" y="0" name="cyrtic"/>
-  <anchor x="623" y="0" name="right"/>
-  <anchor x="611" y="1490" name="top"/>
+  <anchor x="523.4630978585842" y="0" name="bottom"/>
+  <anchor x="542.4630978585842" y="0" name="bottomr"/>
+  <anchor x="523.4630978585842" y="0" name="cedilla"/>
+  <anchor x="649.102348027828" y="768" name="cross"/>
+  <anchor x="546.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="534.4630978585842" y="0" name="right"/>
+  <anchor x="758.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="275.2702331542969" y="1444.0" type="curve" smooth="yes"/>

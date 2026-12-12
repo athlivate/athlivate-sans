@@ -2,10 +2,10 @@
 <glyph name="Abrevehookabove" format="2">
   <advance width="1454.66"/>
   <unicode hex="1EB2"/>
-  <anchor x="746.6200000000001" y="0.0" name="bottom"/>
-  <anchor x="1457.26" y="0.0" name="ogonek"/>
-  <anchor x="470.82000000000005" y="1490.0" name="tonos"/>
-  <anchor x="746.6200000000001" y="1490.0" name="top"/>
+  <anchor x="658.0830978585843" y="0.0" name="bottom"/>
+  <anchor x="1368.7230978585842" y="0.0" name="ogonek"/>
+  <anchor x="618.2759139421433" y="1490.0" name="tonos"/>
+  <anchor x="894.0759139421434" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="78.23520259726406" y="-9.16179370880127" type="curve" smooth="yes"/>

@@ -2,10 +2,10 @@
 <glyph name="Eth" format="2">
   <advance width="1524.7600000000002"/>
   <unicode hex="00D0"/>
-  <anchor x="722.52" y="0.0" name="bottom"/>
-  <anchor x="442.62" y="745.0" name="cross"/>
-  <anchor x="676.1800000000001" y="1490.0" name="top"/>
-  <anchor x="209.86" y="1490.0" name="topl"/>
+  <anchor x="633.9830978585842" y="0.0" name="bottom"/>
+  <anchor x="472.07950590036376" y="745.0" name="cross"/>
+  <anchor x="823.6359139421434" y="1490.0" name="top"/>
+  <anchor x="357.3159139421433" y="1490.0" name="topl"/>
   <outline>
     <contour>
       <point x="1485.4326171875" y="745.8400268554688" type="curve" smooth="yes"/>

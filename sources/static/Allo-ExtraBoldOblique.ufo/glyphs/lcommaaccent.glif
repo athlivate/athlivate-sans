@@ -2,12 +2,12 @@
 <glyph name="lcommaaccent" format="2">
   <advance width="557.84"/>
   <unicode hex="013C"/>
-  <anchor x="277.8" y="0.0" name="bottom"/>
-  <anchor x="451.4" y="0.0" name="bottomr"/>
-  <anchor x="451.4" y="745.0" name="centerr"/>
-  <anchor x="277.8" y="768.0" name="cross"/>
-  <anchor x="572.88" y="1490.0" name="raccent"/>
-  <anchor x="278.8" y="1490.0" name="top"/>
+  <anchor x="189.26309785858422" y="0.0" name="bottom"/>
+  <anchor x="362.8630978585842" y="0.0" name="bottomr"/>
+  <anchor x="480.85950590036373" y="745.0" name="centerr"/>
+  <anchor x="310.9023480278281" y="768.0" name="cross"/>
+  <anchor x="720.3359139421433" y="1490.0" name="raccent"/>
+  <anchor x="426.25591394214325" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="486.88642381310547" y="1545.8800048828125" type="curve" smooth="yes"/>

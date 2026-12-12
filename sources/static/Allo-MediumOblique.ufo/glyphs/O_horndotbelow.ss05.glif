@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ohorndotbelow.ss05" format="2">
   <advance width="1540.06"/>
-  <anchor x="780.8" y="0.0" name="bottom"/>
-  <anchor x="780.8" y="745.0" name="center"/>
-  <anchor x="1456.1399999999999" y="744.0" name="ogonek"/>
-  <anchor x="252.46" y="1490.0" name="tonos"/>
-  <anchor x="780.8" y="1490.0" name="top"/>
-  <anchor x="790.8" y="1510.0" name="tophorn"/>
+  <anchor x="692.2630978585842" y="0.0" name="bottom"/>
+  <anchor x="810.2595059003637" y="745.0" name="center"/>
+  <anchor x="1485.441121460039" y="744.0" name="ogonek"/>
+  <anchor x="399.9159139421433" y="1490.0" name="tonos"/>
+  <anchor x="928.2559139421433" y="1490.0" name="top"/>
+  <anchor x="941.4236027486339" y="1510.0" name="tophorn"/>
   <outline>
     <contour>
       <point x="1485.4411361084767" y="744.0" type="curve" smooth="yes"/>

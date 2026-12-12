@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="decyrillic.BGR" format="2">
   <advance width="1295.125"/>
-  <anchor x="626.0" y="-422.0" name="bottom"/>
-  <anchor x="1000.125" y="566.875" name="cross"/>
-  <anchor x="633.125" y="1118.0" name="top"/>
-  <anchor x="1189.0" y="1118.0" name="topr"/>
+  <anchor x="470.6248640416299" y="-422.0" name="bottom"/>
+  <anchor x="1001.3722774675557" y="566.875" name="cross"/>
+  <anchor x="721.6619021414158" y="1118.0" name="top"/>
+  <anchor x="1277.5369021414158" y="1118.0" name="topr"/>
   <outline>
     <contour>
       <point x="1104.4425069217382" y="25.125" type="curve" smooth="yes"/>

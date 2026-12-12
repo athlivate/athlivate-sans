@@ -2,10 +2,10 @@
 <glyph name="eogonek" format="2">
   <advance width="1208.48"/>
   <unicode hex="0119"/>
-  <anchor x="606.44" y="0.0" name="bottom"/>
-  <anchor x="611.48" y="0.0" name="cedilla"/>
-  <anchor x="1133.1599999999999" y="295.72" name="ogonek"/>
-  <anchor x="606.44" y="1118.0" name="top"/>
+  <anchor x="517.9030978585843" y="0.0" name="bottom"/>
+  <anchor x="522.9430978585842" y="0.0" name="cedilla"/>
+  <anchor x="1091.460544551356" y="295.72" name="ogonek"/>
+  <anchor x="694.9769021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="665.6754007298181" y="-10.683600425720215" type="curve"/>

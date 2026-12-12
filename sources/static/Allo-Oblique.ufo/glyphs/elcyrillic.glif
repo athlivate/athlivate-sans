@@ -2,9 +2,9 @@
 <glyph name="elcyrillic" format="2">
   <advance width="1184"/>
   <unicode hex="043B"/>
-  <anchor x="599" y="0" name="bottom"/>
-  <anchor x="1036" y="0" name="cyrtic"/>
-  <anchor x="642" y="1118" name="top"/>
+  <anchor x="510.4630978585842" y="0" name="bottom"/>
+  <anchor x="947.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="730.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="-13.923261639827018" y="-5.46999979019165" type="curve" smooth="yes"/>

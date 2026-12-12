@@ -2,10 +2,10 @@
 <glyph name="Zdotaccent" format="2">
   <advance width="1287.76"/>
   <unicode hex="017B"/>
-  <anchor x="639.14" y="0.0" name="bottom"/>
-  <anchor x="1178.1799999999998" y="0.0" name="bottomr"/>
-  <anchor x="640.88" y="745.0" name="cross"/>
-  <anchor x="641.78" y="1921.98" name="top"/>
+  <anchor x="550.6030978585842" y="0.0" name="bottom"/>
+  <anchor x="1089.643097858584" y="0.0" name="bottomr"/>
+  <anchor x="670.3395059003637" y="745.0" name="cross"/>
+  <anchor x="857.6548244735365" y="1921.98" name="top"/>
   <outline>
     <contour>
       <point x="101.83759431854516" y="0.0" type="curve" smooth="yes"/>

@@ -2,10 +2,10 @@
 <glyph name="Cdotaccent" format="2">
   <advance width="1465.16"/>
   <unicode hex="010A"/>
-  <anchor x="773.28" y="-4.88" name="cedilla"/>
-  <anchor x="774.08" y="745.0" name="center"/>
-  <anchor x="768.44" y="1932.96" name="top"/>
-  <anchor x="1406.44" y="994.0" name="topr"/>
+  <anchor x="683.9701817898004" y="-4.88" name="cedilla"/>
+  <anchor x="803.5395059003638" y="745.0" name="center"/>
+  <anchor x="986.0538856282999" y="1932.96" name="top"/>
+  <anchor x="1475.3372315411734" y="994.0" name="topr"/>
   <outline>
     <contour>
       <point x="1260.572999960788" y="271.3844299316406" type="curve"/>

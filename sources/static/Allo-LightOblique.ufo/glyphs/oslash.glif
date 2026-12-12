@@ -2,11 +2,11 @@
 <glyph name="oslash" format="2">
   <advance width="1185.3333333333335"/>
   <unicode hex="00F8"/>
-  <anchor x="599.6666666666667" y="0.6666666666666666" name="bottom"/>
-  <anchor x="599.6666666666667" y="559.6666666666667" name="center"/>
-  <anchor x="1096.6666666666667" y="554.0" name="ogonek"/>
-  <anchor x="599.6666666666667" y="1118.6666666666667" name="top"/>
-  <anchor x="606.6666666666667" y="1133.3333333333335" name="tophorn"/>
+  <anchor x="511.235354152134" y="0.6666666666666666" name="bottom"/>
+  <anchor x="599.7722562935497" y="559.6666666666667" name="center"/>
+  <anchor x="1095.8747444650442" y="554.0" name="ogonek"/>
+  <anchor x="688.3091584349655" y="1118.6666666666667" name="top"/>
+  <anchor x="697.6321302263921" y="1133.3333333333335" name="tophorn"/>
   <outline>
     <contour>
       <point x="1095.874755859375" y="554.0" type="curve" smooth="yes"/>

@@ -2,8 +2,8 @@
 <glyph name="Softsign-cy" format="2">
   <advance width="1284.3333333333335"/>
   <unicode hex="042C"/>
-  <anchor x="334.33333333333337" y="1178.0" name="cross"/>
-  <anchor x="624.6666666666667" y="1490.0" name="top"/>
+  <anchor x="432.3733018942213" y="1178.0" name="cross"/>
+  <anchor x="772.12258060881" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="468.65519934501924" y="1449.1666259765625" type="line" smooth="yes"/>

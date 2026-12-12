@@ -2,9 +2,9 @@
 <glyph name="Scircumflex" format="2">
   <advance width="1225"/>
   <unicode hex="015C"/>
-  <anchor x="614" y="0" name="bottom"/>
-  <anchor x="614" y="0" name="cedilla"/>
-  <anchor x="613" y="1935" name="top"/>
+  <anchor x="525.4630978585842" y="0" name="bottom"/>
+  <anchor x="525.4630978585842" y="0" name="cedilla"/>
+  <anchor x="830.936989886562" y="1935" name="top"/>
   <outline>
     <contour>
       <point x="1048.332416301259" y="378.0" type="curve" smooth="yes"/>

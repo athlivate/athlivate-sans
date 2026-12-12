@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ij.ss05" format="2">
   <advance width="1183"/>
-  <anchor x="833" y="-398" name="bottom"/>
-  <anchor x="891" y="686" name="cross"/>
-  <anchor x="491" y="0" name="ogonek"/>
-  <anchor x="891" y="1640" name="top"/>
+  <anchor x="681.4260906094188" y="-398" name="bottom"/>
+  <anchor x="911.1148239212162" y="686" name="cross"/>
+  <anchor x="402.4630978585842" y="0" name="ogonek"/>
+  <anchor x="1062.2135799908237" y="1640" name="top"/>
   <outline>
     <contour>
       <point x="142.43267167203481" y="-8.399999618530273" type="curve" smooth="yes"/>

@@ -2,8 +2,8 @@
 <glyph name="iicyrillic" format="2">
   <advance width="1225.12"/>
   <unicode hex="0438"/>
-  <anchor x="1096.64" y="0.0" name="cyrtic"/>
-  <anchor x="612.24" y="1118.0" name="top"/>
+  <anchor x="1008.1030978585843" y="0.0" name="cyrtic"/>
+  <anchor x="700.7769021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="1020.8956335050993" y="80.768798828125" type="curve" smooth="yes"/>

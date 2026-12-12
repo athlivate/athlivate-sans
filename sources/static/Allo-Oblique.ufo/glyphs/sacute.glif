@@ -2,10 +2,10 @@
 <glyph name="sacute" format="2">
   <advance width="1054"/>
   <unicode hex="015B"/>
-  <anchor x="539" y="0" name="bottom"/>
-  <anchor x="536" y="0" name="cedilla"/>
-  <anchor x="99" y="271" name="rthook"/>
-  <anchor x="539" y="1558" name="top"/>
+  <anchor x="450.4630978585842" y="0" name="bottom"/>
+  <anchor x="447.4630978585842" y="0" name="cedilla"/>
+  <anchor x="53.385281186533554" y="271" name="rthook"/>
+  <anchor x="697.2260558842117" y="1558" name="top"/>
   <outline>
     <contour>
       <point x="922.3541965608131" y="315.0" type="qcurve" smooth="yes"/>

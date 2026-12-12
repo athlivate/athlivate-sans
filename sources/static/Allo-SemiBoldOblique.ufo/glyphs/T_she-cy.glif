@@ -2,8 +2,8 @@
 <glyph name="Tshe-cy" format="2">
   <advance width="1790.68"/>
   <unicode hex="040B"/>
-  <anchor x="1096.04" y="0.0" name="bottom"/>
-  <anchor x="661.12" y="1490.0" name="top"/>
+  <anchor x="1007.5030978585842" y="0.0" name="bottom"/>
+  <anchor x="808.5759139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="264.30378700357824" y="1265.760009765625" type="curve" smooth="yes"/>

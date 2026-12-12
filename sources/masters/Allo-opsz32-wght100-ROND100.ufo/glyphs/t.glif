@@ -3,6 +3,7 @@
   <advance width="495"/>
   <unicode hex="0074"/>
   <anchor x="360" y="1490" name="raccent"/>
+  <anchor x="196" y="1381" name="top"/>
   <outline>
     <contour>
       <point x="478.8516596007562" y="1023.7266107549652"/>

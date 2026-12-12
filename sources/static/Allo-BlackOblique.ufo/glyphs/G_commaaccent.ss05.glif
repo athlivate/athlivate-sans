@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Gcommaaccent.ss05" format="2">
   <advance width="1543"/>
-  <anchor x="781" y="0" name="bottom"/>
-  <anchor x="1181" y="434" name="cross"/>
-  <anchor x="784" y="1490" name="top"/>
-  <anchor x="1459" y="998" name="topr"/>
+  <anchor x="692.4630978585842" y="0" name="bottom"/>
+  <anchor x="1161.201944959433" y="434" name="cross"/>
+  <anchor x="931.4559139421433" y="1490" name="top"/>
+  <anchor x="1528.5307693024715" y="998" name="topr"/>
   <outline>
     <contour>
       <point x="1486.6117575017438" y="626.0" type="curve" smooth="yes"/>

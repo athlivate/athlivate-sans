@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Scommaaccent.ss05" format="2">
   <advance width="1225"/>
-  <anchor x="614" y="0" name="bottom"/>
-  <anchor x="614" y="0" name="cedilla"/>
-  <anchor x="614" y="1490" name="top"/>
+  <anchor x="525.4630978585842" y="0" name="bottom"/>
+  <anchor x="525.4630978585842" y="0" name="cedilla"/>
+  <anchor x="761.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1048.332416301259" y="378.0" type="curve" smooth="yes"/>

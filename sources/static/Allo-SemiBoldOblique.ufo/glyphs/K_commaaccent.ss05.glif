@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Kcommaaccent.ss05" format="2">
   <advance width="1359.84"/>
-  <anchor x="706.56" y="0.0" name="bottom"/>
-  <anchor x="706.56" y="1490.0" name="top"/>
+  <anchor x="618.0230978585842" y="0.0" name="bottom"/>
+  <anchor x="854.0159139421432" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="142.59437744141093" y="-9.475199699401855" type="curve" smooth="yes"/>

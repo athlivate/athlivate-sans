@@ -2,11 +2,11 @@
 <glyph name="otilde" format="2">
   <advance width="1232.36"/>
   <unicode hex="00F5"/>
-  <anchor x="615.72" y="0.0" name="bottom"/>
+  <anchor x="527.1830978585842" y="0.0" name="bottom"/>
   <anchor x="615.72" y="559.0" name="center"/>
-  <anchor x="1152.48" y="553.44" name="ogonek"/>
-  <anchor x="609.44" y="1538.64" name="top"/>
-  <anchor x="622.72" y="1132.0" name="tophorn"/>
+  <anchor x="1151.5993825117955" y="553.44" name="ogonek"/>
+  <anchor x="764.5997331195288" y="1538.64" name="top"/>
+  <anchor x="713.4742843059594" y="1132.0" name="tophorn"/>
   <outline>
     <contour>
       <point x="1151.5993633672263" y="553.4400024414062" type="curve" smooth="yes"/>

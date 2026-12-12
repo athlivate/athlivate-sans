@@ -2,9 +2,9 @@
 <glyph name="afii10029" format="2">
   <advance width="1501.08"/>
   <unicode hex="041B"/>
-  <anchor x="778.06" y="0.0" name="bottom"/>
-  <anchor x="1346.02" y="0.0" name="cyrtic"/>
-  <anchor x="869.54" y="1490.0" name="top"/>
+  <anchor x="689.5230978585842" y="0.0" name="bottom"/>
+  <anchor x="1257.4830978585842" y="0.0" name="cyrtic"/>
+  <anchor x="1016.9959139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="32.06106304081362" y="-5.960400104522705" type="curve" smooth="yes"/>

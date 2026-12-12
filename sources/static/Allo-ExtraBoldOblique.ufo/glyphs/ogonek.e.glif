@@ -2,7 +2,7 @@
 <glyph name="ogonek.e" format="2">
   <advance width="582.04"/>
   <unicode hex="EEA3"/>
-  <anchor x="517.9200000000001" y="295.72" name="_ogonek"/>
+  <anchor x="476.22054455135617" y="295.72" name="_ogonek"/>
   <outline>
     <contour>
       <point x="303.15240592267935" y="-386.36578369140625" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Uhorndotbelow" format="2">
   <advance width="1546.0"/>
   <unicode hex="1EF0"/>
-  <anchor x="742.5" y="0.0" name="bottom"/>
-  <anchor x="1328.8400000000001" y="512.22" name="ogonek"/>
-  <anchor x="835.06" y="0.0" name="right"/>
-  <anchor x="1102.6799999999998" y="1490.0" name="rtophorn"/>
-  <anchor x="742.5" y="1490.0" name="top"/>
+  <anchor x="653.9630978585842" y="0.0" name="bottom"/>
+  <anchor x="1321.4307758816183" y="512.22" name="ogonek"/>
+  <anchor x="746.5230978585842" y="0.0" name="right"/>
+  <anchor x="1250.1359139421431" y="1490.0" name="rtophorn"/>
+  <anchor x="889.9559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1321.4307370617614" y="512.219970703125" type="curve" smooth="yes"/>

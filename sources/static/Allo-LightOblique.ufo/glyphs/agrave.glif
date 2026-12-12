@@ -2,9 +2,9 @@
 <glyph name="agrave" format="2">
   <advance width="1104.6666666666667"/>
   <unicode hex="00E0"/>
-  <anchor x="538.0" y="0.0" name="bottom"/>
-  <anchor x="943.3333333333335" y="0.0" name="ogonek"/>
-  <anchor x="532.6666666666667" y="1557.6666666666667" name="top"/>
+  <anchor x="449.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="854.7964311919177" y="0.0" name="ogonek"/>
+  <anchor x="690.8399277374369" y="1557.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="766.0530042233559" y="237.3333282470703" type="curve"/>

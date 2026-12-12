@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iogonek.ss05" format="2">
   <advance width="421"/>
-  <anchor x="216" y="-472" name="bottom"/>
-  <anchor x="210" y="582" name="cross"/>
-  <anchor x="233" y="0" name="ogonek"/>
-  <anchor x="210" y="1467" name="top"/>
+  <anchor x="52.70564202540311" y="-472" name="bottom"/>
+  <anchor x="213.64284212746435" y="582" name="cross"/>
+  <anchor x="144.4630978585842" y="0" name="ogonek"/>
+  <anchor x="353.81307181467895" y="1467" name="top"/>
   <outline>
     <contour>
       <point x="78.44427050768753" y="-417.6691589355469" type="curve" smooth="yes"/>

@@ -2,7 +2,7 @@
 <glyph name="ae" format="2">
   <advance width="1970"/>
   <unicode hex="00E6"/>
-  <anchor x="913" y="1118" name="top"/>
+  <anchor x="1001.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="368.34510241014624" y="-26.0" type="qcurve" smooth="yes"/>

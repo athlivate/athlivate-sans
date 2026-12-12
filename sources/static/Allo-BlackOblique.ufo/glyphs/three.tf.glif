@@ -2,7 +2,7 @@
 <glyph name="three.tf" format="2">
   <advance width="1389"/>
   <unicode hex="E074"/>
-  <anchor x="716" y="1490" name="top"/>
+  <anchor x="863.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1283.2516383174857" y="428.0" type="curve" smooth="yes"/>

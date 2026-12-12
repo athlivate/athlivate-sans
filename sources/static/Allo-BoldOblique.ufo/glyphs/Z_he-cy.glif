@@ -2,8 +2,8 @@
 <glyph name="Zhe-cy" format="2">
   <advance width="2185.58"/>
   <unicode hex="0416"/>
-  <anchor x="2049.04" y="0.0" name="cyrtic"/>
-  <anchor x="1074.62" y="1490.0" name="top"/>
+  <anchor x="1960.5030978585842" y="0.0" name="cyrtic"/>
+  <anchor x="1222.0759139421432" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="101.82990388885766" y="0.0" type="curve" smooth="yes"/>

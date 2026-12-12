@@ -2,10 +2,10 @@
 <glyph name="Ccaron" format="2">
   <advance width="1465"/>
   <unicode hex="010C"/>
-  <anchor x="758" y="0" name="cedilla"/>
-  <anchor x="752" y="745" name="center"/>
-  <anchor x="750" y="1929" name="top"/>
-  <anchor x="1331" y="1024" name="topr"/>
+  <anchor x="669.4630978585842" y="0" name="cedilla"/>
+  <anchor x="781.4595059003638" y="745" name="center"/>
+  <anchor x="966.9866832446147" y="1929" name="top"/>
+  <anchor x="1404.6487647509093" y="1024" name="topr"/>
   <outline>
     <contour>
       <point x="1273.8474391320394" y="392.9042663574219" type="curve" smooth="yes"/>

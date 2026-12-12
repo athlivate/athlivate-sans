@@ -2,7 +2,7 @@
 <glyph name="afii10021" format="2">
   <advance width="1618.3333333333335"/>
   <unicode hex="0414"/>
-  <anchor x="892.3333333333334" y="1490.0" name="top"/>
+  <anchor x="1039.7892472754766" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="8.234239552388871" y="-320.0" type="curve" smooth="yes"/>

@@ -2,8 +2,8 @@
 <glyph name="Racute" format="2">
   <advance width="1260.0"/>
   <unicode hex="0154"/>
-  <anchor x="646.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="622.6666666666666" y="1929.3333333333335" name="top"/>
+  <anchor x="557.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="839.7061447247229" y="1929.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="146.5276616882034" y="-10.07349967956543" type="curve" smooth="yes"/>

@@ -2,10 +2,10 @@
 <glyph name="khacyrillic" format="2">
   <advance width="1141.96"/>
   <unicode hex="0445"/>
-  <anchor x="586.02" y="0.0" name="bottom"/>
-  <anchor x="1075.62" y="0.0" name="cyrtic"/>
-  <anchor x="925.1800000000001" y="0.0" name="right"/>
-  <anchor x="586.02" y="1118.0" name="top"/>
+  <anchor x="497.4830978585842" y="0.0" name="bottom"/>
+  <anchor x="987.0830978585841" y="0.0" name="cyrtic"/>
+  <anchor x="836.6430978585843" y="0.0" name="right"/>
+  <anchor x="674.5569021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="86.17991627102181" y="-9.172800064086914" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Udotbelow" format="2">
   <advance width="1475.8"/>
   <unicode hex="1EE4"/>
-  <anchor x="738.0" y="0.0" name="bottom"/>
-  <anchor x="1335.68" y="517.44" name="ogonek"/>
-  <anchor x="838.12" y="0.0" name="right"/>
-  <anchor x="1071.36" y="1490.0" name="rtophorn"/>
-  <anchor x="738.0" y="1490.0" name="top"/>
+  <anchor x="649.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="1329.0975426601124" y="517.44" name="ogonek"/>
+  <anchor x="749.5830978585842" y="0.0" name="right"/>
+  <anchor x="1218.8159139421432" y="1490.0" name="rtophorn"/>
+  <anchor x="885.4559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1329.0975967577306" y="517.4400024414062" type="curve" smooth="yes"/>

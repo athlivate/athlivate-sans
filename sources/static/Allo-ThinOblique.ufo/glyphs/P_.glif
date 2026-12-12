@@ -2,9 +2,9 @@
 <glyph name="P" format="2">
   <advance width="1235"/>
   <unicode hex="0050"/>
-  <anchor x="180" y="1490" name="tonos"/>
-  <anchor x="633" y="1490" name="top"/>
-  <anchor x="221" y="1490" name="topl"/>
+  <anchor x="327.4559139421433" y="1490" name="tonos"/>
+  <anchor x="780.4559139421433" y="1490" name="top"/>
+  <anchor x="368.4559139421433" y="1490" name="topl"/>
   <outline>
     <contour>
       <point x="146.96658881571227" y="-10.079999923706055" type="curve" smooth="yes"/>

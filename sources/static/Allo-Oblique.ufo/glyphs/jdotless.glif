@@ -2,10 +2,10 @@
 <glyph name="jdotless" format="2">
   <advance width="475"/>
   <unicode hex="0237"/>
-  <anchor x="462" y="0" name="_right"/>
-  <anchor x="181" y="-457" name="bottom"/>
-  <anchor x="236" y="650" name="cross"/>
-  <anchor x="237" y="1118" name="top"/>
+  <anchor x="373.4630978585842" y="0" name="_right"/>
+  <anchor x="20.08140863027114" y="-457" name="bottom"/>
+  <anchor x="250.4129840695328" y="650" name="cross"/>
+  <anchor x="325.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="226.54541437074573" y="1061.22998046875" type="curve" smooth="yes"/>

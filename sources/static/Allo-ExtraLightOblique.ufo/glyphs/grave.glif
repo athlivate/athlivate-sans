@@ -2,8 +2,8 @@
 <glyph name="grave" format="2">
   <advance width="555.0"/>
   <unicode hex="0060"/>
-  <anchor x="369.33333333333337" y="1118.0" name="_top"/>
-  <anchor x="366.6666666666667" y="1557.3333333333335" name="top"/>
+  <anchor x="457.87023547474917" y="1118.0" name="_top"/>
+  <anchor x="524.7871329239954" y="1557.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="446.2919505316753" y="1294.6666259765625" type="curve" smooth="yes"/>

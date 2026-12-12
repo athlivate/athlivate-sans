@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="idieresis.ss05" format="2">
   <advance width="457.0"/>
-  <anchor x="228.66666666666669" y="0.0" name="bottom"/>
-  <anchor x="228.66666666666669" y="590.6666666666667" name="cross"/>
-  <anchor x="295.0" y="0.0" name="ogonek"/>
-  <anchor x="229.33333333333334" y="1514.3333333333335" name="top"/>
+  <anchor x="140.1297645252509" y="0.0" name="bottom"/>
+  <anchor x="233.68217394361034" y="590.6666666666667" name="cross"/>
+  <anchor x="206.4630978585842" y="0.0" name="ogonek"/>
+  <anchor x="380.64326865670705" y="1514.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="117.98325141336854" y="-10.079999923706055" type="curve" smooth="yes"/>

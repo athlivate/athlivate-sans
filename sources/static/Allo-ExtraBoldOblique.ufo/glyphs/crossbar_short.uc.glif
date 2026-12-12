@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="crossbar_short.uc" format="2">
   <advance width="904.24"/>
-  <anchor x="484.03999999999996" y="745.0" name="_cross"/>
+  <anchor x="513.4995059003637" y="745.0" name="_cross"/>
   <outline>
     <contour>
       <point x="131.51041575576443" y="632.280029296875" type="curve" smooth="yes"/>

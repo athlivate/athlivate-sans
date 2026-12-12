@@ -2,8 +2,8 @@
 <glyph name="Kcommaaccent" format="2">
   <advance width="1233.6666666666667"/>
   <unicode hex="0136"/>
-  <anchor x="662.6666666666666" y="0.0" name="bottom"/>
-  <anchor x="662.6666666666666" y="1490.0" name="top"/>
+  <anchor x="574.1297645252508" y="0.0" name="bottom"/>
+  <anchor x="810.1225806088099" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="146.53325446512633" y="-10.079999923706055" type="curve" smooth="yes"/>

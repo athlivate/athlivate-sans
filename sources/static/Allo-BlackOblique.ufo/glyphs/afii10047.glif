@@ -2,8 +2,8 @@
 <glyph name="afii10047" format="2">
   <advance width="1499"/>
   <unicode hex="042D"/>
-  <anchor x="727" y="0" name="bottom"/>
-  <anchor x="727" y="1490" name="top"/>
+  <anchor x="638.4630978585842" y="0" name="bottom"/>
+  <anchor x="874.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1467.3011214600392" y="744.0" type="curve" smooth="yes"/>

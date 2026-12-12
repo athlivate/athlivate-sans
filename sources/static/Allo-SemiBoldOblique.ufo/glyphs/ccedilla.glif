@@ -2,11 +2,11 @@
 <glyph name="ccedilla" format="2">
   <advance width="1166.32"/>
   <unicode hex="00E7"/>
-  <anchor x="613.72" y="0.0" name="bottom"/>
-  <anchor x="613.72" y="0.0" name="cedilla"/>
+  <anchor x="525.1830978585842" y="0.0" name="bottom"/>
+  <anchor x="525.1830978585842" y="0.0" name="cedilla"/>
   <anchor x="613.72" y="559.0" name="center"/>
-  <anchor x="613.72" y="1118.0" name="top"/>
-  <anchor x="1096.88" y="781.24" name="topr"/>
+  <anchor x="702.2569021414158" y="1118.0" name="top"/>
+  <anchor x="1132.079358017725" y="781.24" name="topr"/>
   <outline>
     <contour>
       <point x="1011.3920288085938" y="231.6932830810547" type="curve" smooth="yes"/>

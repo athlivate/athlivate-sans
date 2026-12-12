@@ -2,7 +2,7 @@
 <glyph name="tcedilla" format="2">
   <advance width="645.0"/>
   <unicode hex="0163"/>
-  <anchor x="383.33333333333337" y="1550.0" name="raccent"/>
+  <anchor x="540.2923136949488" y="1550.0" name="raccent"/>
   <outline>
     <contour>
       <point x="649.2369384765625" y="1118.0" type="curve" smooth="yes"/>

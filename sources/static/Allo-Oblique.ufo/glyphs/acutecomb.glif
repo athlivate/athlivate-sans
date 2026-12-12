@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="acutecomb" format="2">
   <unicode hex="0301"/>
-  <anchor x="236" y="1118" name="_top"/>
-  <anchor x="236" y="1558" name="top"/>
+  <anchor x="324.5369021414158" y="1118" name="_top"/>
+  <anchor x="394.22605588421175" y="1558" name="top"/>
   <outline>
     <contour>
       <point x="362.6870771817278" y="1264.0" type="curve" smooth="yes"/>

@@ -17,6 +17,11 @@
       <key>tshecyrillic</key>
       <integer>0</integer>
     </dict>
+    <key>F</key>
+    <dict>
+      <key>J</key>
+      <integer>-138</integer>
+    </dict>
     <key>Ge-cy</key>
     <dict>
       <key>Te-cy</key>
@@ -220,6 +225,13 @@
       <key>tshecyrillic</key>
       <integer>0</integer>
     </dict>
+    <key>K</key>
+    <dict>
+      <key>e</key>
+      <integer>-72</integer>
+      <key>o</key>
+      <integer>-72</integer>
+    </dict>
     <key>Kacyr</key>
     <dict>
       <key>Che-cy</key>
@@ -231,7 +243,7 @@
       <key>acyrillic</key>
       <integer>-54</integer>
       <key>afii10032</key>
-      <integer>-79</integer>
+      <integer>-68</integer>
       <key>afii10035</key>
       <integer>-79</integer>
       <key>afii10038</key>
@@ -272,6 +284,8 @@
       <integer>-20</integer>
       <key>icyrillic.ss05</key>
       <integer>-20</integer>
+      <key>iecyrillic</key>
+      <integer>-72</integer>
       <key>iicyrillic</key>
       <integer>-20</integer>
       <key>iishortcyrillic</key>
@@ -284,6 +298,8 @@
       <integer>-40</integer>
       <key>ljecyrillic</key>
       <integer>0</integer>
+      <key>ocyrillic</key>
+      <integer>-72</integer>
       <key>pecyrillic</key>
       <integer>-20</integer>
       <key>quotedblbase</key>
@@ -393,6 +409,11 @@
       <key>public.kern2.quotedblleft</key>
       <integer>-68</integer>
     </dict>
+    <key>P</key>
+    <dict>
+      <key>J</key>
+      <integer>-195</integer>
+    </dict>
     <key>Pe-cy</key>
     <dict>
       <key>djecyrillic</key>
@@ -405,6 +426,11 @@
       <integer>0</integer>
       <key>tshecyrillic</key>
       <integer>0</integer>
+    </dict>
+    <key>Q</key>
+    <dict>
+      <key>X</key>
+      <real>-38.333333333333336</real>
     </dict>
     <key>Sha-cy</key>
     <dict>
@@ -693,6 +719,11 @@
       <key>tecyrillic</key>
       <real>-59.33333333333333</real>
     </dict>
+    <key>T</key>
+    <dict>
+      <key>seven</key>
+      <real>-136.66666666666666</real>
+    </dict>
     <key>Tbar</key>
     <dict>
       <key>public.kern2.A</key>
@@ -708,6 +739,8 @@
     <dict>
       <key>public.kern2.hyphen</key>
       <integer>-68</integer>
+      <key>seven</key>
+      <real>-136.66666666666666</real>
     </dict>
     <key>Tcommaaccent</key>
     <dict>
@@ -717,6 +750,8 @@
       <integer>-68</integer>
       <key>public.kern2.z</key>
       <integer>-68</integer>
+      <key>seven</key>
+      <real>-136.66666666666666</real>
     </dict>
     <key>Te-cy</key>
     <dict>
@@ -852,6 +887,11 @@
       <integer>-165</integer>
       <key>zhecyrillic</key>
       <real>-104.33333333333334</real>
+    </dict>
+    <key>X</key>
+    <dict>
+      <key>T</key>
+      <integer>-80</integer>
     </dict>
     <key>Yi-cy</key>
     <dict>
@@ -2355,6 +2395,24 @@
       <key>zhecyrillic.BGR</key>
       <integer>0</integer>
     </dict>
+    <key>aogonek</key>
+    <dict>
+      <key>j</key>
+      <integer>0</integer>
+      <key>j.ss05</key>
+      <integer>0</integer>
+      <key>jdotless</key>
+      <integer>0</integer>
+    </dict>
+    <key>aogonek.1</key>
+    <dict>
+      <key>j</key>
+      <integer>0</integer>
+      <key>j.ss05</key>
+      <integer>0</integer>
+      <key>jdotless</key>
+      <integer>0</integer>
+    </dict>
     <key>asterisk</key>
     <dict>
       <key>djecyrillic</key>
@@ -2497,6 +2555,8 @@
       <integer>0</integer>
       <key>djecyrillic</key>
       <integer>0</integer>
+      <key>j</key>
+      <integer>0</integer>
       <key>jecyrillic</key>
       <integer>0</integer>
       <key>jecyrillic.ss05</key>
@@ -2506,6 +2566,13 @@
       <key>yi-cy</key>
       <integer>0</integer>
       <key>yi-cy.ss05</key>
+      <integer>0</integer>
+    </dict>
+    <key>c</key>
+    <dict>
+      <key>f</key>
+      <integer>0</integer>
+      <key>t</key>
       <integer>0</integer>
     </dict>
     <key>checyrillic</key>
@@ -2600,12 +2667,22 @@
       <integer>0</integer>
       <key>dzecyrillic</key>
       <integer>0</integer>
+      <key>eight.tf</key>
+      <integer>30</integer>
       <key>elcyrillic</key>
       <integer>0</integer>
       <key>elcyrillic.BGR</key>
       <integer>0</integer>
+      <key>five.tf</key>
+      <integer>30</integer>
+      <key>four.tf</key>
+      <integer>30</integer>
+      <key>four.tf.ss01</key>
+      <integer>30</integer>
       <key>hardsigncyrillic</key>
       <real>-128.33333333333334</real>
+      <key>j</key>
+      <integer>0</integer>
       <key>jecyrillic</key>
       <integer>0</integer>
       <key>jecyrillic.ss05</key>
@@ -2614,12 +2691,38 @@
       <integer>0</integer>
       <key>ljecyrillic</key>
       <integer>0</integer>
+      <key>nine.tf</key>
+      <integer>30</integer>
+      <key>nine.tf.ss01</key>
+      <integer>30</integer>
+      <key>one.foot.tf</key>
+      <integer>30</integer>
+      <key>one.tf</key>
+      <integer>30</integer>
       <key>public.kern2.tf</key>
+      <integer>30</integer>
+      <key>seven.tf</key>
+      <integer>30</integer>
+      <key>six.tf</key>
+      <integer>30</integer>
+      <key>six.tf.ss01</key>
       <integer>30</integer>
       <key>tecyrillic</key>
       <real>-128.33333333333334</real>
+      <key>three.tf</key>
+      <integer>30</integer>
+      <key>two.tf</key>
+      <integer>30</integer>
       <key>ucyrillic</key>
       <real>-94.66666666666666</real>
+      <key>zero.tf</key>
+      <integer>30</integer>
+      <key>zero.tf.dot</key>
+      <integer>30</integer>
+      <key>zero.tf.dot.ss05</key>
+      <integer>30</integer>
+      <key>zero.tf.slash</key>
+      <integer>30</integer>
       <key>zhecyrillic</key>
       <integer>0</integer>
       <key>zhecyrillic.BGR</key>
@@ -2663,10 +2766,18 @@
       <integer>0</integer>
       <key>dzecyrillic</key>
       <integer>0</integer>
+      <key>eight.tf</key>
+      <integer>30</integer>
       <key>elcyrillic</key>
       <integer>0</integer>
       <key>elcyrillic.BGR</key>
       <integer>0</integer>
+      <key>five.tf</key>
+      <integer>30</integer>
+      <key>four.tf</key>
+      <integer>30</integer>
+      <key>four.tf.ss01</key>
+      <integer>30</integer>
       <key>hardsigncyrillic</key>
       <real>-128.33333333333334</real>
       <key>jecyrillic</key>
@@ -2677,12 +2788,40 @@
       <integer>0</integer>
       <key>ljecyrillic</key>
       <integer>0</integer>
+      <key>nine.ss01</key>
+      <integer>-103</integer>
+      <key>nine.tf</key>
+      <integer>30</integer>
+      <key>nine.tf.ss01</key>
+      <integer>30</integer>
+      <key>one.foot.tf</key>
+      <integer>30</integer>
+      <key>one.tf</key>
+      <integer>30</integer>
       <key>public.kern2.tf</key>
+      <integer>30</integer>
+      <key>seven.tf</key>
+      <integer>30</integer>
+      <key>six.tf</key>
+      <integer>30</integer>
+      <key>six.tf.ss01</key>
       <integer>30</integer>
       <key>tecyrillic</key>
       <real>-128.33333333333334</real>
+      <key>three.tf</key>
+      <integer>30</integer>
+      <key>two.tf</key>
+      <integer>30</integer>
       <key>ucyrillic</key>
       <real>-94.66666666666666</real>
+      <key>zero.tf</key>
+      <integer>30</integer>
+      <key>zero.tf.dot</key>
+      <integer>30</integer>
+      <key>zero.tf.dot.ss05</key>
+      <integer>30</integer>
+      <key>zero.tf.slash</key>
+      <integer>30</integer>
       <key>zhecyrillic</key>
       <integer>0</integer>
       <key>zhecyrillic.BGR</key>
@@ -2928,6 +3067,8 @@
       <integer>0</integer>
       <key>djecyrillic</key>
       <integer>0</integer>
+      <key>eight</key>
+      <integer>0</integer>
       <key>ljecyrillic</key>
       <integer>0</integer>
       <key>tshecyrillic</key>
@@ -2936,6 +3077,13 @@
       <integer>0</integer>
       <key>yi-cy.ss05</key>
       <integer>0</integer>
+    </dict>
+    <key>eight.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
     </dict>
     <key>elcyrillic</key>
     <dict>
@@ -3490,6 +3638,13 @@
       <key>yi-cy.ss05</key>
       <integer>0</integer>
     </dict>
+    <key>five.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
     <key>florin</key>
     <dict>
       <key>public.kern2.T</key>
@@ -3521,6 +3676,20 @@
       <integer>0</integer>
       <key>yi-cy.ss05</key>
       <integer>0</integer>
+    </dict>
+    <key>four.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>four.tf.ss01</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
     </dict>
     <key>fraction</key>
     <dict>
@@ -3941,7 +4110,7 @@
       <key>hardsigncyrillic</key>
       <real>-59.333333333333336</real>
       <key>tecyrillic</key>
-      <integer>-50</integer>
+      <integer>-35</integer>
     </dict>
     <key>ihookabove</key>
     <dict>
@@ -4039,6 +4208,8 @@
       <integer>-127</integer>
       <key>quoteleft.ss05</key>
       <integer>-127</integer>
+      <key>tecyrillic</key>
+      <integer>15</integer>
       <key>yi-cy</key>
       <integer>0</integer>
       <key>yi-cy.ss05</key>
@@ -4065,6 +4236,24 @@
       <key>yi-cy</key>
       <integer>0</integer>
       <key>yi-cy.ss05</key>
+      <integer>0</integer>
+    </dict>
+    <key>iogonek</key>
+    <dict>
+      <key>j</key>
+      <integer>0</integer>
+      <key>j.ss05</key>
+      <integer>0</integer>
+      <key>jdotless</key>
+      <integer>0</integer>
+    </dict>
+    <key>iogonek.ss05</key>
+    <dict>
+      <key>j</key>
+      <integer>0</integer>
+      <key>j.ss05</key>
+      <integer>0</integer>
+      <key>jdotless</key>
       <integer>0</integer>
     </dict>
     <key>itilde</key>
@@ -4380,6 +4569,25 @@
       <key>yi-cy.ss05</key>
       <integer>0</integer>
     </dict>
+    <key>nine.ss01</key>
+    <dict>
+      <key>seven</key>
+      <integer>-80</integer>
+    </dict>
+    <key>nine.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>nine.tf.ss01</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
     <key>njecyrillic</key>
     <dict>
       <key>decyrillic</key>
@@ -4409,7 +4617,7 @@
       <key>period.ss05</key>
       <real>-34.66666666666667</real>
       <key>tecyrillic</key>
-      <integer>-54</integer>
+      <integer>-39</integer>
     </dict>
     <key>odieresis</key>
     <dict>
@@ -4438,6 +4646,20 @@
       <real>-36.666666666666664</real>
       <key>public.kern2.three</key>
       <real>-13.333333333333332</real>
+    </dict>
+    <key>one.foot.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>one.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
     </dict>
     <key>oslash</key>
     <dict>
@@ -7627,6 +7849,8 @@
       <integer>-127</integer>
       <key>iocyrillic.ss05</key>
       <integer>-127</integer>
+      <key>seven</key>
+      <integer>-127</integer>
       <key>tshecyrillic</key>
       <integer>0</integer>
     </dict>
@@ -7715,6 +7939,8 @@
       <integer>-127</integer>
       <key>iocyrillic.ss05</key>
       <integer>-127</integer>
+      <key>seven</key>
+      <integer>-127</integer>
       <key>tshecyrillic</key>
       <integer>0</integer>
     </dict>
@@ -7782,6 +8008,8 @@
       <key>elcyrillic.BGR</key>
       <integer>0</integer>
       <key>iacyrillic</key>
+      <integer>0</integer>
+      <key>j</key>
       <integer>0</integer>
       <key>jecyrillic</key>
       <integer>0</integer>
@@ -7890,6 +8118,13 @@
       <integer>-71</integer>
       <key>public.kern2.fraction</key>
       <real>-199.66666666666666</real>
+    </dict>
+    <key>seven.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
     </dict>
     <key>shacyrillic</key>
     <dict>
@@ -8278,6 +8513,20 @@
       <key>yi-cy.ss05</key>
       <integer>0</integer>
     </dict>
+    <key>six.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>six.tf.ss01</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
     <key>slash</key>
     <dict>
       <key>Te-cy</key>
@@ -8419,6 +8668,13 @@
       <key>public.kern2.fraction</key>
       <integer>-29</integer>
     </dict>
+    <key>three.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
     <key>tsecyrillic</key>
     <dict>
       <key>Zhe-cy</key>
@@ -8518,6 +8774,13 @@
       <key>public.kern2.fraction</key>
       <real>43.33333333333333</real>
     </dict>
+    <key>two.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
     <key>ucyrillic</key>
     <dict>
       <key>acyrillic</key>
@@ -8583,6 +8846,11 @@
       <integer>-160</integer>
       <key>tenge</key>
       <integer>-103</integer>
+    </dict>
+    <key>uni021A</key>
+    <dict>
+      <key>seven</key>
+      <real>-136.66666666666666</real>
     </dict>
     <key>uni0400</key>
     <dict>
@@ -8686,6 +8954,15 @@
       <integer>-80</integer>
       <key>underscore</key>
       <integer>-103</integer>
+    </dict>
+    <key>uogonek</key>
+    <dict>
+      <key>j</key>
+      <integer>0</integer>
+      <key>j.ss05</key>
+      <integer>0</integer>
+      <key>jdotless</key>
+      <integer>0</integer>
     </dict>
     <key>ushortcyrillic</key>
     <dict>
@@ -8794,6 +9071,10 @@
     <dict>
       <key>public.kern2.i</key>
       <integer>68</integer>
+      <key>seven</key>
+      <integer>0</integer>
+      <key>seven.tf</key>
+      <integer>0</integer>
     </dict>
     <key>yericyrillic</key>
     <dict>
@@ -9098,6 +9379,8 @@
       <integer>0</integer>
       <key>yi-cy.ss05</key>
       <integer>0</integer>
+      <key>zero</key>
+      <integer>0</integer>
     </dict>
     <key>zero.dot</key>
     <dict>
@@ -9113,6 +9396,34 @@
     <dict>
       <key>one.foot</key>
       <integer>-25</integer>
+    </dict>
+    <key>zero.tf</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>zero.tf.dot</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>zero.tf.dot.ss05</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
+    </dict>
+    <key>zero.tf.slash</key>
+    <dict>
+      <key>comma</key>
+      <integer>-30</integer>
+      <key>comma.ss05</key>
+      <integer>-30</integer>
     </dict>
     <key>zhecyrillic</key>
     <dict>

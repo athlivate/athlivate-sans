@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="shchacyrillic.BGR" format="2">
   <advance width="1754.0"/>
-  <anchor x="869.3333333333333" y="1102.6666666666667" name="top"/>
+  <anchor x="955.4416740564395" y="1102.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="1621.1735878755176" y="1124.43994140625" type="curve" smooth="yes"/>

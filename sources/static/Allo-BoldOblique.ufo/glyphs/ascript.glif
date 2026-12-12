@@ -2,12 +2,12 @@
 <glyph name="ascript" format="2">
   <advance width="1281.18"/>
   <unicode hex="0251"/>
-  <anchor x="622.14" y="0.0" name="bottom"/>
-  <anchor x="1143.42" y="0.0" name="bottomr"/>
-  <anchor x="1143.42" y="0.0" name="ogonek"/>
-  <anchor x="630.1600000000001" y="1118.0" name="top"/>
-  <anchor x="1143.42" y="1118.0" name="topr"/>
-  <anchor x="1031.0" y="561.24" name="rhotichook"/>
+  <anchor x="533.6030978585842" y="0.0" name="bottom"/>
+  <anchor x="1054.8830978585843" y="0.0" name="bottomr"/>
+  <anchor x="1054.8830978585843" y="0.0" name="ogonek"/>
+  <anchor x="718.6969021414159" y="1118.0" name="top"/>
+  <anchor x="1231.9569021414159" y="1118.0" name="topr"/>
+  <anchor x="1031.354781146327" y="561.24" name="rhotichook"/>
   <outline>
     <contour>
       <point x="436.237117911254" y="-18.600000381469727" type="curve" smooth="yes"/>

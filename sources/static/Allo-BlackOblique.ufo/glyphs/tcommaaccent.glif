@@ -2,7 +2,7 @@
 <glyph name="tcommaaccent" format="2">
   <advance width="842"/>
   <unicode hex="021B"/>
-  <anchor x="713" y="1562" name="raccent"/>
+  <anchor x="871.8595936455099" y="1562" name="raccent"/>
   <outline>
     <contour>
       <point x="793.3368899343845" y="1118.0" type="curve" smooth="yes"/>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="m.sc" format="2">
   <advance width="1664.32"/>
-  <anchor x="832.04" y="0.0" name="bottom"/>
-  <anchor x="1558.12" y="0.0" name="cyrtic"/>
-  <anchor x="832.04" y="1118.0" name="top"/>
+  <anchor x="743.5030978585842" y="0.0" name="bottom"/>
+  <anchor x="1469.583097858584" y="0.0" name="cyrtic"/>
+  <anchor x="920.5769021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="133.01480713576177" y="-8.803199768066406" type="curve" smooth="yes"/>

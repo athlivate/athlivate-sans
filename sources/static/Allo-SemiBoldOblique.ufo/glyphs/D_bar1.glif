@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Dbar1" format="2">
   <advance width="1507.84"/>
-  <anchor x="697.68" y="0.0" name="bottom"/>
-  <anchor x="433.08" y="745.0" name="cross"/>
-  <anchor x="664.12" y="1490.0" name="top"/>
-  <anchor x="208.24" y="1490.0" name="topl"/>
+  <anchor x="609.1430978585842" y="0.0" name="bottom"/>
+  <anchor x="462.53950590036374" y="745.0" name="cross"/>
+  <anchor x="811.5759139421433" y="1490.0" name="top"/>
+  <anchor x="355.6959139421433" y="1490.0" name="topl"/>
   <outline>
     <contour>
       <point x="1459.2664794921875" y="746.5599975585938" type="curve" smooth="yes"/>

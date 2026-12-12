@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.Oslash" format="2">
   <advance width="1129.3333333333333"/>
-  <anchor x="566.6666666666666" y="745.0" name="_center"/>
+  <anchor x="596.1261725670304" y="745.0" name="_center"/>
   <outline>
     <contour>
       <point x="33.31341283296767" y="0.37517207860946655" type="curve" smooth="yes"/>

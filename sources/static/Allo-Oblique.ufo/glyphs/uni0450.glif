@@ -2,10 +2,10 @@
 <glyph name="uni0450" format="2">
   <advance width="1172"/>
   <unicode hex="0450"/>
-  <anchor x="592" y="0" name="bottom"/>
-  <anchor x="594" y="0" name="cedilla"/>
-  <anchor x="1064" y="260" name="ogonek"/>
-  <anchor x="589" y="1558" name="top"/>
+  <anchor x="503.4630978585842" y="0" name="bottom"/>
+  <anchor x="505.4630978585842" y="0" name="cedilla"/>
+  <anchor x="1016.6430523429636" y="260" name="ogonek"/>
+  <anchor x="747.2260558842117" y="1558" name="top"/>
   <outline>
     <contour>
       <point x="974.556141520246" y="190.0" type="qcurve" smooth="yes"/>

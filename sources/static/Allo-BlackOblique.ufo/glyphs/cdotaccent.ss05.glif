@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cdotaccent.ss05" format="2">
   <advance width="1190"/>
-  <anchor x="631" y="0" name="bottom"/>
-  <anchor x="631" y="0" name="cedilla"/>
-  <anchor x="631" y="559" name="center"/>
-  <anchor x="625" y="1600" name="top"/>
-  <anchor x="1166" y="707" name="topr"/>
+  <anchor x="542.4630978585842" y="0" name="bottom"/>
+  <anchor x="542.4630978585842" y="0" name="cedilla"/>
+  <anchor x="631.0" y="559" name="center"/>
+  <anchor x="789.8782023778423" y="1600" name="top"/>
+  <anchor x="1189.4408971680314" y="707" name="topr"/>
   <outline>
     <contour>
       <point x="1030.2696485189651" y="191.1553497314453" type="curve" smooth="yes"/>

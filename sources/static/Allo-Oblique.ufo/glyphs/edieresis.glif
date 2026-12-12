@@ -2,10 +2,10 @@
 <glyph name="edieresis" format="2">
   <advance width="1172"/>
   <unicode hex="00EB"/>
-  <anchor x="592" y="0" name="bottom"/>
-  <anchor x="594" y="0" name="cedilla"/>
-  <anchor x="1064" y="260" name="ogonek"/>
-  <anchor x="589" y="1538" name="top"/>
+  <anchor x="503.4630978585842" y="0" name="bottom"/>
+  <anchor x="505.4630978585842" y="0" name="cedilla"/>
+  <anchor x="1016.6430523429636" y="260" name="ogonek"/>
+  <anchor x="744.058367077721" y="1538" name="top"/>
   <outline>
     <contour>
       <point x="974.556141520246" y="190.0" type="qcurve" smooth="yes"/>

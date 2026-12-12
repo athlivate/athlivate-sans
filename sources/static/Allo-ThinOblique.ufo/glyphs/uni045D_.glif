@@ -2,8 +2,8 @@
 <glyph name="uni045D" format="2">
   <advance width="1136"/>
   <unicode hex="045D"/>
-  <anchor x="948" y="0" name="cyrtic"/>
-  <anchor x="564" y="1557" name="top"/>
+  <anchor x="859.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="722.0676714438872" y="1557" name="top"/>
   <outline>
     <contour>
       <point x="860.361137647308" y="5.670000076293945" type="curve" smooth="yes"/>

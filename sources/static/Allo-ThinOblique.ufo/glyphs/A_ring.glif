@@ -2,10 +2,10 @@
 <glyph name="Aring" format="2">
   <advance width="1277"/>
   <unicode hex="00C5"/>
-  <anchor x="640" y="0" name="bottom"/>
-  <anchor x="1223" y="0" name="ogonek"/>
-  <anchor x="552" y="1490" name="tonos"/>
-  <anchor x="640" y="1490" name="top"/>
+  <anchor x="551.4630978585842" y="0" name="bottom"/>
+  <anchor x="1134.4630978585842" y="0" name="ogonek"/>
+  <anchor x="699.4559139421433" y="1490" name="tonos"/>
+  <anchor x="787.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="-11.692624511908065" y="-10.06956672668457" type="curve" smooth="yes"/>

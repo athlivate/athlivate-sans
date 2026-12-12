@@ -2,11 +2,11 @@
 <glyph name="o.sups" format="2">
   <advance width="718"/>
   <unicode hex="1D52"/>
-  <anchor x="401" y="916" name="bottom"/>
-  <anchor x="401" y="1207" name="center"/>
-  <anchor x="710" y="1205" name="ogonek"/>
-  <anchor x="401" y="1499" name="top"/>
-  <anchor x="401" y="1506" name="tophorn"/>
+  <anchor x="457.54324519585947" y="916" name="bottom"/>
+  <anchor x="503.6331173302995" y="1207" name="center"/>
+  <anchor x="812.3163484496504" y="1205" name="ogonek"/>
+  <anchor x="549.881373905064" y="1499" name="top"/>
+  <anchor x="550.9900649873358" y="1506" name="tophorn"/>
   <outline>
     <contour>
       <point x="747.7572456176817" y="1353.0" type="curve" smooth="yes"/>

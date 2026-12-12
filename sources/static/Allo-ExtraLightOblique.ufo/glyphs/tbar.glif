@@ -2,7 +2,7 @@
 <glyph name="tbar" format="2">
   <advance width="529.6666666666667"/>
   <unicode hex="0167"/>
-  <anchor x="261.6666666666667" y="1538.0" name="raccent"/>
+  <anchor x="416.7250337443877" y="1538.0" name="raccent"/>
   <outline>
     <contour>
       <point x="488.5151989290637" y="747.6666870117188" type="curve" smooth="yes"/>

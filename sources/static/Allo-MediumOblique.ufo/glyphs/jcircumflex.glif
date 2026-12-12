@@ -2,10 +2,10 @@
 <glyph name="jcircumflex" format="2">
   <advance width="494.62"/>
   <unicode hex="0135"/>
-  <anchor x="457.14" y="0.0" name="_right"/>
-  <anchor x="190.36" y="-446.38" name="bottom"/>
-  <anchor x="245.9" y="656.48" name="cross"/>
-  <anchor x="247.72" y="1562.3200000000002" name="top"/>
+  <anchor x="368.6030978585842" y="0.0" name="_right"/>
+  <anchor x="31.12345138651773" y="-446.38" name="bottom"/>
+  <anchor x="261.3393152428358" y="656.48" name="cross"/>
+  <anchor x="406.63027666641375" y="1562.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="214.6401834909019" y="1047.4329833984375" type="curve" smooth="yes"/>

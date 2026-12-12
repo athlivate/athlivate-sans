@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zdotaccent.ss05" format="2">
   <advance width="1116.8600000000001"/>
-  <anchor x="545.98" y="0.0" name="bottom"/>
-  <anchor x="1002.8399999999999" y="0.0" name="bottomr"/>
-  <anchor x="549.46" y="558.0" name="cross"/>
-  <anchor x="550.0" y="1549.98" name="top"/>
+  <anchor x="457.4430978585842" y="0.0" name="bottom"/>
+  <anchor x="914.3030978585841" y="0.0" name="bottomr"/>
+  <anchor x="549.3016155596755" y="558.0" name="cross"/>
+  <anchor x="706.955812672809" y="1549.98" name="top"/>
   <outline>
     <contour>
       <point x="100.52559785858422" y="0.0" type="curve" smooth="yes"/>

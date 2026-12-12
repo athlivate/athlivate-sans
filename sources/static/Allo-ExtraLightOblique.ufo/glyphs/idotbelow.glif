@@ -2,10 +2,10 @@
 <glyph name="idotbelow" format="2">
   <advance width="439.0"/>
   <unicode hex="1ECB"/>
-  <anchor x="219.33333333333334" y="0.0" name="bottom"/>
-  <anchor x="219.33333333333334" y="586.3333333333334" name="cross"/>
-  <anchor x="264.0" y="0.0" name="ogonek"/>
-  <anchor x="219.33333333333334" y="1531.0" name="top"/>
+  <anchor x="130.79643119191758" y="0.0" name="bottom"/>
+  <anchor x="223.66250803553734" y="586.3333333333334" name="cross"/>
+  <anchor x="175.4630978585842" y="0.0" name="ogonek"/>
+  <anchor x="373.2830093287826" y="1531.0" name="top"/>
   <outline>
     <contour>
       <point x="115.7999170627826" y="-10.079999923706055" type="curve" smooth="yes"/>

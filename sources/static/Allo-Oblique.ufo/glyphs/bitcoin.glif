@@ -2,10 +2,10 @@
 <glyph name="bitcoin" format="2">
   <advance width="1310"/>
   <unicode hex="20BF"/>
-  <anchor x="642" y="0" name="bottom"/>
-  <anchor x="331" y="422" name="cross"/>
-  <anchor x="634" y="1490" name="top"/>
-  <anchor x="176" y="1490" name="topl"/>
+  <anchor x="553.4630978585842" y="0" name="bottom"/>
+  <anchor x="309.3013316755385" y="422" name="cross"/>
+  <anchor x="781.4559139421433" y="1490" name="top"/>
+  <anchor x="323.4559139421433" y="1490" name="topl"/>
   <outline>
     <contour>
       <point x="307.64875601723503" y="-185.99349975585938" type="curve" smooth="yes"/>

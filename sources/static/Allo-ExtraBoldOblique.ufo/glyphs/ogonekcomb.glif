@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ogonekcomb" format="2">
   <unicode hex="0328"/>
-  <anchor x="496.0" y="0.0" name="_ogonek"/>
+  <anchor x="407.4630978585842" y="0.0" name="_ogonek"/>
   <outline>
     <contour>
       <point x="307.50996128960156" y="-428.25" type="qcurve" smooth="yes"/>

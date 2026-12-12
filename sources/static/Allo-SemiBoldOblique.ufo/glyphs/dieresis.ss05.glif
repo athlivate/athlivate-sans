@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dieresis.ss05" format="2">
   <advance width="1224.48"/>
-  <anchor x="612.24" y="1118.0" name="_top"/>
-  <anchor x="612.24" y="1554.92" name="top"/>
+  <anchor x="700.7769021414158" y="1118.0" name="_top"/>
+  <anchor x="769.9782318080122" y="1554.92" name="top"/>
   <outline>
     <contour>
       <point x="670.7009363642904" y="1418.56005859375" type="curve" smooth="yes"/>

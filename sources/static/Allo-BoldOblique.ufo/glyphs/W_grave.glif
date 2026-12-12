@@ -2,8 +2,8 @@
 <glyph name="Wgrave" format="2">
   <advance width="2069.5"/>
   <unicode hex="1E80"/>
-  <anchor x="1048.92" y="0.0" name="bottom"/>
-  <anchor x="1043.92" y="1942.96" name="top"/>
+  <anchor x="960.3830978585843" y="0.0" name="bottom"/>
+  <anchor x="1263.1177300315453" y="1942.96" name="top"/>
   <outline>
     <contour>
       <point x="453.3725127065687" y="-9.172800064086914" type="curve" smooth="yes"/>

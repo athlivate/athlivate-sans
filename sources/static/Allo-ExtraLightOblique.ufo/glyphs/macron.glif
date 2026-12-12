@@ -2,8 +2,8 @@
 <glyph name="macron" format="2">
   <advance width="834.6666666666666"/>
   <unicode hex="00AF"/>
-  <anchor x="417.3333333333333" y="1118.0" name="_top"/>
-  <anchor x="417.3333333333333" y="1459.0" name="top"/>
+  <anchor x="505.8702354747491" y="1118.0" name="_top"/>
+  <anchor x="559.879329625416" y="1459.0" name="top"/>
   <outline>
     <contour>
       <point x="777.2460084991139" y="1459.0" type="curve" smooth="yes"/>

@@ -2,9 +2,9 @@
 <glyph name="M" format="2">
   <advance width="1853.52"/>
   <unicode hex="004D"/>
-  <anchor x="924.52" y="0.0" name="bottom"/>
-  <anchor x="1710.84" y="0.0" name="cyrtic"/>
-  <anchor x="924.52" y="1490.0" name="top"/>
+  <anchor x="835.9830978585842" y="0.0" name="bottom"/>
+  <anchor x="1622.3030978585841" y="0.0" name="cyrtic"/>
+  <anchor x="1071.9759139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="141.08236877441874" y="-9.475199699401855" type="curve" smooth="yes"/>

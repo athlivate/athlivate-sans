@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Zhe-cy.BGR" format="2">
   <advance width="1903"/>
-  <anchor x="1509" y="0" name="cyrtic"/>
-  <anchor x="715" y="1490" name="top"/>
+  <anchor x="1420.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="862.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="856.773095417178" y="0.0" type="curve" smooth="yes"/>

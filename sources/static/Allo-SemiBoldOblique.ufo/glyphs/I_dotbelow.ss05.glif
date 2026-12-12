@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idotbelow.ss05" format="2">
   <advance width="544.56"/>
-  <anchor x="271.56" y="0.0" name="bottom"/>
-  <anchor x="271.56" y="775.84" name="cross"/>
-  <anchor x="404.44" y="0.0" name="ogonek"/>
-  <anchor x="424.04" y="0.0" name="right"/>
-  <anchor x="140.12" y="1490.0" name="tonos"/>
-  <anchor x="273.0" y="1490.0" name="top"/>
+  <anchor x="183.0230978585842" y="0.0" name="bottom"/>
+  <anchor x="305.9040820399724" y="775.84" name="cross"/>
+  <anchor x="315.9030978585842" y="0.0" name="ogonek"/>
+  <anchor x="335.5030978585842" y="0.0" name="right"/>
+  <anchor x="287.5759139421433" y="1490.0" name="tonos"/>
+  <anchor x="420.4559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="460.7143561408801" y="1498.4000244140625" type="curve" smooth="yes"/>

@@ -2,9 +2,9 @@
 <glyph name="Pe-cy.turn" format="2">
   <advance width="1458.26"/>
   <unicode hex="EE87"/>
-  <anchor x="1333.0800000000002" y="0.0" name="cyrtic"/>
-  <anchor x="728.4000000000001" y="0.0" name="cyrtic_center"/>
-  <anchor x="728.4000000000001" y="1490.0" name="top"/>
+  <anchor x="1244.5430978585844" y="0.0" name="cyrtic"/>
+  <anchor x="639.8630978585843" y="0.0" name="cyrtic_center"/>
+  <anchor x="875.8559139421434" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1261.5828437805817" y="107.58499908447266" type="curve" smooth="yes"/>

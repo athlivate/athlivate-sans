@@ -2,8 +2,8 @@
 <glyph name="J" format="2">
   <advance width="1169.36"/>
   <unicode hex="004A"/>
-  <anchor x="886.36" y="884.0" name="cross"/>
-  <anchor x="892.8" y="1490.0" name="top"/>
+  <anchor x="937.8349431054743" y="884.0" name="cross"/>
+  <anchor x="1040.2559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1010.569631635557" y="441.1199951171875" type="curve" smooth="yes"/>

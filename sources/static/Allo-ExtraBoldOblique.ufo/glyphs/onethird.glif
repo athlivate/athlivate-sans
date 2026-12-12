@@ -2,7 +2,7 @@
 <glyph name="onethird" format="2">
   <advance width="1866.8400000000001"/>
   <unicode hex="2153"/>
-  <anchor x="1385.72" y="834.8" name="top"/>
+  <anchor x="1429.4024286415072" y="834.8" name="top"/>
   <outline>
     <contour>
       <point x="549.7327587551545" y="1513.0" type="curve" smooth="yes"/>

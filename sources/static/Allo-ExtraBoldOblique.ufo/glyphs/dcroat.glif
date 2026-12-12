@@ -2,12 +2,12 @@
 <glyph name="dcroat" format="2">
   <advance width="1275.92"/>
   <unicode hex="0111"/>
-  <anchor x="633.56" y="0.0" name="bottom"/>
-  <anchor x="936.16" y="1304.0" name="cross"/>
-  <anchor x="504.28000000000003" y="1304.0" name="top"/>
-  <anchor x="1179.72" y="1490.0" name="topbar"/>
-  <anchor x="1187.8" y="0.0" name="bottomr"/>
-  <anchor x="1310.8" y="1490.0" name="raccent"/>
+  <anchor x="545.0230978585842" y="0.0" name="bottom"/>
+  <anchor x="1054.1564080417795" y="1304.0" name="cross"/>
+  <anchor x="622.2764080417795" y="1304.0" name="top"/>
+  <anchor x="1327.1759139421433" y="1490.0" name="topbar"/>
+  <anchor x="1099.2630978585842" y="0.0" name="bottomr"/>
+  <anchor x="1458.2559139421433" y="1490.0" name="raccent"/>
   <outline>
     <contour>
       <point x="789.1876831054688" y="181.36000061035156" type="curve"/>

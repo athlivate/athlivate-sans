@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="k" format="2">
-  <advance width="1159"/>
+  <advance width="1179"/>
   <unicode hex="006B"/>
-  <anchor x="614" y="0" name="bottom"/>
-  <anchor x="292" y="1490" name="top"/>
+  <anchor x="525.4630978585842" y="0" name="bottom"/>
+  <anchor x="439.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="147.64690507047231" y="-8.399999618530273" type="curve" smooth="yes"/>
@@ -36,9 +36,9 @@
       <point x="904.3370999082606" y="1123.8800048828125"/>
       <point x="830.6522864697583" y="1089.2264404296875"/>
       <point x="779.7373430859568" y="1029.773193359375" type="curve" smooth="yes"/>
-      <point x="533.9843525793901" y="742.0" type="line"/>
+      <point x="519.7700375470546" y="725.35498046875" type="line"/>
       <point x="627.8624329197561" y="1407.8231201171875" type="line" smooth="yes"/>
-      <point x="641.6644145955481" y="1505.9530029296875"/>
+      <point x="643.4044048299231" y="1505.9530029296875"/>
       <point x="607.406565414668" y="1545.8800048828125"/>
       <point x="509.2282817232617" y="1545.8800048828125" type="curve" smooth="yes"/>
       <point x="455.7856547701367" y="1545.8800048828125"/>

@@ -2,7 +2,7 @@
 <glyph name="hardsigncyrillic" format="2">
   <advance width="1358.74"/>
   <unicode hex="044A"/>
-  <anchor x="626.0" y="1104.0" name="top"/>
+  <anchor x="712.3195199768722" y="1104.0" name="top"/>
   <outline>
     <contour>
       <point x="143.6197405694993" y="893.1599731445312" type="curve" smooth="yes"/>

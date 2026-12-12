@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ydotbelow.ss05" format="2">
   <advance width="1184.4"/>
-  <anchor x="972.76" y="0.0" name="bottom"/>
-  <anchor x="800.72" y="0.0" name="ogonek"/>
-  <anchor x="621.28" y="1118.0" name="top"/>
+  <anchor x="884.2230978585842" y="0.0" name="bottom"/>
+  <anchor x="712.1830978585842" y="0.0" name="ogonek"/>
+  <anchor x="709.8169021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="300.5461308900309" y="-398.8031921386719" type="curve" smooth="yes"/>

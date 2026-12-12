@@ -2,10 +2,10 @@
 <glyph name="u.sups" format="2">
   <advance width="737"/>
   <unicode hex="1D58"/>
-  <anchor x="436" y="898" name="bottom"/>
-  <anchor x="758" y="898" name="ogonek"/>
-  <anchor x="588" y="1517" name="rtophorn"/>
-  <anchor x="433" y="1517" name="top"/>
+  <anchor x="489.6923252700178" y="898" name="bottom"/>
+  <anchor x="811.6923252700178" y="898" name="ogonek"/>
+  <anchor x="739.7322938309057" y="1517" name="rtophorn"/>
+  <anchor x="584.7322938309057" y="1517" name="top"/>
   <outline>
     <contour>
       <point x="608.1995046661706" y="1158.739990234375" type="curve"/>

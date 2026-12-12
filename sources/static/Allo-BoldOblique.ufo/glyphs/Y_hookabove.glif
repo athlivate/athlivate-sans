@@ -2,11 +2,11 @@
 <glyph name="Yhookabove" format="2">
   <advance width="1369.48"/>
   <unicode hex="1EF6"/>
-  <anchor x="732.6200000000001" y="0.0" name="bottom"/>
-  <anchor x="736.1600000000001" y="352.90000000000003" name="cross"/>
-  <anchor x="882.94" y="0.0" name="ogonek"/>
-  <anchor x="37.760000000000005" y="1490.0" name="tonos"/>
-  <anchor x="729.9200000000001" y="1490.0" name="top"/>
+  <anchor x="644.0830978585843" y="0.0" name="bottom"/>
+  <anchor x="703.5169668491131" y="352.90000000000003" name="cross"/>
+  <anchor x="794.4030978585843" y="0.0" name="ogonek"/>
+  <anchor x="185.2159139421433" y="1490.0" name="tonos"/>
+  <anchor x="877.3759139421434" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="552.8202666128187" y="-9.172800064086914" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Ebreve" format="2">
   <advance width="1244.3333333333335"/>
   <unicode hex="0114"/>
-  <anchor x="668.0" y="0.0" name="bottom"/>
-  <anchor x="668.0" y="0.0" name="cedilla"/>
-  <anchor x="1115.0" y="0.0" name="ogonek"/>
-  <anchor x="187.0" y="1490.0" name="tonos"/>
-  <anchor x="625.0" y="1921.3333333333335" name="top"/>
+  <anchor x="579.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="579.4630978585842" y="0.0" name="cedilla"/>
+  <anchor x="1026.4630978585842" y="0.0" name="ogonek"/>
+  <anchor x="334.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="840.77240253546" y="1921.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="146.9130948068264" y="0.0" type="curve" smooth="yes"/>

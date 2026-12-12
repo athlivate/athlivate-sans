@@ -2,10 +2,10 @@
 <glyph name="F" format="2">
   <advance width="1185.32"/>
   <unicode hex="0046"/>
-  <anchor x="276.92" y="0.0" name="bottom"/>
-  <anchor x="272.28" y="311.44" name="cross"/>
-  <anchor x="140.12" y="0.0" name="lfthook"/>
-  <anchor x="617.76" y="1490.0" name="top"/>
+  <anchor x="188.38309785858422" y="0.0" name="bottom"/>
+  <anchor x="233.07034795325777" y="311.44" name="cross"/>
+  <anchor x="51.583097858584225" y="0.0" name="lfthook"/>
+  <anchor x="765.2159139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="142.59437744141093" y="-9.475199699401855" type="curve" smooth="yes"/>

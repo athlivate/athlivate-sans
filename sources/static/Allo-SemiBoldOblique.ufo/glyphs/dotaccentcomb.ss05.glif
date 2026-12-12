@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotaccentcomb.ss05" format="2">
-  <anchor x="266.96" y="1118.0" name="_top"/>
-  <anchor x="266.96" y="1560.96" name="top"/>
+  <anchor x="355.4969021414158" y="1118.0" name="_top"/>
+  <anchor x="425.6548738275724" y="1560.96" name="top"/>
   <outline>
     <contour>
       <point x="553.6609278193686" y="1418.56005859375" type="curve" smooth="yes"/>

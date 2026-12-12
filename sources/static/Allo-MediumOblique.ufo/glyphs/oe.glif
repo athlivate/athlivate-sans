@@ -2,12 +2,12 @@
 <glyph name="oe" format="2">
   <advance width="2005.3200000000002"/>
   <unicode hex="0153"/>
-  <anchor x="1423.04" y="0.0" name="bottom"/>
+  <anchor x="1334.5030978585842" y="0.0" name="bottom"/>
   <anchor x="610.86" y="559.0" name="center"/>
-  <anchor x="1908.0" y="268.46000000000004" name="ogonek"/>
-  <anchor x="1423.04" y="1118.0" name="top"/>
-  <anchor x="617.86" y="1132.0" name="tophorn"/>
-  <anchor x="1425.76" y="0.0" name="cedilla"/>
+  <anchor x="1861.9829847081091" y="268.46000000000004" name="ogonek"/>
+  <anchor x="1511.5769021414158" y="1118.0" name="top"/>
+  <anchor x="708.6142843059592" y="1132.0" name="tophorn"/>
+  <anchor x="1337.2230978585842" y="0.0" name="cedilla"/>
   <outline>
     <contour>
       <point x="1819.6864013671875" y="196.0" type="qcurve" smooth="yes"/>

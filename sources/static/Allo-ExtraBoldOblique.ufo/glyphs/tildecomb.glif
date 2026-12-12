@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tildecomb" format="2">
   <unicode hex="0303"/>
-  <anchor x="500.2" y="1118.0" name="_top"/>
-  <anchor x="501.72" y="1558.24" name="top"/>
+  <anchor x="588.7369021414157" y="1118.0" name="_top"/>
+  <anchor x="659.9840681498897" y="1558.24" name="top"/>
   <outline>
     <contour>
       <point x="1001.4903260564306" y="1471.3592529296875" type="curve" smooth="yes"/>

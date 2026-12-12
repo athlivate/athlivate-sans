@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="gravecomb" format="2">
   <unicode hex="0300"/>
-  <anchor x="457.62" y="1118.0" name="_top"/>
-  <anchor x="457.62" y="1570.96" name="top"/>
+  <anchor x="546.1569021414158" y="1118.0" name="_top"/>
+  <anchor x="617.8987182308177" y="1570.96" name="top"/>
   <outline>
     <contour>
       <point x="517.112039837227" y="1277.6800537109375" type="curve" smooth="yes"/>

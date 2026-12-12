@@ -2,11 +2,11 @@
 <glyph name="abrevegrave.1" format="2">
   <advance width="1312"/>
   <unicode hex="E031"/>
-  <anchor x="641" y="0" name="bottom"/>
-  <anchor x="1200" y="0" name="bottomr"/>
-  <anchor x="1200" y="0" name="ogonek"/>
-  <anchor x="655" y="1893" name="top"/>
-  <anchor x="1200" y="1118" name="topr"/>
+  <anchor x="552.4630978585842" y="0" name="bottom"/>
+  <anchor x="1111.4630978585842" y="0" name="bottomr"/>
+  <anchor x="1111.4630978585842" y="0" name="ogonek"/>
+  <anchor x="866.2848433929314" y="1893" name="top"/>
+  <anchor x="1288.5369021414158" y="1118" name="topr"/>
   <outline>
     <contour>
       <point x="399.2457156940407" y="-14.0" type="curve" smooth="yes"/>

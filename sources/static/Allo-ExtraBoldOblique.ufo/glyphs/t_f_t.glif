@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="t_f_t" format="2">
   <advance width="2194.2"/>
-  <anchor x="677.3240787810785" y="0.0" name="caret_1"/>
-  <anchor x="1387.3754387810784" y="0.0" name="caret_2"/>
+  <anchor x="588.7871766396627" y="0.0" name="caret_1"/>
+  <anchor x="1298.8385366396626" y="0.0" name="caret_2"/>
   <outline>
     <contour>
       <point x="311.69039120409957" y="1313.1800537109375" type="curve" smooth="yes"/>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="brevecomb" format="2">
   <unicode hex="0306"/>
-  <anchor x="364.6666666666667" y="1118.0" name="_top"/>
-  <anchor x="364.6666666666667" y="1549.3333333333335" name="top"/>
+  <anchor x="453.2035688080825" y="1118.0" name="_top"/>
+  <anchor x="521.5200574013991" y="1549.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="788.886985262953" y="1507.84130859375" type="curve" smooth="yes"/>

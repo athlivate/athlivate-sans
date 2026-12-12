@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tcommaaccent.ss05" format="2">
   <advance width="842"/>
-  <anchor x="713" y="1562" name="raccent"/>
+  <anchor x="871.8595936455099" y="1562" name="raccent"/>
   <outline>
     <contour>
       <point x="793.3368899343845" y="1118.0" type="curve" smooth="yes"/>

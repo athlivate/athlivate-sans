@@ -2,8 +2,8 @@
 <glyph name="v" format="2">
   <advance width="1097"/>
   <unicode hex="0076"/>
-  <anchor x="561" y="0" name="bottom"/>
-  <anchor x="561" y="1118" name="top"/>
+  <anchor x="472.4630978585842" y="0" name="bottom"/>
+  <anchor x="649.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="430.31726630594665" y="-10.079999923706055" type="curve" smooth="yes"/>

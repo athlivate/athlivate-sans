@@ -2,10 +2,10 @@
 <glyph name="Ncommaaccent" format="2">
   <advance width="1526.52"/>
   <unicode hex="0145"/>
-  <anchor x="763.76" y="0.0" name="bottom"/>
-  <anchor x="140.12" y="0.0" name="lfthook"/>
-  <anchor x="1384.76" y="0.0" name="lfthook2"/>
-  <anchor x="763.76" y="1490.0" name="top"/>
+  <anchor x="675.2230978585842" y="0.0" name="bottom"/>
+  <anchor x="51.583097858584225" y="0.0" name="lfthook"/>
+  <anchor x="1296.2230978585842" y="0.0" name="lfthook2"/>
+  <anchor x="911.2159139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="144.33036987305155" y="-9.475199699401855" type="curve" smooth="yes"/>

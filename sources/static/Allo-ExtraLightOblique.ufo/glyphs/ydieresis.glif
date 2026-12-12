@@ -2,9 +2,9 @@
 <glyph name="ydieresis" format="2">
   <advance width="1087.0"/>
   <unicode hex="00FF"/>
-  <anchor x="774.3333333333333" y="0.0" name="bottom"/>
-  <anchor x="598.3333333333334" y="0.0" name="ogonek"/>
-  <anchor x="548.6666666666666" y="1490.6666666666667" name="top"/>
+  <anchor x="685.7964311919175" y="0.0" name="bottom"/>
+  <anchor x="509.7964311919176" y="0.0" name="ogonek"/>
+  <anchor x="696.2281702356929" y="1490.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="245.21054470185044" y="-400.0799865722656" type="curve" smooth="yes"/>

@@ -2,8 +2,8 @@
 <glyph name="zero.sups" format="2">
   <advance width="1068.28"/>
   <unicode hex="2070"/>
-  <anchor x="508.92" y="1306.28" name="center"/>
-  <anchor x="508.92" y="1723.68" name="top"/>
+  <anchor x="627.2775245657194" y="1306.28" name="center"/>
+  <anchor x="693.3871899571809" y="1723.68" name="top"/>
   <outline>
     <contour>
       <point x="1008.4954082074048" y="1317.0" type="curve" smooth="yes"/>

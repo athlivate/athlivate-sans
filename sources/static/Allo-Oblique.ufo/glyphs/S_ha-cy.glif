@@ -2,8 +2,8 @@
 <glyph name="Sha-cy" format="2">
   <advance width="1925"/>
   <unicode hex="0428"/>
-  <anchor x="1755" y="0" name="cyrtic"/>
-  <anchor x="963" y="1490" name="top"/>
+  <anchor x="1666.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="1110.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="308.36464320070723" y="1432.5999755859375" type="curve" smooth="yes"/>

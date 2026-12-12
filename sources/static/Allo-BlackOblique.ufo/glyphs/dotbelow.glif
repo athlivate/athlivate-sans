@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotbelow" format="2">
   <unicode hex="0323"/>
-  <anchor x="322" y="0" name="_bottom"/>
+  <anchor x="233.4630978585842" y="0" name="_bottom"/>
   <outline>
     <contour>
       <point x="382.2645346418724" y="-298.0" type="curve" smooth="yes"/>

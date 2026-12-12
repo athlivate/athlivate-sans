@@ -2,12 +2,12 @@
 <glyph name="Ihookabove.1" format="2">
   <advance width="581.6666666666667"/>
   <unicode hex="E01C"/>
-  <anchor x="416.6666666666667" y="0.0" name="bottom"/>
-  <anchor x="416.33333333333337" y="768.6666666666667" name="cross"/>
-  <anchor x="741.0000000000001" y="0.0" name="ogonek"/>
-  <anchor x="760.6666666666667" y="0.0" name="right"/>
-  <anchor x="116.00000000000001" y="1490.0" name="tonos"/>
-  <anchor x="416.6666666666667" y="1490.0" name="top"/>
+  <anchor x="328.1297645252509" y="0.0" name="bottom"/>
+  <anchor x="449.5412709880445" y="768.6666666666667" name="cross"/>
+  <anchor x="652.4630978585843" y="0.0" name="ogonek"/>
+  <anchor x="672.129764525251" y="0.0" name="right"/>
+  <anchor x="263.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="564.1225806088099" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="33.563096332705314" y="0.0" type="curve" smooth="yes"/>

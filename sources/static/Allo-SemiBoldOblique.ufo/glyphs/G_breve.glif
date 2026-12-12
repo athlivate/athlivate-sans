@@ -2,10 +2,10 @@
 <glyph name="Gbreve" format="2">
   <advance width="1532.12"/>
   <unicode hex="011E"/>
-  <anchor x="775.24" y="0.0" name="bottom"/>
-  <anchor x="1149.0" y="407.12" name="cross"/>
-  <anchor x="764.24" y="1938.64" name="top"/>
-  <anchor x="1418.68" y="1014.0" name="topr"/>
+  <anchor x="686.7030978585842" y="0.0" name="bottom"/>
+  <anchor x="1124.9445712035094" y="407.12" name="cross"/>
+  <anchor x="982.7535092493432" y="1938.64" name="top"/>
+  <anchor x="1490.744920347664" y="1014.0" name="topr"/>
   <outline>
     <contour>
       <point x="1438.397085516556" y="600.4000244140625" type="curve" smooth="yes"/>

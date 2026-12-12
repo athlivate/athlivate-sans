@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="hookabovecomb" format="2">
   <unicode hex="0309"/>
-  <anchor x="303" y="1118" name="_top"/>
+  <anchor x="391.5369021414158" y="1118" name="_top"/>
   <outline>
     <contour>
       <point x="393.2421926100774" y="1221.0" type="curve" smooth="yes"/>

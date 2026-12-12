@@ -2,10 +2,10 @@
 <glyph name="Zacute" format="2">
   <advance width="1311.52"/>
   <unicode hex="0179"/>
-  <anchor x="652.28" y="0.0" name="bottom"/>
-  <anchor x="1205.36" y="0.0" name="bottomr"/>
-  <anchor x="652.76" y="745.0" name="cross"/>
-  <anchor x="654.92" y="1938.64" name="top"/>
+  <anchor x="563.7430978585842" y="0.0" name="bottom"/>
+  <anchor x="1116.823097858584" y="0.0" name="bottomr"/>
+  <anchor x="682.2195059003637" y="745.0" name="cross"/>
+  <anchor x="873.4335092493432" y="1938.64" name="top"/>
   <outline>
     <contour>
       <point x="106.68709688202172" y="0.0" type="curve" smooth="yes"/>

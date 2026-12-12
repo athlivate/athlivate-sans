@@ -359,6 +359,7 @@
       <string>lacute.ss02</string>
       <string>lcommaaccent.ss02</string>
       <string>lcaron.ss02</string>
+      <string>ldotbelow.ss02</string>
       <string>m</string>
       <string>shacyrillic.BGR</string>
       <string>tecyrillic.BGR</string>
@@ -1785,6 +1786,8 @@
       <string>base</string>
       <key>eturn</key>
       <string>base</string>
+      <key>f</key>
+      <string>base</string>
       <key>g</key>
       <string>base</string>
       <key>gbreve</key>
@@ -1952,6 +1955,10 @@
       <key>ldot.ss05</key>
       <string>base</string>
       <key>ldotbelow</key>
+      <string>base</string>
+      <key>ldotbelow.ss02</key>
+      <string>base</string>
+      <key>ldotbelow.ss02.ss05</key>
       <string>base</string>
       <key>ldotbelow.ss05</key>
       <string>base</string>
@@ -2826,6 +2833,8 @@
       <string>uni013C.ss02</string>
       <key>ldotbelow</key>
       <string>uni1E37</string>
+      <key>ldotbelow.ss02</key>
+      <string>uni1E37.ss02</string>
       <key>leftArrow</key>
       <string>arrowleft</string>
       <key>leftArrow.case</key>

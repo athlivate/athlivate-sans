@@ -2,8 +2,8 @@
 <glyph name="zecyrillic" format="2">
   <advance width="993.0000000000001"/>
   <unicode hex="0437"/>
-  <anchor x="481.33333333333337" y="0.0" name="cedilla"/>
-  <anchor x="481.33333333333337" y="1118.0" name="top"/>
+  <anchor x="392.7964311919176" y="0.0" name="cedilla"/>
+  <anchor x="569.8702354747492" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="848.5972149731081" y="301.760009765625" type="curve" smooth="yes"/>

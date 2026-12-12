@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Adotbelow.ss05" format="2">
   <advance width="1390.22"/>
-  <anchor x="709.54" y="0.0" name="bottom"/>
-  <anchor x="1378.42" y="0.0" name="ogonek"/>
-  <anchor x="476.94" y="1490.0" name="tonos"/>
-  <anchor x="709.54" y="1490.0" name="top"/>
+  <anchor x="621.0030978585842" y="0.0" name="bottom"/>
+  <anchor x="1289.8830978585843" y="0.0" name="ogonek"/>
+  <anchor x="624.3959139421432" y="1490.0" name="tonos"/>
+  <anchor x="856.9959139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="47.847491532378555" y="-9.766716957092285" type="curve" smooth="yes"/>

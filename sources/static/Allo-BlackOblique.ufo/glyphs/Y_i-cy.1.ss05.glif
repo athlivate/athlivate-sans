@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Yi-cy.1.ss05" format="2">
   <advance width="856"/>
-  <anchor x="506" y="0" name="bottom"/>
-  <anchor x="504" y="788" name="cross"/>
-  <anchor x="962" y="0" name="ogonek"/>
-  <anchor x="988" y="0" name="right"/>
-  <anchor x="49" y="1490" name="tonos"/>
-  <anchor x="428" y="1957" name="top"/>
+  <anchor x="417.4630978585842" y="0" name="bottom"/>
+  <anchor x="540.2700368343188" y="788" name="cross"/>
+  <anchor x="873.4630978585842" y="0" name="ogonek"/>
+  <anchor x="899.4630978585842" y="0" name="right"/>
+  <anchor x="196.45591394214327" y="1490" name="tonos"/>
+  <anchor x="649.4214475737017" y="1957" name="top"/>
   <outline>
     <contour>
       <point x="45.16309480682641" y="0.0" type="curve" smooth="yes"/>

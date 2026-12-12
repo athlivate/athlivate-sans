@@ -2,10 +2,10 @@
 <glyph name="rcaron" format="2">
   <advance width="759"/>
   <unicode hex="0159"/>
-  <anchor x="243" y="0" name="bottom"/>
-  <anchor x="339" y="0" name="bottomr"/>
-  <anchor x="238" y="536" name="cross"/>
-  <anchor x="415" y="1558" name="top"/>
+  <anchor x="154.4630978585842" y="0" name="bottom"/>
+  <anchor x="250.4630978585842" y="0" name="bottomr"/>
+  <anchor x="234.35715787253565" y="536" name="cross"/>
+  <anchor x="573.2260558842117" y="1558" name="top"/>
   <outline>
     <contour>
       <point x="120.16658576395447" y="-10.079999923706055" type="curve" smooth="yes"/>

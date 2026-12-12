@@ -2,10 +2,10 @@
 <glyph name="igrave" format="2">
   <advance width="494.62"/>
   <unicode hex="00EC"/>
-  <anchor x="248.26" y="0.0" name="bottom"/>
-  <anchor x="247.18" y="597.7" name="cross"/>
-  <anchor x="355.7" y="0.0" name="ogonek"/>
-  <anchor x="248.36" y="1562.3200000000002" name="top"/>
+  <anchor x="159.7230978585842" y="0.0" name="bottom"/>
+  <anchor x="253.30947784055957" y="597.7" name="cross"/>
+  <anchor x="267.1630978585842" y="0.0" name="ogonek"/>
+  <anchor x="407.2702766664138" y="1562.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="124.1744726160263" y="-9.777600288391113" type="curve" smooth="yes"/>

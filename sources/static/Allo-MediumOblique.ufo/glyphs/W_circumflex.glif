@@ -2,8 +2,8 @@
 <glyph name="Wcircumflex" format="2">
   <advance width="2006.5"/>
   <unicode hex="0174"/>
-  <anchor x="1013.64" y="0.0" name="bottom"/>
-  <anchor x="1008.64" y="1934.3200000000002" name="top"/>
+  <anchor x="925.1030978585842" y="0.0" name="bottom"/>
+  <anchor x="1226.4692884671413" y="1934.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="434.5510137537216" y="-9.777600288391113" type="curve" smooth="yes"/>

@@ -2,13 +2,13 @@
 <glyph name="Hbar" format="2">
   <advance width="1558"/>
   <unicode hex="0126"/>
-  <anchor x="785" y="0" name="bottom"/>
-  <anchor x="306" y="1" name="cedilla"/>
-  <anchor x="1361" y="0" name="cyrtic"/>
-  <anchor x="1170" y="0" name="lfthook"/>
-  <anchor x="1361" y="0" name="right"/>
-  <anchor x="210" y="1490" name="tonos"/>
-  <anchor x="785" y="1490" name="top"/>
+  <anchor x="696.4630978585842" y="0" name="bottom"/>
+  <anchor x="217.62148229890875" y="1" name="cedilla"/>
+  <anchor x="1272.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="1081.4630978585842" y="0" name="lfthook"/>
+  <anchor x="1272.4630978585842" y="0" name="right"/>
+  <anchor x="357.4559139421433" y="1490" name="tonos"/>
+  <anchor x="932.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1513.5232485083638" y="1176.0" type="curve" smooth="yes"/>

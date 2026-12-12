@@ -2,13 +2,13 @@
 <glyph name="tugrik" format="2">
   <advance width="1252.6666666666667"/>
   <unicode hex="20AE"/>
-  <anchor x="622.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="665.0" y="0.0" name="bottomr"/>
-  <anchor x="622.6666666666667" y="0.0" name="cedilla"/>
-  <anchor x="626.3333333333333" y="766.3333333333334" name="cross"/>
-  <anchor x="669.0" y="0.0" name="cyrtic"/>
-  <anchor x="644.3333333333334" y="0.0" name="right"/>
-  <anchor x="621.6666666666667" y="1490.0" name="top"/>
+  <anchor x="533.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="576.4630978585842" y="0.0" name="bottomr"/>
+  <anchor x="534.129764525251" y="0.0" name="cedilla"/>
+  <anchor x="659.1717072939538" y="766.3333333333334" name="cross"/>
+  <anchor x="580.4630978585842" y="0.0" name="cyrtic"/>
+  <anchor x="555.7964311919176" y="0.0" name="right"/>
+  <anchor x="769.12258060881" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1007.9639704675565" y="1046.5283203125" type="curve" smooth="yes"/>

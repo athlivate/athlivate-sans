@@ -2,10 +2,10 @@
 <glyph name="racute" format="2">
   <advance width="847.16"/>
   <unicode hex="0155"/>
-  <anchor x="287.08" y="0.0" name="bottom"/>
-  <anchor x="463.64" y="0.0" name="bottomr"/>
-  <anchor x="278.28" y="536.0" name="cross"/>
-  <anchor x="455.8" y="1576.24" name="top"/>
+  <anchor x="198.5430978585842" y="0.0" name="bottom"/>
+  <anchor x="375.1030978585842" y="0.0" name="bottomr"/>
+  <anchor x="274.6371578725356" y="536.0" name="cross"/>
+  <anchor x="616.9149880757313" y="1576.24" name="top"/>
   <outline>
     <contour>
       <point x="137.0888122627149" y="-8.803199768066406" type="curve" smooth="yes"/>

@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yi-cy.ss05" format="2">
   <advance width="514.24"/>
-  <anchor x="258.52" y="0.0" name="bottom"/>
-  <anchor x="256.36" y="600.4" name="cross"/>
-  <anchor x="385.4" y="0.0" name="ogonek"/>
-  <anchor x="257.72" y="1554.92" name="top"/>
+  <anchor x="169.9830978585842" y="0.0" name="bottom"/>
+  <anchor x="262.91711582943583" y="600.4" name="cross"/>
+  <anchor x="296.8630978585842" y="0.0" name="ogonek"/>
+  <anchor x="415.4582318080122" y="1554.92" name="top"/>
   <outline>
     <contour>
       <point x="128.18237487793436" y="-9.475199699401855" type="curve" smooth="yes"/>

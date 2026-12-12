@@ -2,10 +2,10 @@
 <glyph name="Gdotaccent" format="2">
   <advance width="1510"/>
   <unicode hex="0120"/>
-  <anchor x="755" y="0" name="bottom"/>
-  <anchor x="1041" y="354" name="cross"/>
-  <anchor x="740" y="1839" name="top"/>
-  <anchor x="1344" y="1024" name="topr"/>
+  <anchor x="666.4630978585842" y="0" name="bottom"/>
+  <anchor x="1008.5311897334701" y="354" name="cross"/>
+  <anchor x="942.7320836154064" y="1839" name="top"/>
+  <anchor x="1417.6487647509093" y="1024" name="topr"/>
   <outline>
     <contour>
       <point x="1364.928526382393" y="628.0" type="curve" smooth="yes"/>

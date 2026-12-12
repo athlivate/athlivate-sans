@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="commaaccentright.cn" format="2">
   <advance width="546"/>
-  <anchor x="249" y="1490" name="_raccent"/>
+  <anchor x="396.4559139421433" y="1490" name="_raccent"/>
   <outline>
     <contour>
       <point x="361.21970993546734" y="1182.0" type="curve" smooth="yes"/>

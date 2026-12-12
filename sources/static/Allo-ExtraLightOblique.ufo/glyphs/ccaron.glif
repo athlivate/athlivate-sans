@@ -2,11 +2,11 @@
 <glyph name="ccaron" format="2">
   <advance width="1103.6666666666665"/>
   <unicode hex="010D"/>
-  <anchor x="591.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="591.3333333333334" y="0.0" name="cedilla"/>
+  <anchor x="502.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="502.7964311919176" y="0.0" name="cedilla"/>
   <anchor x="591.3333333333334" y="559.0" name="center"/>
-  <anchor x="585.6666666666667" y="1557.3333333333335" name="top"/>
-  <anchor x="994.6666666666667" y="873.6666666666666" name="topr"/>
+  <anchor x="743.7871329239955" y="1557.3333333333335" name="top"/>
+  <anchor x="1044.504970555454" y="873.6666666666666" name="topr"/>
   <outline>
     <contour>
       <point x="926.3726222177586" y="208.14402770996094" type="curve" smooth="yes"/>

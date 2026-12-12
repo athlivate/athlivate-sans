@@ -2,9 +2,9 @@
 <glyph name="Che-cy" format="2">
   <advance width="1374"/>
   <unicode hex="0427"/>
-  <anchor x="671" y="640" name="cross"/>
-  <anchor x="1152" y="0" name="cyrtic"/>
-  <anchor x="669" y="1490" name="top"/>
+  <anchor x="683.8291396662875" y="640" name="cross"/>
+  <anchor x="1063.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="816.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1141.3488327998207" y="775.8699951171875" type="curve"/>

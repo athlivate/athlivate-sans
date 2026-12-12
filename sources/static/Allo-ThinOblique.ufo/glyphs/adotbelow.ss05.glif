@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="adotbelow.ss05" format="2">
   <advance width="1056"/>
-  <anchor x="520" y="0" name="bottom"/>
-  <anchor x="868" y="0" name="ogonek"/>
-  <anchor x="516" y="1118" name="top"/>
+  <anchor x="431.4630978585842" y="0" name="bottom"/>
+  <anchor x="779.4630978585842" y="0" name="ogonek"/>
+  <anchor x="604.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="777.8604345075072" y="274.0" type="curve"/>

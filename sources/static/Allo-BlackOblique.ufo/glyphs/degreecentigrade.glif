@@ -2,10 +2,10 @@
 <glyph name="degreecentigrade" format="2">
   <advance width="2360"/>
   <unicode hex="2103"/>
-  <anchor x="1694" y="6" name="cedilla"/>
-  <anchor x="1698" y="745" name="center"/>
-  <anchor x="1702" y="1490" name="top"/>
-  <anchor x="2379" y="946" name="topr"/>
+  <anchor x="1606.4134045005314" y="6" name="cedilla"/>
+  <anchor x="1727.4595059003636" y="745" name="center"/>
+  <anchor x="1849.4559139421433" y="1490" name="top"/>
+  <anchor x="2440.2947784055955" y="946" name="topr"/>
   <outline>
     <contour>
       <point x="918.8039776640121" y="1126.0" type="curve" smooth="yes"/>

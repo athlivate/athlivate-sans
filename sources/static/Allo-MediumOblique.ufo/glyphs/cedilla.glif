@@ -2,7 +2,7 @@
 <glyph name="cedilla" format="2">
   <advance width="591.98"/>
   <unicode hex="00B8"/>
-  <anchor x="287.4" y="0.0" name="_cedilla"/>
+  <anchor x="198.86309785858418" y="0.0" name="_cedilla"/>
   <outline>
     <contour>
       <point x="47.87490814689836" y="-438.60308837890625" type="curve" smooth="yes"/>

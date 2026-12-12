@@ -2,11 +2,11 @@
 <glyph name="Lacute" format="2">
   <advance width="1139.0"/>
   <unicode hex="0139"/>
-  <anchor x="617.0" y="0.0" name="bottom"/>
-  <anchor x="377.0" y="745.0" name="cross"/>
-  <anchor x="599.3333333333333" y="764.3333333333333" name="dot"/>
-  <anchor x="616.6666666666667" y="1490.0" name="raccent"/>
-  <anchor x="254.66666666666669" y="1929.3333333333335" name="top"/>
+  <anchor x="528.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="406.45950590036375" y="745.0" name="cross"/>
+  <anchor x="631.8549384133047" y="764.3333333333333" name="dot"/>
+  <anchor x="764.12258060881" y="1490.0" name="raccent"/>
+  <anchor x="471.7061447247229" y="1929.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="147.8431027413967" y="0.0" type="curve" smooth="yes"/>

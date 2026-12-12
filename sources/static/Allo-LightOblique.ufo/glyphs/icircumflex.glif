@@ -2,10 +2,10 @@
 <glyph name="icircumflex" format="2">
   <advance width="457.0"/>
   <unicode hex="00EE"/>
-  <anchor x="228.66666666666669" y="0.0" name="bottom"/>
-  <anchor x="228.66666666666669" y="590.6666666666667" name="cross"/>
-  <anchor x="295.0" y="0.0" name="ogonek"/>
-  <anchor x="229.0" y="1559.6666666666667" name="top"/>
+  <anchor x="140.1297645252509" y="0.0" name="bottom"/>
+  <anchor x="233.68217394361034" y="590.6666666666667" name="cross"/>
+  <anchor x="206.4630978585842" y="0.0" name="ogonek"/>
+  <anchor x="387.4900299514193" y="1559.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="117.98325141336854" y="-10.079999923706055" type="curve" smooth="yes"/>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ldot.ss05" format="2">
   <advance width="893.98"/>
-  <anchor x="265.70000000000005" y="0.0" name="bottom"/>
-  <anchor x="415.1" y="0.0" name="bottomr"/>
-  <anchor x="415.1" y="745.0" name="centerr"/>
-  <anchor x="265.70000000000005" y="768.0" name="cross"/>
-  <anchor x="542.52" y="1490.0" name="raccent"/>
-  <anchor x="266.70000000000005" y="1490.0" name="top"/>
+  <anchor x="177.16309785858425" y="0.0" name="bottom"/>
+  <anchor x="326.56309785858423" y="0.0" name="bottomr"/>
+  <anchor x="444.5595059003638" y="745.0" name="centerr"/>
+  <anchor x="298.80234802782815" y="768.0" name="cross"/>
+  <anchor x="689.9759139421433" y="1490.0" name="raccent"/>
+  <anchor x="414.15591394214334" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="467.52643846154297" y="1545.8800048828125" type="curve" smooth="yes"/>

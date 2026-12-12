@@ -2,11 +2,11 @@
 <glyph name="cent" format="2">
   <advance width="1068"/>
   <unicode hex="00A2"/>
-  <anchor x="585" y="190" name="bottom"/>
-  <anchor x="585" y="190" name="cedilla"/>
-  <anchor x="585" y="749" name="center"/>
-  <anchor x="585" y="1308" name="top"/>
-  <anchor x="963" y="1089" name="topr"/>
+  <anchor x="526.5561415202461" y="190" name="bottom"/>
+  <anchor x="526.5561415202461" y="190" name="cedilla"/>
+  <anchor x="615.0930436616619" y="749" name="center"/>
+  <anchor x="703.6299458030777" y="1308" name="top"/>
+  <anchor x="1046.9437533720043" y="1089" name="topr"/>
   <outline>
     <contour>
       <point x="470.96655829813415" y="-10.079999923706055" type="curve" smooth="yes"/>

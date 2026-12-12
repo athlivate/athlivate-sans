@@ -2,6 +2,7 @@
 <glyph name="f" format="2">
   <advance width="819.04"/>
   <unicode hex="0066"/>
+  <anchor x="540.5" y="1602.0" name="top"/>
   <outline>
     <contour>
       <point x="790.56" y="1091.180275440966"/>

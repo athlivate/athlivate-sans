@@ -2,7 +2,7 @@
 <glyph name="hungarumlaut" format="2">
   <advance width="888.3333333333333"/>
   <unicode hex="02DD"/>
-  <anchor x="422.33333333333337" y="1118.0" name="_top"/>
+  <anchor x="510.87023547474917" y="1118.0" name="_top"/>
   <outline>
     <contour>
       <point x="665.1047257045009" y="1295.9107666015625" type="curve" smooth="yes"/>

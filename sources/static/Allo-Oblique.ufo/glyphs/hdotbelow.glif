@@ -2,11 +2,11 @@
 <glyph name="hdotbelow" format="2">
   <advance width="1189"/>
   <unicode hex="1E25"/>
-  <anchor x="594" y="0" name="bottom"/>
-  <anchor x="240" y="0" name="cedilla"/>
-  <anchor x="320" y="1304" name="cross"/>
-  <anchor x="855" y="0" name="lfthook"/>
-  <anchor x="241" y="1490" name="top"/>
+  <anchor x="505.4630978585842" y="0" name="bottom"/>
+  <anchor x="151.4630978585842" y="0" name="cedilla"/>
+  <anchor x="437.99640804177955" y="1304" name="cross"/>
+  <anchor x="766.4630978585842" y="0" name="lfthook"/>
+  <anchor x="388.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="674.0960049733844" y="970.0" type="curve" smooth="yes"/>

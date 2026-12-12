@@ -2,9 +2,9 @@
 <glyph name="Sacute" format="2">
   <advance width="1287.06"/>
   <unicode hex="015A"/>
-  <anchor x="642.8199999999999" y="0.0" name="bottom"/>
-  <anchor x="642.1" y="0.0" name="cedilla"/>
-  <anchor x="640.1" y="1934.3200000000002" name="top"/>
+  <anchor x="554.2830978585841" y="0.0" name="bottom"/>
+  <anchor x="553.5630978585842" y="0.0" name="cedilla"/>
+  <anchor x="857.9292884671413" y="1934.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="1166.717487272293" y="412.0" type="curve" smooth="yes"/>

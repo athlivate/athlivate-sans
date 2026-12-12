@@ -2,8 +2,8 @@
 <glyph name="Rcaron" format="2">
   <advance width="1307.0"/>
   <unicode hex="0158"/>
-  <anchor x="670.78" y="0.0" name="bottom"/>
-  <anchor x="640.96" y="1934.3200000000002" name="top"/>
+  <anchor x="582.2430978585842" y="0.0" name="bottom"/>
+  <anchor x="858.7892884671413" y="1934.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="144.12549910179865" y="-9.771100044250488" type="curve" smooth="yes"/>

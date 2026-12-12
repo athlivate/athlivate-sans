@@ -2,10 +2,10 @@
 <glyph name="uni012F.ccmp" format="2">
   <advance width="514.24"/>
   <unicode hex="E04C"/>
-  <anchor x="253.88" y="-462.4" name="bottom"/>
-  <anchor x="256.36" y="600.4" name="cross"/>
-  <anchor x="385.4" y="0.0" name="ogonek"/>
-  <anchor x="257.08" y="1118.0" name="top"/>
+  <anchor x="92.10613265251865" y="-462.4" name="bottom"/>
+  <anchor x="262.91711582943583" y="600.4" name="cross"/>
+  <anchor x="296.8630978585842" y="0.0" name="ogonek"/>
+  <anchor x="345.6169021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="225.77951635046497" y="-408.68585205078125" type="curve" smooth="yes"/>

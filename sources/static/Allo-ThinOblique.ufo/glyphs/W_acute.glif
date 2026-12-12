@@ -2,8 +2,8 @@
 <glyph name="Wacute" format="2">
   <advance width="1874"/>
   <unicode hex="1E82"/>
-  <anchor x="939" y="0" name="bottom"/>
-  <anchor x="938" y="1929" name="top"/>
+  <anchor x="850.4630978585842" y="0" name="bottom"/>
+  <anchor x="1154.9866832446146" y="1929" name="top"/>
   <outline>
     <contour>
       <point x="409.8958490696185" y="-10.079999923706055" type="curve" smooth="yes"/>

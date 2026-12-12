@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ringcomb" format="2">
   <unicode hex="030A"/>
-  <anchor x="229" y="1118" name="_top"/>
+  <anchor x="317.5369021414158" y="1118" name="_top"/>
   <outline>
     <contour>
       <point x="529.3690031194258" y="1420.0" type="curve" smooth="yes"/>

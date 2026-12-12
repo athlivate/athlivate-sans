@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="kacyrillic" format="2">
-  <advance width="1133"/>
+  <advance width="1153"/>
   <unicode hex="043A"/>
-  <anchor x="1166" y="0" name="cyrtic"/>
-  <anchor x="617" y="1118" name="top"/>
+  <anchor x="1077.4630978585842" y="0" name="cyrtic"/>
+  <anchor x="705.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="142.43267167203481" y="-8.399999618530273" type="curve" smooth="yes"/>

@@ -194,6 +194,7 @@
       <string>lacute.ss02</string>
       <string>lcommaaccent.ss02</string>
       <string>lcaron.ss02</string>
+      <string>ldotbelow.ss02</string>
       <string>Pi</string>
       <string>afii10029</string>
       <string>afii10145</string>
@@ -214,6 +215,7 @@
       <string>lcommaaccent.ss05</string>
       <string>ldotbelow.ss05</string>
       <string>lcommaaccent.ss02.ss05</string>
+      <string>ldotbelow.ss02.ss05</string>
       <string>exclamdown.case.ss05</string>
     </array>
     <key>public.kern1.H.dnom</key>
@@ -1254,6 +1256,7 @@
       <string>lacute.ss02</string>
       <string>lcommaaccent.ss02</string>
       <string>lcaron.ss02</string>
+      <string>ldotbelow.ss02</string>
       <string>germandbls</string>
       <string>Thorn</string>
       <string>Pi</string>
@@ -1302,6 +1305,7 @@
       <string>ldotbelow.ss05</string>
       <string>ldot.ss02.ss05</string>
       <string>lcommaaccent.ss02.ss05</string>
+      <string>ldotbelow.ss02.ss05</string>
       <string>exclamdown.case.ss05</string>
       <string>questiondown.case.ss05</string>
     </array>

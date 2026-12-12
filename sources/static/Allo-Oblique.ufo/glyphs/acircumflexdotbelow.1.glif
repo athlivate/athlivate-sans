@@ -2,11 +2,11 @@
 <glyph name="acircumflexdotbelow.1" format="2">
   <advance width="1245"/>
   <unicode hex="E037"/>
-  <anchor x="600" y="0" name="bottom"/>
-  <anchor x="1077" y="0" name="bottomr"/>
-  <anchor x="1077" y="0" name="ogonek"/>
-  <anchor x="601" y="1558" name="top"/>
-  <anchor x="1077" y="1118" name="topr"/>
+  <anchor x="511.4630978585842" y="0" name="bottom"/>
+  <anchor x="988.4630978585842" y="0" name="bottomr"/>
+  <anchor x="988.4630978585842" y="0" name="ogonek"/>
+  <anchor x="759.2260558842117" y="1558" name="top"/>
+  <anchor x="1165.5369021414158" y="1118" name="topr"/>
   <outline>
     <contour>
       <point x="479.6618712907954" y="-24.0" type="curve" smooth="yes"/>

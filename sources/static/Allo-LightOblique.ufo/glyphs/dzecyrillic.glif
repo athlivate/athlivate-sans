@@ -2,10 +2,10 @@
 <glyph name="dzecyrillic" format="2">
   <advance width="1030.6666666666667"/>
   <unicode hex="0455"/>
-  <anchor x="527.6666666666667" y="0.0" name="bottom"/>
-  <anchor x="525.0" y="0.0" name="cedilla"/>
-  <anchor x="108.00000000000001" y="266.0" name="rthook"/>
-  <anchor x="527.6666666666667" y="1118.0" name="top"/>
+  <anchor x="439.12976452525095" y="0.0" name="bottom"/>
+  <anchor x="436.4630978585842" y="0.0" name="cedilla"/>
+  <anchor x="61.593358984910886" y="266.0" name="rthook"/>
+  <anchor x="616.2035688080825" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="886.6119677172433" y="304.0" type="qcurve" smooth="yes"/>

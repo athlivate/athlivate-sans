@@ -2,10 +2,10 @@
 <glyph name="etilde" format="2">
   <advance width="1208.48"/>
   <unicode hex="1EBD"/>
-  <anchor x="606.44" y="0.0" name="bottom"/>
-  <anchor x="611.48" y="0.0" name="cedilla"/>
-  <anchor x="1133.1599999999999" y="295.72" name="ogonek"/>
-  <anchor x="604.96" y="1558.24" name="top"/>
+  <anchor x="517.9030978585843" y="0.0" name="bottom"/>
+  <anchor x="522.9430978585842" y="0.0" name="cedilla"/>
+  <anchor x="1091.460544551356" y="295.72" name="ogonek"/>
+  <anchor x="763.2240681498897" y="1558.24" name="top"/>
   <outline>
     <contour>
       <point x="993.7498926054088" y="128.875" type="qcurve" smooth="yes"/>

@@ -2,7 +2,7 @@
 <glyph name="U-cy" format="2">
   <advance width="1287.4"/>
   <unicode hex="0423"/>
-  <anchor x="673.72" y="1490.0" name="top"/>
+  <anchor x="821.1759139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="392.5730609130906" y="-9.475199699401855" type="curve" smooth="yes"/>

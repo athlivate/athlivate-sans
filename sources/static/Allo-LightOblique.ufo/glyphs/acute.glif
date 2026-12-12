@@ -2,8 +2,8 @@
 <glyph name="acute" format="2">
   <advance width="609.0"/>
   <unicode hex="00B4"/>
-  <anchor x="224.66666666666669" y="1118.0" name="_top"/>
-  <anchor x="226.0" y="1557.6666666666667" name="top"/>
+  <anchor x="313.2035688080825" y="1118.0" name="_top"/>
+  <anchor x="384.17326107077025" y="1557.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="348.5532832263271" y="1270.3333740234375" type="curve" smooth="yes"/>

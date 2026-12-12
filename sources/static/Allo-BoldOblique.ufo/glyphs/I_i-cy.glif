@@ -2,11 +2,11 @@
 <glyph name="Ii-cy" format="2">
   <advance width="1528.8200000000002"/>
   <unicode hex="0418"/>
-  <anchor x="762.1800000000001" y="0.0" name="bottom"/>
-  <anchor x="1403.64" y="0.0" name="lfthook"/>
-  <anchor x="123.18" y="0.0" name="lfthook2"/>
-  <anchor x="738.72" y="1490.0" name="top"/>
-  <anchor x="1352.8" y="0.0" name="cyrtic"/>
+  <anchor x="673.6430978585843" y="0.0" name="bottom"/>
+  <anchor x="1315.1030978585843" y="0.0" name="lfthook"/>
+  <anchor x="34.64309785858423" y="0.0" name="lfthook2"/>
+  <anchor x="886.1759139421433" y="1490.0" name="top"/>
+  <anchor x="1264.2630978585842" y="0.0" name="cyrtic"/>
   <outline>
     <contour>
       <point x="1330.8028432745662" y="99.12419891357422" type="curve" smooth="yes"/>

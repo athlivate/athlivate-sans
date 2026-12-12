@@ -2,12 +2,12 @@
 <glyph name="Itilde" format="2">
   <advance width="528"/>
   <unicode hex="0128"/>
-  <anchor x="264" y="0" name="bottom"/>
-  <anchor x="264" y="769" name="cross"/>
-  <anchor x="358" y="0" name="ogonek"/>
-  <anchor x="374" y="0" name="right"/>
-  <anchor x="170" y="1490" name="tonos"/>
-  <anchor x="264" y="1893" name="top"/>
+  <anchor x="175.4630978585842" y="0" name="bottom"/>
+  <anchor x="297.26073246815264" y="769" name="cross"/>
+  <anchor x="269.4630978585842" y="0" name="ogonek"/>
+  <anchor x="285.4630978585842" y="0" name="right"/>
+  <anchor x="317.4559139421433" y="1490" name="tonos"/>
+  <anchor x="475.2848433929314" y="1893" name="top"/>
   <outline>
     <contour>
       <point x="440.98635931470824" y="1498.4000244140625" type="curve" smooth="yes"/>

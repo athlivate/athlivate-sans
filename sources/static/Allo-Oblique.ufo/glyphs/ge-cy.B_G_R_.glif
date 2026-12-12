@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ge-cy.BGR" format="2">
   <advance width="1054"/>
-  <anchor x="539" y="0" name="bottom"/>
-  <anchor x="536" y="0" name="cedilla"/>
-  <anchor x="99" y="271" name="rthook"/>
-  <anchor x="539" y="1118" name="top"/>
+  <anchor x="450.4630978585842" y="0" name="bottom"/>
+  <anchor x="447.4630978585842" y="0" name="cedilla"/>
+  <anchor x="53.385281186533554" y="271" name="rthook"/>
+  <anchor x="627.5369021414158" y="1118" name="top"/>
   <outline>
     <contour>
       <point x="864.074372322304" y="190.42262268066406" type="curve" smooth="yes"/>

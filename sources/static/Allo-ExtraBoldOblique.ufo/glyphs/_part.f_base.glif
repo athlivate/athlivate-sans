@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.f_base" format="2">
   <advance width="803.6800000000001"/>
-  <anchor x="362.36" y="0.0" name="bottom"/>
-  <anchor x="357.36" y="768.0" name="cross"/>
-  <anchor x="424.15999999999997" y="1552.0" name="top"/>
+  <anchor x="273.8230978585842" y="0.0" name="bottom"/>
+  <anchor x="390.4623480278281" y="768.0" name="cross"/>
+  <anchor x="581.4357492422645" y="1552.0" name="top"/>
   <outline>
     <contour>
       <point x="215.72081604689453" y="-8.803199768066406" type="curve" smooth="yes"/>

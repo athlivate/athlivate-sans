@@ -2,14 +2,14 @@
 <glyph name="afii10048" format="2">
   <advance width="2034.3333333333335"/>
   <unicode hex="042E"/>
-  <anchor x="1264.0" y="0.0" name="bottom"/>
-  <anchor x="257.33333333333337" y="768.0" name="cross"/>
-  <anchor x="1913.3333333333335" y="744.0" name="ogonek"/>
-  <anchor x="341.0" y="-0.6666666666666666" name="right"/>
-  <anchor x="761.0" y="1490.0" name="tonos"/>
-  <anchor x="1264.0" y="1490.0" name="top"/>
-  <anchor x="1264.0" y="745.0" name="center"/>
-  <anchor x="1274.3333333333335" y="1510.0" name="tophorn"/>
+  <anchor x="1175.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="290.43568136116147" y="768.0" name="cross"/>
+  <anchor x="1942.6344547933727" y="744.0" name="ogonek"/>
+  <anchor x="252.35750823170122" y="-0.6666666666666666" name="right"/>
+  <anchor x="908.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="1411.4559139421433" y="1490.0" name="top"/>
+  <anchor x="1293.4595059003636" y="745.0" name="center"/>
+  <anchor x="1424.9569360819676" y="1510.0" name="tophorn"/>
   <outline>
     <contour>
       <point x="427.1140636832321" y="1497.7332763671875" type="curve" smooth="yes"/>

@@ -2,7 +2,7 @@
 <glyph name="gheupturncyrillic" format="2">
   <advance width="890.32"/>
   <unicode hex="0491"/>
-  <anchor x="494" y="1385" name="top"/>
+  <anchor x="624.825547708067" y="1385" name="top"/>
   <outline>
     <contour>
       <point x="309.96689481719704" y="1118.0" type="line" smooth="yes"/>

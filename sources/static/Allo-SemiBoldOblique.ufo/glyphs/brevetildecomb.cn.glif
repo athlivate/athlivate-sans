@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="brevetildecomb.cn" format="2">
   <advance width="812.4"/>
-  <anchor x="406.2" y="1118.0" name="_top"/>
-  <anchor x="406.2" y="1860.4" name="top"/>
+  <anchor x="494.7369021414158" y="1118.0" name="_top"/>
+  <anchor x="612.3215106383515" y="1860.4" name="top"/>
   <outline>
     <contour>
       <point x="857.4350622862697" y="1466.7713623046875" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Ecircumflex" format="2">
   <advance width="1247.28"/>
   <unicode hex="00CA"/>
-  <anchor x="642.32" y="0.0" name="bottom"/>
-  <anchor x="643.4" y="0.0" name="cedilla"/>
-  <anchor x="1146.5800000000002" y="0.0" name="ogonek"/>
-  <anchor x="125.18" y="1490.0" name="tonos"/>
-  <anchor x="621.76" y="1942.96" name="top"/>
+  <anchor x="553.7830978585843" y="0.0" name="bottom"/>
+  <anchor x="554.8630978585842" y="0.0" name="cedilla"/>
+  <anchor x="1058.0430978585844" y="0.0" name="ogonek"/>
+  <anchor x="272.63591394214325" y="1490.0" name="tonos"/>
+  <anchor x="840.9577300315452" y="1942.96" name="top"/>
   <outline>
     <contour>
       <point x="144.22809724823264" y="0.0" type="curve" smooth="yes"/>

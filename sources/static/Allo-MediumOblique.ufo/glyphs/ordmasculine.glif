@@ -2,11 +2,11 @@
 <glyph name="ordmasculine" format="2">
   <advance width="748.3199999999999"/>
   <unicode hex="00BA"/>
-  <anchor x="482.7" y="666.44" name="bottom"/>
-  <anchor x="482.7" y="1085.44" name="center"/>
-  <anchor x="902.0" y="1081.8" name="ogonek"/>
-  <anchor x="482.7" y="1505.44" name="top"/>
-  <anchor x="482.7" y="1515.44" name="tophorn"/>
+  <anchor x="499.71682426846814" y="666.44" name="bottom"/>
+  <anchor x="566.0799047644489" y="1085.44" name="center"/>
+  <anchor x="984.8033854016676" y="1081.8" name="ogonek"/>
+  <anchor x="632.601369700754" y="1505.44" name="top"/>
+  <anchor x="634.1852141039994" y="1515.44" name="tophorn"/>
   <outline>
     <contour>
       <point x="799.23748304984" y="1351.3599853515625" type="curve" smooth="yes"/>

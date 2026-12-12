@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni021A.ss05" format="2">
   <advance width="1298.94"/>
-  <anchor x="650.2" y="0.0" name="bottom"/>
-  <anchor x="759.28" y="0.0" name="bottomr"/>
-  <anchor x="651.2" y="0.0" name="cedilla"/>
-  <anchor x="654.38" y="745.54" name="cross"/>
-  <anchor x="763.28" y="0.0" name="cyrtic"/>
-  <anchor x="713.64" y="0.0" name="right"/>
-  <anchor x="650.2" y="1490.0" name="top"/>
+  <anchor x="561.6630978585843" y="0.0" name="bottom"/>
+  <anchor x="670.7430978585842" y="0.0" name="bottomr"/>
+  <anchor x="562.6630978585843" y="0.0" name="cedilla"/>
+  <anchor x="683.925033498139" y="745.54" name="cross"/>
+  <anchor x="674.7430978585842" y="0.0" name="cyrtic"/>
+  <anchor x="625.1030978585842" y="0.0" name="right"/>
+  <anchor x="797.6559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="266.53688400927024" y="1293.56005859375" type="curve" smooth="yes"/>

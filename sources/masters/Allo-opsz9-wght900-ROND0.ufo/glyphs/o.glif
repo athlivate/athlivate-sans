@@ -4,7 +4,7 @@
   <unicode hex="006F"/>
   <anchor x="650" y="0" name="bottom"/>
   <anchor x="650" y="559" name="center"/>
-  <anchor x="1229" y="556" name="ogonek"/>
+  <anchor x="901" y="38" name="ogonek"/>
   <anchor x="650" y="1118" name="top"/>
   <anchor x="657" y="1132" name="tophorn"/>
   <outline>

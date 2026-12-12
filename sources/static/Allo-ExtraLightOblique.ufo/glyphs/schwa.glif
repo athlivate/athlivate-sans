@@ -2,10 +2,10 @@
 <glyph name="schwa" format="2">
   <advance width="1151.3333333333333"/>
   <unicode hex="0259"/>
-  <anchor x="579.3333333333334" y="1118.0" name="top"/>
-  <anchor x="576.0" y="0.0" name="cedilla"/>
-  <anchor x="675.3333333333333" y="-20.0" name="ogonek"/>
-  <anchor x="574.0" y="0.0" name="bottom"/>
+  <anchor x="667.8702354747492" y="1118.0" name="top"/>
+  <anchor x="487.4630978585842" y="0.0" name="cedilla"/>
+  <anchor x="583.6287423854268" y="-20.0" name="ogonek"/>
+  <anchor x="485.4630978585842" y="0.0" name="bottom"/>
   <outline>
     <contour>
       <point x="209.96607659946477" y="937.1520385742188" type="curve" smooth="yes"/>

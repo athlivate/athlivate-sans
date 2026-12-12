@@ -2,12 +2,12 @@
 <glyph name="dcaron" format="2">
   <advance width="1315.0"/>
   <unicode hex="010F"/>
-  <anchor x="568.3333333333334" y="0.0" name="bottom"/>
-  <anchor x="940.6666666666667" y="1304.0" name="cross"/>
-  <anchor x="564.0" y="1304.0" name="top"/>
-  <anchor x="1018.3333333333334" y="1490.0" name="topbar"/>
-  <anchor x="1025.6666666666667" y="0.0" name="bottomr"/>
-  <anchor x="1158.3333333333335" y="1490.0" name="raccent"/>
+  <anchor x="479.7964311919176" y="0.0" name="bottom"/>
+  <anchor x="1058.6630747084462" y="1304.0" name="cross"/>
+  <anchor x="681.9964080417795" y="1304.0" name="top"/>
+  <anchor x="1165.7892472754766" y="1490.0" name="topbar"/>
+  <anchor x="937.129764525251" y="0.0" name="bottomr"/>
+  <anchor x="1305.7892472754768" y="1490.0" name="raccent"/>
   <outline>
     <contour>
       <point x="891.1616953056276" y="244.3333282470703" type="curve"/>

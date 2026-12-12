@@ -2,11 +2,11 @@
 <glyph name="Ucircumflex" format="2">
   <advance width="1457.8"/>
   <unicode hex="00DB"/>
-  <anchor x="728.0" y="0.0" name="bottom"/>
-  <anchor x="1350.88" y="529.04" name="ogonek"/>
-  <anchor x="844.9200000000001" y="0.0" name="right"/>
-  <anchor x="1001.76" y="1490.0" name="rtophorn"/>
-  <anchor x="729.0" y="1948.24" name="top"/>
+  <anchor x="639.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="1346.134802167877" y="529.04" name="ogonek"/>
+  <anchor x="756.3830978585843" y="0.0" name="right"/>
+  <anchor x="1149.2159139421433" y="1490.0" name="rtophorn"/>
+  <anchor x="949.0339998764588" y="1948.24" name="top"/>
   <outline>
     <contour>
       <point x="1346.1348035705626" y="529.0399780273438" type="curve" smooth="yes"/>

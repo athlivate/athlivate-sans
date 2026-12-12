@@ -2,10 +2,10 @@
 <glyph name="afii10017" format="2">
   <advance width="1331.0"/>
   <unicode hex="0410"/>
-  <anchor x="674.0" y="0.0" name="bottom"/>
-  <anchor x="1300.3333333333335" y="0.0" name="ogonek"/>
-  <anchor x="504.00000000000006" y="1490.0" name="tonos"/>
-  <anchor x="674.0" y="1490.0" name="top"/>
+  <anchor x="585.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="1211.7964311919177" y="0.0" name="ogonek"/>
+  <anchor x="651.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="821.4559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="17.87155674169999" y="-10.069308280944824" type="curve" smooth="yes"/>

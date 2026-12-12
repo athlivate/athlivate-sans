@@ -2,7 +2,7 @@
 <glyph name="efcyrillic" format="2">
   <advance width="1320.3333333333335"/>
   <unicode hex="0444"/>
-  <anchor x="660.0" y="1475.3333333333335" name="top"/>
+  <anchor x="805.1329421507168" y="1475.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="445.4087536199811" y="-370.75" type="line" smooth="yes"/>

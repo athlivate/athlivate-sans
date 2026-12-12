@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.bottom_lfthook" format="2">
   <advance width="628"/>
-  <anchor x="331" y="0" name="_lfthook"/>
+  <anchor x="242.4630978585842" y="0" name="_lfthook"/>
   <outline>
     <contour>
       <point x="394.3793585630885" y="-171.0" type="curve" smooth="yes"/>

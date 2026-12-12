@@ -2,7 +2,7 @@
 <glyph name="tcaron" format="2">
   <advance width="654.3333333333334"/>
   <unicode hex="0165"/>
-  <anchor x="383.33333333333337" y="1550.0" name="raccent"/>
+  <anchor x="540.2923136949488" y="1550.0" name="raccent"/>
   <outline>
     <contour>
       <point x="649.236914348447" y="1118.0" type="curve" smooth="yes"/>

@@ -2,9 +2,9 @@
 <glyph name="yacute" format="2">
   <advance width="1097"/>
   <unicode hex="00FD"/>
-  <anchor x="839" y="0" name="bottom"/>
-  <anchor x="651" y="0" name="ogonek"/>
-  <anchor x="562" y="1558" name="top"/>
+  <anchor x="750.4630978585842" y="0" name="bottom"/>
+  <anchor x="562.4630978585842" y="0" name="ogonek"/>
+  <anchor x="720.2260558842117" y="1558" name="top"/>
   <outline>
     <contour>
       <point x="242.31637966278794" y="-400.0799865722656" type="curve" smooth="yes"/>

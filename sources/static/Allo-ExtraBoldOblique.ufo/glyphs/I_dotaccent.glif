@@ -2,12 +2,12 @@
 <glyph name="Idotaccent" format="2">
   <advance width="562.96"/>
   <unicode hex="0130"/>
-  <anchor x="279.96000000000004" y="0.0" name="bottom"/>
-  <anchor x="279.96000000000004" y="783.44" name="cross"/>
-  <anchor x="456.03999999999996" y="0.0" name="ogonek"/>
-  <anchor x="479.64" y="0.0" name="right"/>
-  <anchor x="106.92" y="1490.0" name="tonos"/>
-  <anchor x="282.24" y="1957.3600000000001" name="top"/>
+  <anchor x="191.42309785858424" y="0.0" name="bottom"/>
+  <anchor x="315.50780378643896" y="783.44" name="cross"/>
+  <anchor x="367.50309785858417" y="0.0" name="ogonek"/>
+  <anchor x="391.1030978585842" y="0.0" name="right"/>
+  <anchor x="254.37591394214326" y="1490.0" name="tonos"/>
+  <anchor x="503.7184659722186" y="1957.3600000000001" name="top"/>
   <outline>
     <contour>
       <point x="482.63433905103636" y="1498.4000244140625" type="curve" smooth="yes"/>

@@ -2,10 +2,10 @@
 <glyph name="gbreve" format="2">
   <advance width="1199.0"/>
   <unicode hex="011F"/>
-  <anchor x="576.3333333333333" y="-437.66666666666663" name="bottom"/>
-  <anchor x="964.6666666666666" y="560.0" name="cross"/>
-  <anchor x="585.0" y="1540.6666666666665" name="top"/>
-  <anchor x="1024.0" y="1118.0" name="topr"/>
+  <anchor x="418.47684114321214" y="-437.66666666666663" name="bottom"/>
+  <anchor x="964.8250511069912" y="560.0" name="cross"/>
+  <anchor x="740.4807255852531" y="1540.6666666666665" name="top"/>
+  <anchor x="1112.5369021414158" y="1118.0" name="topr"/>
   <outline>
     <contour>
       <point x="931.3978973242859" y="-25.66666603088379" type="curve" smooth="yes"/>

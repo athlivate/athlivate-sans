@@ -2,8 +2,8 @@
 <glyph name="wdieresis" format="2">
   <advance width="1619"/>
   <unicode hex="1E85"/>
-  <anchor x="812" y="0" name="bottom"/>
-  <anchor x="812" y="1467" name="top"/>
+  <anchor x="723.4630978585842" y="0" name="bottom"/>
+  <anchor x="955.813071814679" y="1467" name="top"/>
   <outline>
     <contour>
       <point x="333.2906244602435" y="-10.079999923706055" type="curve" smooth="yes"/>

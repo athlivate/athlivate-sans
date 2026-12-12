@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="pecyrillic.BGR" format="2">
   <advance width="1230.84"/>
-  <anchor x="614.88" y="0.0" name="bottom"/>
-  <anchor x="1103.28" y="0.0" name="bottomr"/>
-  <anchor x="128.2" y="0.0" name="lfthook"/>
-  <anchor x="614.88" y="1118.0" name="top"/>
-  <anchor x="392.04" y="1118.0" name="topr"/>
+  <anchor x="526.3430978585842" y="0.0" name="bottom"/>
+  <anchor x="1014.7430978585842" y="0.0" name="bottomr"/>
+  <anchor x="39.66309785858421" y="0.0" name="lfthook"/>
+  <anchor x="703.4169021414158" y="1118.0" name="top"/>
+  <anchor x="480.5769021414158" y="1118.0" name="topr"/>
   <outline>
     <contour>
       <point x="680.9450033037818" y="910.9600219726562" type="curve" smooth="yes"/>

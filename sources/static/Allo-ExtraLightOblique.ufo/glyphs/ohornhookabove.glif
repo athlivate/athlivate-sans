@@ -2,11 +2,11 @@
 <glyph name="ohornhookabove" format="2">
   <advance width="1169.6666666666667"/>
   <unicode hex="1EDF"/>
-  <anchor x="593.3333333333334" y="0.0" name="bottom"/>
+  <anchor x="504.7964311919176" y="0.0" name="bottom"/>
   <anchor x="593.3333333333334" y="559.0" name="center"/>
-  <anchor x="1074.3333333333333" y="554.6666666666666" name="ogonek"/>
-  <anchor x="593.3333333333334" y="1118.0" name="top"/>
-  <anchor x="600.3333333333334" y="1133.3333333333335" name="tophorn"/>
+  <anchor x="1073.6470007585935" y="554.6666666666666" name="ogonek"/>
+  <anchor x="681.8702354747492" y="1118.0" name="top"/>
+  <anchor x="691.2987968930587" y="1133.3333333333335" name="tophorn"/>
   <outline>
     <contour>
       <point x="1073.6470446710375" y="554.6666870117188" type="curve" smooth="yes"/>

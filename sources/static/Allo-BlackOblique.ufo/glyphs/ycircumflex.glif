@@ -2,9 +2,9 @@
 <glyph name="ycircumflex" format="2">
   <advance width="1212"/>
   <unicode hex="0177"/>
-  <anchor x="1015" y="0" name="bottom"/>
-  <anchor x="848" y="0" name="ogonek"/>
-  <anchor x="641" y="1582" name="top"/>
+  <anchor x="926.4630978585842" y="0" name="bottom"/>
+  <anchor x="759.4630978585842" y="0" name="ogonek"/>
+  <anchor x="803.0272824520006" y="1582" name="top"/>
   <outline>
     <contour>
       <point x="318.9344846261627" y="-398.3999938964844" type="curve" smooth="yes"/>

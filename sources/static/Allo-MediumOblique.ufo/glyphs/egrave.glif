@@ -2,10 +2,10 @@
 <glyph name="egrave" format="2">
   <advance width="1180.6399999999999"/>
   <unicode hex="00E8"/>
-  <anchor x="595.4200000000001" y="0.0" name="bottom"/>
-  <anchor x="598.14" y="0.0" name="cedilla"/>
-  <anchor x="1080.38" y="268.46000000000004" name="ogonek"/>
-  <anchor x="592.4200000000001" y="1562.3200000000002" name="top"/>
+  <anchor x="506.8830978585843" y="0.0" name="bottom"/>
+  <anchor x="509.6030978585842" y="0.0" name="cedilla"/>
+  <anchor x="1034.3629847081093" y="268.46000000000004" name="ogonek"/>
+  <anchor x="751.3302766664139" y="1562.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="989.0064481621932" y="196.0" type="qcurve" smooth="yes"/>

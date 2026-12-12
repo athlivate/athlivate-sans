@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="jecyrillic.ss05" format="2">
   <advance width="494.62"/>
-  <anchor x="457.14" y="0.0" name="_right"/>
-  <anchor x="190.36" y="-446.38" name="bottom"/>
-  <anchor x="245.9" y="656.48" name="cross"/>
-  <anchor x="246.72" y="1589.98" name="top"/>
+  <anchor x="368.6030978585842" y="0.0" name="_right"/>
+  <anchor x="31.12345138651773" y="-446.38" name="bottom"/>
+  <anchor x="261.3393152428358" y="656.48" name="cross"/>
+  <anchor x="410.0111902857904" y="1589.98" name="top"/>
   <outline>
     <contour>
       <point x="214.6401834909019" y="1047.4329833984375" type="curve" smooth="yes"/>

@@ -2,9 +2,9 @@
 <glyph name="Ge-cy" format="2">
   <advance width="1152.6666666666667"/>
   <unicode hex="0413"/>
-  <anchor x="382.00000000000006" y="745.0" name="cross"/>
-  <anchor x="327.6666666666667" y="0.0" name="cyrtic"/>
-  <anchor x="619.6666666666667" y="1490.0" name="top"/>
+  <anchor x="411.4595059003638" y="745.0" name="cross"/>
+  <anchor x="239.1297645252509" y="0.0" name="cyrtic"/>
+  <anchor x="767.12258060881" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="1156.7892269304245" y="1490.0" type="curve" smooth="yes"/>

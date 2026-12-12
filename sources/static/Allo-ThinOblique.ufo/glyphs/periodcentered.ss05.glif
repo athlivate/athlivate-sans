@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="periodcentered.ss05" format="2">
   <advance width="532"/>
-  <anchor x="87" y="697" name="_centerr"/>
+  <anchor x="108.857052764786" y="697" name="_centerr"/>
   <outline>
     <contour>
       <point x="341.857052764786" y="697.0" type="curve" smooth="yes"/>

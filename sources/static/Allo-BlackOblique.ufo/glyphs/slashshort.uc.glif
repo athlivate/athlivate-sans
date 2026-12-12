@@ -2,7 +2,7 @@
 <glyph name="slashshort.uc" format="2">
   <advance width="910"/>
   <unicode hex="EEE1"/>
-  <anchor x="447" y="788" name="_cross"/>
+  <anchor x="483.27003683431883" y="788" name="_cross"/>
   <outline>
     <contour>
       <point x="166.60340916288573" y="488.3463134765625" type="curve" smooth="yes"/>

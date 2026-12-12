@@ -2,7 +2,7 @@
 <glyph name="Pe-cy" format="2">
   <advance width="1473"/>
   <unicode hex="041F"/>
-  <anchor x="736" y="1490" name="top"/>
+  <anchor x="883.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="1382.1458553483933" y="1490.0" type="curve" smooth="yes"/>

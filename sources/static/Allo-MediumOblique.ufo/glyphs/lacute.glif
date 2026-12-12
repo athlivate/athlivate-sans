@@ -2,12 +2,12 @@
 <glyph name="lacute" format="2">
   <advance width="494.62"/>
   <unicode hex="013A"/>
-  <anchor x="245.9" y="0.0" name="bottom"/>
-  <anchor x="355.7" y="0.0" name="bottomr"/>
-  <anchor x="355.7" y="745.0" name="centerr"/>
-  <anchor x="245.9" y="768.0" name="cross"/>
-  <anchor x="492.84" y="1490.0" name="raccent"/>
-  <anchor x="246.9" y="1934.3200000000002" name="top"/>
+  <anchor x="157.36309785858424" y="0.0" name="bottom"/>
+  <anchor x="267.1630978585842" y="0.0" name="bottomr"/>
+  <anchor x="385.15950590036374" y="745.0" name="centerr"/>
+  <anchor x="279.0023480278281" y="768.0" name="cross"/>
+  <anchor x="640.2959139421432" y="1490.0" name="raccent"/>
+  <anchor x="464.72928846714126" y="1934.3200000000002" name="top"/>
   <outline>
     <contour>
       <point x="435.8464457857617" y="1545.8800048828125" type="curve" smooth="yes"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="afii10021.BGR" format="2">
   <advance width="1784.08"/>
-  <anchor x="888.64" y="1490.0" name="top"/>
+  <anchor x="1036.0959139421432" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="38.31607243813106" y="-320.0" type="curve" smooth="yes"/>

@@ -2,13 +2,13 @@
 <glyph name="T" format="2">
   <advance width="1264.0"/>
   <unicode hex="0054"/>
-  <anchor x="632.6666666666667" y="0.0" name="bottom"/>
-  <anchor x="699.0" y="0.0" name="bottomr"/>
-  <anchor x="633.3333333333334" y="0.0" name="cedilla"/>
-  <anchor x="636.6666666666667" y="764.6666666666667" name="cross"/>
-  <anchor x="703.0" y="0.0" name="cyrtic"/>
-  <anchor x="665.6666666666667" y="0.0" name="right"/>
-  <anchor x="632.3333333333334" y="1490.0" name="top"/>
+  <anchor x="544.129764525251" y="0.0" name="bottom"/>
+  <anchor x="610.4630978585842" y="0.0" name="bottomr"/>
+  <anchor x="544.7964311919176" y="0.0" name="cedilla"/>
+  <anchor x="669.2410665600797" y="764.6666666666667" name="cross"/>
+  <anchor x="614.4630978585842" y="0.0" name="cyrtic"/>
+  <anchor x="577.129764525251" y="0.0" name="right"/>
+  <anchor x="779.7892472754767" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="270.8549544122203" y="1362.6666259765625" type="curve" smooth="yes"/>

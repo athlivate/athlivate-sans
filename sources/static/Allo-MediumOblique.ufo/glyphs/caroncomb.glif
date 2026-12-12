@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="caroncomb" format="2">
   <unicode hex="030C"/>
-  <anchor x="426.5" y="1118.0" name="_top"/>
-  <anchor x="426.5" y="1562.5" name="top"/>
+  <anchor x="515.0369021414158" y="1118.0" name="_top"/>
+  <anchor x="585.4387858656721" y="1562.5" name="top"/>
   <outline>
     <contour>
       <point x="384.88932297164035" y="1561.2857666015625" type="curve"/>

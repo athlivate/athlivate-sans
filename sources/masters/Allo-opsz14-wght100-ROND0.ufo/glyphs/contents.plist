@@ -1346,6 +1346,10 @@
     <string>ldot.ss05.glif</string>
     <key>ldotbelow</key>
     <string>ldotbelow.glif</string>
+    <key>ldotbelow.ss02</key>
+    <string>ldotbelow.ss02.glif</string>
+    <key>ldotbelow.ss02.ss05</key>
+    <string>ldotbelow.ss02.ss05.glif</string>
     <key>ldotbelow.ss05</key>
     <string>ldotbelow.ss05.glif</string>
     <key>leftArrow</key>

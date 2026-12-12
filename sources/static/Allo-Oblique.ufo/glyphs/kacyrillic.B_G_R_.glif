@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="kacyrillic.BGR" format="2">
-  <advance width="1066"/>
-  <anchor x="567" y="0" name="bottom"/>
-  <anchor x="237" y="1490" name="top"/>
+  <advance width="1086"/>
+  <anchor x="478.4630978585842" y="0" name="bottom"/>
+  <anchor x="384.4559139421433" y="1490" name="top"/>
   <outline>
     <contour>
       <point x="120.16658576395447" y="-10.079999923706055" type="curve" smooth="yes"/>
@@ -35,9 +35,9 @@
       <point x="913.9993923887293" y="1123.8800048828125"/>
       <point x="903.0669648787346" y="1117.8780517578125"/>
       <point x="843.547917648939" y="1064.0130615234375" type="curve" smooth="yes"/>
-      <point x="358.45337306141937" y="625.0" type="line"/>
+      <point x="334.4987581337807" y="603.3209838867188" type="line"/>
       <point x="474.0400081559726" y="1484.3466796875" type="line" smooth="yes"/>
-      <point x="479.9381429086611" y="1528.2435302734375"/>
+      <point x="480.99212850436425" y="1528.2435302734375"/>
       <point x="464.67093919396484" y="1545.8800048828125"/>
       <point x="420.75528977990234" y="1545.8800048828125" type="curve" smooth="yes"/>
       <point x="396.85013841271484" y="1545.8800048828125"/>

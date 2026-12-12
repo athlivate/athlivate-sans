@@ -2,12 +2,12 @@
 <glyph name="Q" format="2">
   <advance width="1531.6666666666665"/>
   <unicode hex="0051"/>
-  <anchor x="767.0" y="0.0" name="bottom"/>
-  <anchor x="767.0" y="745.0" name="center"/>
-  <anchor x="1401.6666666666667" y="744.0" name="ogonek"/>
-  <anchor x="278.0" y="1490.0" name="tonos"/>
-  <anchor x="767.0" y="1490.0" name="top"/>
-  <anchor x="777.6666666666667" y="1510.0" name="tophorn"/>
+  <anchor x="678.4630978585842" y="0.0" name="bottom"/>
+  <anchor x="796.4595059003638" y="745.0" name="center"/>
+  <anchor x="1430.967788126706" y="744.0" name="ogonek"/>
+  <anchor x="425.4559139421433" y="1490.0" name="tonos"/>
+  <anchor x="914.4559139421433" y="1490.0" name="top"/>
+  <anchor x="928.2902694153007" y="1510.0" name="tophorn"/>
   <outline>
     <contour>
       <point x="1083.2220960500438" y="121.93333435058594" type="curve"/>

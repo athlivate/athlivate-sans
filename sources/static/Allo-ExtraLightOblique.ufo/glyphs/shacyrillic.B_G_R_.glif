@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="shacyrillic.BGR" format="2">
   <advance width="1737.6666666666667"/>
-  <anchor x="869.0" y="1118.0" name="top"/>
-  <anchor x="1482.3333333333335" y="0.0" name="lfthook"/>
-  <anchor x="869.0" y="0.0" name="bottom"/>
+  <anchor x="957.5369021414158" y="1118.0" name="top"/>
+  <anchor x="1393.7964311919177" y="0.0" name="lfthook"/>
+  <anchor x="780.4630978585842" y="0.0" name="bottom"/>
   <outline>
     <contour>
       <point x="1621.290165023955" y="1124.43994140625" type="curve" smooth="yes"/>

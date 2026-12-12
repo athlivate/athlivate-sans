@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zecyrillic.BGR" format="2">
   <advance width="1204.0"/>
-  <anchor x="481.33333333333337" y="0.0" name="cedilla"/>
-  <anchor x="481.33333333333337" y="1118.0" name="top"/>
+  <anchor x="392.7964311919176" y="0.0" name="cedilla"/>
+  <anchor x="569.8702354747492" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="1000.0955379554339" y="37.66666793823242" type="curve" smooth="yes"/>

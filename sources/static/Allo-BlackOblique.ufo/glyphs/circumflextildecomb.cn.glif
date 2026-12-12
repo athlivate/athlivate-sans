@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="circumflextildecomb.cn" format="2">
   <advance width="997"/>
-  <anchor x="499" y="1118" name="_top"/>
+  <anchor x="587.5369021414158" y="1118" name="_top"/>
   <outline>
     <contour>
       <point x="533.4300797750207" y="1297.7830810546875" type="curve" smooth="yes"/>

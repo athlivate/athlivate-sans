@@ -2,8 +2,8 @@
 <glyph name="two.dnom" format="2">
   <advance width="824.6666666666667"/>
   <unicode hex="E0B6"/>
-  <anchor x="407.6666666666667" y="353.33333333333337" name="cross"/>
-  <anchor x="362.6666666666667" y="797.0" name="top"/>
+  <anchor x="375.09226677325375" y="353.33333333333337" name="cross"/>
+  <anchor x="400.3621634639063" y="797.0" name="top"/>
   <outline>
     <contour>
       <point x="98.07836275116235" y="0.0" type="curve" smooth="yes"/>

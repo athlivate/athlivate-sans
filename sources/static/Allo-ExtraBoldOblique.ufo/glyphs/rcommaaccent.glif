@@ -2,10 +2,10 @@
 <glyph name="rcommaaccent" format="2">
   <advance width="847.16"/>
   <unicode hex="0157"/>
-  <anchor x="287.08" y="0.0" name="bottom"/>
-  <anchor x="463.64" y="0.0" name="bottomr"/>
-  <anchor x="278.28" y="536.0" name="cross"/>
-  <anchor x="462.03999999999996" y="1118.0" name="top"/>
+  <anchor x="198.5430978585842" y="0.0" name="bottom"/>
+  <anchor x="375.1030978585842" y="0.0" name="bottomr"/>
+  <anchor x="274.6371578725356" y="536.0" name="cross"/>
+  <anchor x="550.5769021414158" y="1118.0" name="top"/>
   <outline>
     <contour>
       <point x="137.0888122627149" y="-8.803199768066406" type="curve" smooth="yes"/>

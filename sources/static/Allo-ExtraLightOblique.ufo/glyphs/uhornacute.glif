@@ -2,10 +2,10 @@
 <glyph name="uhornacute" format="2">
   <advance width="1227.6666666666667"/>
   <unicode hex="1EE9"/>
-  <anchor x="589.6666666666666" y="0.0" name="bottom"/>
-  <anchor x="1004.3333333333333" y="0.0" name="ogonek"/>
-  <anchor x="911.3333333333333" y="1118.0" name="rtophorn"/>
-  <anchor x="588.6666666666667" y="1557.3333333333335" name="top"/>
+  <anchor x="501.12976452525083" y="0.0" name="bottom"/>
+  <anchor x="915.7964311919175" y="0.0" name="ogonek"/>
+  <anchor x="999.870235474749" y="1118.0" name="rtophorn"/>
+  <anchor x="746.7871329239955" y="1557.3333333333335" name="top"/>
   <outline>
     <contour>
       <point x="860.9118466438041" y="204.8733367919922" type="curve"/>

@@ -2,8 +2,8 @@
 <glyph name="W" format="2">
   <advance width="2108.0"/>
   <unicode hex="0057"/>
-  <anchor x="1070.48" y="0.0" name="bottom"/>
-  <anchor x="1070.48" y="1490.0" name="top"/>
+  <anchor x="981.9430978585842" y="0.0" name="bottom"/>
+  <anchor x="1217.9359139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="464.8745330879102" y="-8.803199768066406" type="curve" smooth="yes"/>

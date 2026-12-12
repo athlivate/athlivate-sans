@@ -2,11 +2,11 @@
 <glyph name="cacute" format="2">
   <advance width="1159.6599999999999"/>
   <unicode hex="0107"/>
-  <anchor x="608.86" y="0.0" name="bottom"/>
-  <anchor x="608.86" y="0.0" name="cedilla"/>
+  <anchor x="520.3230978585842" y="0.0" name="bottom"/>
+  <anchor x="520.3230978585842" y="0.0" name="cedilla"/>
   <anchor x="608.86" y="559.0" name="center"/>
-  <anchor x="603.04" y="1562.3200000000002" name="top"/>
-  <anchor x="1077.44" y="802.12" name="topr"/>
+  <anchor x="761.9502766664137" y="1562.3200000000002" name="top"/>
+  <anchor x="1115.9464251317013" y="802.12" name="topr"/>
   <outline>
     <contour>
       <point x="995.7794318258989" y="227.00326538085938" type="curve" smooth="yes"/>

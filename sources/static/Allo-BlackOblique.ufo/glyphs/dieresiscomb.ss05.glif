@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dieresiscomb.ss05" format="2">
-  <anchor x="650" y="1118" name="_top"/>
-  <anchor x="650" y="1585" name="top"/>
+  <anchor x="738.5369021414158" y="1118" name="_top"/>
+  <anchor x="812.5024357729742" y="1585" name="top"/>
   <outline>
     <contour>
       <point x="731.7354653581276" y="1416.0" type="curve" smooth="yes"/>

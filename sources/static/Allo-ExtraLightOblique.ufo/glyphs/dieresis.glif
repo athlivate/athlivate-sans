@@ -2,8 +2,8 @@
 <glyph name="dieresis" format="2">
   <advance width="1172.6666666666667"/>
   <unicode hex="00A8"/>
-  <anchor x="586.3333333333334" y="1118.0" name="_top"/>
-  <anchor x="586.3333333333334" y="1490.6666666666667" name="top"/>
+  <anchor x="674.8702354747492" y="1118.0" name="_top"/>
+  <anchor x="733.8948369023597" y="1490.6666666666667" name="top"/>
   <outline>
     <contour>
       <point x="589.7023466252851" y="1420.0" type="curve" smooth="yes"/>

@@ -2,11 +2,11 @@
 <glyph name="Lslash" format="2">
   <advance width="1219.24"/>
   <unicode hex="0141"/>
-  <anchor x="689.98" y="0.0" name="bottom"/>
-  <anchor x="455.18000000000006" y="745.0" name="cross"/>
-  <anchor x="689.08" y="837.5" name="dot"/>
-  <anchor x="746.98" y="1490.0" name="raccent"/>
-  <anchor x="369.5" y="1490.0" name="top"/>
+  <anchor x="601.4430978585842" y="0.0" name="bottom"/>
+  <anchor x="484.6395059003638" y="745.0" name="cross"/>
+  <anchor x="733.1900666303834" y="837.5" name="dot"/>
+  <anchor x="894.4359139421433" y="1490.0" name="raccent"/>
+  <anchor x="516.9559139421433" y="1490.0" name="top"/>
   <outline>
     <contour>
       <point x="233.46810913085938" y="0.0" type="curve" smooth="yes"/>

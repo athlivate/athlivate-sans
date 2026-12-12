@@ -2,7 +2,7 @@
 <glyph name="crossbar" format="2">
   <advance width="959.94"/>
   <unicode hex="EED6"/>
-  <anchor x="480.78" y="745.0" name="_cross"/>
+  <anchor x="510.2395059003637" y="745.0" name="_cross"/>
   <outline>
     <contour>
       <point x="202.29740859629953" y="654.9400024414062" type="curve" smooth="yes"/>
