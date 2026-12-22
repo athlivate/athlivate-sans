@@ -1,3 +1,9 @@
+# Athlivate Sans
+
+This fork holds **Athlivate Sans**, the text font of the Athlivate Android app: a sharp static cut of Allo v1.2.5 in four weights. Fonts, build script, licence and change log are in [`athlivate/`](athlivate/). Everything below this section is Allo's own README, unchanged.
+
+---
+
 # Allo
 
 Allo is your friendly neighborhood typeface. It’s variable in weight and roundness, with proportions and curves

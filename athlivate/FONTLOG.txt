@@ -1,0 +1,36 @@
+FONTLOG for Athlivate Sans
+==========================
+
+Athlivate Sans is the text face of the Athlivate Android app. It is a
+modified version of Allo, which began from Inter.
+
+Source
+------
+- Allo v1.2.5 (released 2026-12-12), github.com/joshpuckett/allo
+- File: fonts/variable/AlloVariable.ttf (font version 1.205), 2,461,008 bytes
+- SHA-256: 57288cb3d84ea5646abbe4b0402baa81bfab62f83b41dfd9819e0b8b4746bb0e
+- Licence: SIL Open Font License 1.1, no Reserved Font Name
+- Tool: fontTools 4.60.1 (varLib.instancer)
+
+Changes (1.000, 2026-12-22)
+---------------------------
+- Cut four static instances at ROND 0 (sharp), opsz 14 (text), wght 400,
+  500, 600, 700: Regular, Medium, SemiBold, Bold.
+- Baked stylistic set ss05 (round dots) into the default glyphs, because
+  ROND 0 draws square dots. 120 glyphs changed per weight (i, j, period,
+  colon, comma, quotes, ! ?, bullets, diaeresis and dot accents). Advance
+  widths are unchanged.
+- Renamed to "Athlivate Sans" (name IDs 1, 2, 3, 4, 5, 6, 16, 17);
+  PostScript names AthlivateSans-<Weight>. Added an Athlivate line to the
+  copyright string and kept the Allo and Inter credits.
+- Set usWeightClass, fsSelection and macStyle per weight (Bold is the
+  style-linked bold of Regular).
+- Removed all variation tables (fvar, gvar, avar, STAT, HVAR, MVAR).
+- Kept every OpenType feature, including tnum, zero, case, kern and the
+  other stylistic sets. Kept all 1,025 glyphs (Latin, Cyrillic, ₹).
+- Instances are unhinted.
+
+Acknowledgements
+----------------
+- Josh Puckett: Allo
+- The Inter Project Authors: Inter
